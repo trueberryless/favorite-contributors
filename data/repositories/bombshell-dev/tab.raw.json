@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-11-29T18:34:43.723Z",
+    "lastRunAt": "2026-12-02T12:58:33.738Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wMi0wMlQxMDoyMToxNlrOh2213w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4249,7 +4249,7 @@
     },
     "166": {
       "number": 166,
-      "updatedAt": "2026-11-29T14:27:26Z",
+      "updatedAt": "2026-12-01T21:18:56Z",
       "merged": false,
       "author": {
         "login": "AmirSa12",
@@ -4262,7 +4262,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "shadowspawn",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "shadowspawn",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

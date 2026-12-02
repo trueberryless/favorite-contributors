@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-11-29T09:58:54.747Z",
+    "lastRunAt": "2026-12-02T12:56:59.921Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wMS0xOFQxMzo1OTo0NVrOBhOrtA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -25016,6 +25016,34 @@
       "number": 3289,
       "user": {
         "login": "saroj321r-cmd",
+        "type": "User"
+      }
+    },
+    "3290": {
+      "number": 3290,
+      "user": {
+        "login": "ywenhao",
+        "type": "User"
+      }
+    },
+    "3291": {
+      "number": 3291,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "3292": {
+      "number": 3292,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3293": {
+      "number": 3293,
+      "user": {
+        "login": "FloEdelmann",
         "type": "User"
       }
     }
@@ -77588,7 +77616,7 @@
     },
     "3152": {
       "number": 3152,
-      "updatedAt": "2026-11-26T11:17:41Z",
+      "updatedAt": "2026-12-01T14:37:11Z",
       "merged": false,
       "author": {
         "login": "asciieyes",
@@ -80532,8 +80560,8 @@
     },
     "3246": {
       "number": 3246,
-      "updatedAt": "2026-11-28T00:26:55Z",
-      "merged": false,
+      "updatedAt": "2026-11-30T09:10:37Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -80550,8 +80578,8 @@
     },
     "3248": {
       "number": 3248,
-      "updatedAt": "2026-11-27T03:38:07Z",
-      "merged": false,
+      "updatedAt": "2026-11-30T06:44:01Z",
+      "merged": true,
       "author": {
         "login": "bardrop",
         "__typename": "User"
@@ -80612,6 +80640,20 @@
               "login": "ota-meshi",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "bardrop",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
           }
         ]
       }
@@ -80636,8 +80678,8 @@
     },
     "3250": {
       "number": 3250,
-      "updatedAt": "2026-11-29T08:16:42Z",
-      "merged": false,
+      "updatedAt": "2026-11-30T14:32:45Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
         "__typename": "User"
@@ -80730,7 +80772,7 @@
     },
     "3252": {
       "number": 3252,
-      "updatedAt": "2026-11-12T18:33:44Z",
+      "updatedAt": "2026-12-01T13:31:38Z",
       "merged": false,
       "author": {
         "login": "ValentinYoushkevich",
@@ -80743,7 +80785,57 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ValentinYoushkevich",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ValentinYoushkevich",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ValentinYoushkevich",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "3253": {
@@ -81486,6 +81578,82 @@
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3291": {
+      "number": 3291,
+      "updatedAt": "2026-12-01T13:31:15Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3292": {
+      "number": 3292,
+      "updatedAt": "2026-12-01T08:42:57Z",
+      "merged": true,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ValentinYoushkevich",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3293": {
+      "number": 3293,
+      "updatedAt": "2026-12-01T13:31:19Z",
+      "merged": false,
+      "author": {
+        "login": "FloEdelmann",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

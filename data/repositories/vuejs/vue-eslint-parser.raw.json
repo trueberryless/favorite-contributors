@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-11-29T09:58:56.550Z",
+    "lastRunAt": "2026-12-02T12:57:02.300Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wNi0yN1QxMzo1NDo0MlrOB5sakw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2497,6 +2497,34 @@
       "number": 326,
       "user": {
         "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "327": {
+      "number": 327,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "328": {
+      "number": 328,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "329": {
+      "number": 329,
+      "user": {
+        "login": "rsmple",
+        "type": "User"
+      }
+    },
+    "330": {
+      "number": 330,
+      "user": {
+        "login": "iLakshya04",
         "type": "User"
       }
     }
@@ -5973,8 +6001,8 @@
     },
     "322": {
       "number": 322,
-      "updatedAt": "2026-11-09T16:44:29Z",
-      "merged": false,
+      "updatedAt": "2026-12-01T10:11:43Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
         "__typename": "User"
@@ -5986,13 +6014,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "323": {
       "number": 323,
-      "updatedAt": "2026-11-10T16:29:48Z",
-      "merged": false,
+      "updatedAt": "2026-12-01T09:28:00Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
         "__typename": "User"
@@ -6004,13 +6040,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "324": {
       "number": 324,
-      "updatedAt": "2026-11-16T14:05:14Z",
-      "merged": false,
+      "updatedAt": "2026-12-01T12:35:06Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
         "__typename": "User"
@@ -6022,15 +6066,99 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ValentinYoushkevich",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "326": {
       "number": 326,
-      "updatedAt": "2026-11-20T17:16:31Z",
-      "merged": false,
+      "updatedAt": "2026-12-01T07:00:08Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "327": {
+      "number": 327,
+      "updatedAt": "2026-12-01T10:14:14Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "328": {
+      "number": 328,
+      "updatedAt": "2026-12-01T10:14:19Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "330": {
+      "number": 330,
+      "updatedAt": "2026-12-02T06:06:32Z",
+      "merged": false,
+      "author": {
+        "login": "iLakshya04",
         "__typename": "User"
       },
       "closingIssuesReferences": {

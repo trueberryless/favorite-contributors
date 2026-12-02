@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-11-29T09:59:09.455Z",
+    "lastRunAt": "2026-12-02T12:57:18.912Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMS0xN1QwNjo1ODoyNVrOLizwBQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8605,6 +8605,27 @@
       "user": {
         "login": "piet-maier",
         "type": "User"
+      }
+    },
+    "1196": {
+      "number": 1196,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1197": {
+      "number": 1197,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1198": {
+      "number": 1198,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -32128,6 +32149,68 @@
     "1194": {
       "number": 1194,
       "updatedAt": "2026-11-27T13:10:11Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1196": {
+      "number": 1196,
+      "updatedAt": "2026-12-02T06:33:42Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1197": {
+      "number": 1197,
+      "updatedAt": "2026-12-02T07:05:00Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1198": {
+      "number": 1198,
+      "updatedAt": "2026-12-02T01:04:43Z",
       "merged": false,
       "author": {
         "login": "renovate",
