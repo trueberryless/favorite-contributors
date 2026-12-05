@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-01T14:44:55.792Z",
+    "lastRunAt": "2026-12-05T00:46:04.408Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wMi0xOVQyMzoyOTo0OFrOZ1J0_g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7261,6 +7261,27 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "992": {
+      "number": 992,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "993": {
+      "number": 993,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "994": {
+      "number": 994,
+      "user": {
+        "login": "davidschubert",
+        "type": "User"
       }
     }
   },
@@ -27190,6 +27211,50 @@
             }
           }
         ]
+      }
+    },
+    "992": {
+      "number": 992,
+      "updatedAt": "2026-12-02T13:54:23Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "993": {
+      "number": 993,
+      "updatedAt": "2026-12-02T14:36:05Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

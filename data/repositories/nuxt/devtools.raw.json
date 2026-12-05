@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-01T14:44:48.460Z",
+    "lastRunAt": "2026-12-05T00:45:57.994Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNy0xNFQyMToxODo0NVrOOVF6Qg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8874,6 +8874,44 @@
       "user": {
         "login": "dependabot[bot]",
         "type": "Bot"
+      }
+    },
+    "1184": {
+      "number": 1184,
+      "user": {
+        "login": "antfubot",
+        "type": "User"
+      }
+    },
+    "1185": {
+      "number": 1185,
+      "user": {
+        "login": "Dez0r",
+        "type": "User"
+      }
+    },
+    "1186": {
+      "number": 1186,
+      "user": {
+        "login": "a2499123744-del",
+        "type": "User"
+      }
+    },
+    "1187": {
+      "number": 1187,
+      "user": {
+        "login": "hnccox",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 2
+      }
+    },
+    "1188": {
+      "number": 1188,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
       }
     }
   },
@@ -19617,7 +19655,7 @@
     },
     "940": {
       "number": 940,
-      "updatedAt": "2026-10-23T07:07:51Z",
+      "updatedAt": "2026-12-02T01:40:03Z",
       "merged": false,
       "author": {
         "login": "danielroe",
@@ -22171,8 +22209,8 @@
     },
     "1063": {
       "number": 1063,
-      "updatedAt": "2026-12-01T07:53:53Z",
-      "merged": false,
+      "updatedAt": "2026-12-02T01:40:15Z",
+      "merged": true,
       "author": {
         "login": "danielroe",
         "__typename": "User"
@@ -22190,6 +22228,27 @@
             "author": {
               "login": "antfubot",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
             }
           }
         ]
@@ -24503,7 +24562,7 @@
     },
     "1171": {
       "number": 1171,
-      "updatedAt": "2026-11-30T01:02:11Z",
+      "updatedAt": "2026-12-01T21:51:57Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -24521,7 +24580,7 @@
     },
     "1172": {
       "number": 1172,
-      "updatedAt": "2026-11-30T01:02:13Z",
+      "updatedAt": "2026-12-01T21:51:54Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -24539,7 +24598,7 @@
     },
     "1173": {
       "number": 1173,
-      "updatedAt": "2026-11-30T01:02:27Z",
+      "updatedAt": "2026-12-01T21:51:50Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -24622,7 +24681,7 @@
     },
     "1176": {
       "number": 1176,
-      "updatedAt": "2026-11-26T14:02:05Z",
+      "updatedAt": "2026-12-01T21:51:48Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -24640,7 +24699,7 @@
     },
     "1177": {
       "number": 1177,
-      "updatedAt": "2026-11-30T01:02:20Z",
+      "updatedAt": "2026-12-01T21:51:42Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -24759,11 +24818,80 @@
     },
     "1183": {
       "number": 1183,
-      "updatedAt": "2026-12-01T08:23:14Z",
+      "updatedAt": "2026-12-01T21:51:41Z",
       "merged": false,
       "author": {
         "login": "dependabot",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1184": {
+      "number": 1184,
+      "updatedAt": "2026-12-01T23:16:03Z",
+      "merged": true,
+      "author": {
+        "login": "antfubot",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1186": {
+      "number": 1186,
+      "updatedAt": "2026-12-02T11:52:22Z",
+      "merged": false,
+      "author": {
+        "login": "a2499123744-del",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1188": {
+      "number": 1188,
+      "updatedAt": "2026-12-04T20:38:36Z",
+      "merged": false,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0

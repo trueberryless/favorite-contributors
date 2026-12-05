@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-01T14:44:53.415Z",
+    "lastRunAt": "2026-12-05T00:46:02.209Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0xNVQxMzowNDoyOFrOSggPtw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13225,6 +13225,44 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "1725": {
+      "number": 1725,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1726": {
+      "number": 1726,
+      "user": {
+        "login": "mldkhalili",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1727": {
+      "number": 1727,
+      "user": {
+        "login": "Aditya-linux",
+        "type": "User"
+      }
+    },
+    "1728": {
+      "number": 1728,
+      "user": {
+        "login": "maritonx",
+        "type": "User"
+      }
+    },
+    "1729": {
+      "number": 1729,
+      "user": {
+        "login": "mikeporterdev",
+        "type": "User"
       }
     }
   },
@@ -46959,7 +46997,7 @@
     },
     "1721": {
       "number": 1721,
-      "updatedAt": "2026-11-30T14:03:40Z",
+      "updatedAt": "2026-12-04T23:38:18Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -47029,11 +47067,81 @@
     },
     "1724": {
       "number": 1724,
-      "updatedAt": "2026-12-01T02:44:03Z",
-      "merged": false,
+      "updatedAt": "2026-12-04T12:20:34Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1725": {
+      "number": 1725,
+      "updatedAt": "2026-12-02T13:54:04Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1727": {
+      "number": 1727,
+      "updatedAt": "2026-12-03T18:40:14Z",
+      "merged": false,
+      "author": {
+        "login": "Aditya-linux",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1729": {
+      "number": 1729,
+      "updatedAt": "2026-12-04T11:10:51Z",
+      "merged": false,
+      "author": {
+        "login": "mikeporterdev",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0

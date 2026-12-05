@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-01T14:45:44.292Z",
+    "lastRunAt": "2026-12-05T00:46:46.697Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNS0xMVQxNjo0NTozOVrO2k91Kg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -931,6 +931,20 @@
       "user": {
         "login": "jdumas",
         "type": "User"
+      }
+    },
+    "112": {
+      "number": 112,
+      "user": {
+        "login": "saar-autofleet",
+        "type": "User"
+      }
+    },
+    "113": {
+      "number": 113,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -4224,7 +4238,7 @@
     },
     "98": {
       "number": 98,
-      "updatedAt": "2026-11-12T00:48:48Z",
+      "updatedAt": "2026-12-02T18:36:12Z",
       "merged": true,
       "author": {
         "login": "ryoppippi",
@@ -4278,6 +4292,13 @@
             "author": {
               "login": "zkochan",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
             }
           }
         ]
@@ -4569,6 +4590,24 @@
       "merged": false,
       "author": {
         "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "113": {
+      "number": 113,
+      "updatedAt": "2026-12-04T17:57:49Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
         "__typename": "Bot"
       },
       "closingIssuesReferences": {
