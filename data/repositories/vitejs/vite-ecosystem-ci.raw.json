@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-01T14:48:09.958Z",
+    "lastRunAt": "2026-12-05T08:52:06.149Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wMS0wNlQxOToyNDoxNFrOMJ66AQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4002,6 +4002,23 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "549": {
+      "number": 549,
+      "user": {
+        "login": "btea",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "550": {
+      "number": 550,
+      "user": {
+        "login": "btea",
+        "type": "User"
       }
     }
   },
@@ -16343,7 +16360,7 @@
     },
     "492": {
       "number": 492,
-      "updatedAt": "2026-11-30T16:06:51Z",
+      "updatedAt": "2026-12-04T11:18:36Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -16832,7 +16849,7 @@
     },
     "516": {
       "number": 516,
-      "updatedAt": "2026-08-28T04:55:33Z",
+      "updatedAt": "2026-12-03T02:00:06Z",
       "merged": false,
       "author": {
         "login": "iiio2",
@@ -16845,7 +16862,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "btea",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "517": {
@@ -17467,6 +17492,50 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "549": {
+      "number": 549,
+      "updatedAt": "2026-12-04T11:29:35Z",
+      "merged": true,
+      "author": {
+        "login": "btea",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "550": {
+      "number": 550,
+      "updatedAt": "2026-12-03T02:01:24Z",
+      "merged": true,
+      "author": {
+        "login": "btea",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sapphi-red",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

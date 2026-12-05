@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-01T14:47:17.132Z",
+    "lastRunAt": "2026-12-05T08:51:17.395Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOC0wNi0yNlQxODo0ODozOFrOC8XXGQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4962,6 +4962,27 @@
       "number": 689,
       "user": {
         "login": "clean99",
+        "type": "User"
+      }
+    },
+    "690": {
+      "number": 690,
+      "user": {
+        "login": "dummdidumm",
+        "type": "User"
+      }
+    },
+    "691": {
+      "number": 691,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "692": {
+      "number": 692,
+      "user": {
+        "login": "jseiden12",
         "type": "User"
       }
     }
@@ -11255,8 +11276,8 @@
     },
     "688": {
       "number": 688,
-      "updatedAt": "2026-11-27T02:16:17Z",
-      "merged": false,
+      "updatedAt": "2026-12-03T09:29:57Z",
+      "merged": true,
       "author": {
         "login": "clean99",
         "__typename": "User"
@@ -11268,15 +11289,85 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "689": {
       "number": 689,
-      "updatedAt": "2026-11-27T02:16:33Z",
-      "merged": false,
+      "updatedAt": "2026-12-03T10:19:11Z",
+      "merged": true,
       "author": {
         "login": "clean99",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "690": {
+      "number": 690,
+      "updatedAt": "2026-12-03T09:50:40Z",
+      "merged": true,
+      "author": {
+        "login": "dummdidumm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "691": {
+      "number": 691,
+      "updatedAt": "2026-12-03T10:50:38Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "692": {
+      "number": 692,
+      "updatedAt": "2026-12-04T22:12:04Z",
+      "merged": false,
+      "author": {
+        "login": "jseiden12",
         "__typename": "User"
       },
       "closingIssuesReferences": {

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-02T12:57:15.252Z",
+    "lastRunAt": "2026-12-05T08:53:40.703Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wMi0yNFQxMzoyMjoxMVrOFpKUmw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -21227,6 +21227,83 @@
       "number": 3075,
       "user": {
         "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3076": {
+      "number": 3076,
+      "user": {
+        "login": "nglmercer",
+        "type": "User"
+      }
+    },
+    "3077": {
+      "number": 3077,
+      "user": {
+        "login": "simonyang08",
+        "type": "User"
+      }
+    },
+    "3078": {
+      "number": 3078,
+      "user": {
+        "login": "cexbrayat",
+        "type": "User"
+      }
+    },
+    "3079": {
+      "number": 3079,
+      "user": {
+        "login": "cexbrayat",
+        "type": "User"
+      }
+    },
+    "3080": {
+      "number": 3080,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3081": {
+      "number": 3081,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3082": {
+      "number": 3082,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3083": {
+      "number": 3083,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3084": {
+      "number": 3084,
+      "user": {
+        "login": "nglmercer",
+        "type": "User"
+      }
+    },
+    "3085": {
+      "number": 3085,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "3086": {
+      "number": 3086,
+      "user": {
+        "login": "aslanmuradov",
         "type": "User"
       }
     }
@@ -71934,7 +72011,7 @@
     },
     "3037": {
       "number": 3037,
-      "updatedAt": "2026-12-01T06:24:14Z",
+      "updatedAt": "2026-12-04T03:18:06Z",
       "merged": false,
       "author": {
         "login": "cexbrayat",
@@ -72496,7 +72573,7 @@
     },
     "3065": {
       "number": 3065,
-      "updatedAt": "2026-12-02T07:10:48Z",
+      "updatedAt": "2026-12-04T09:25:17Z",
       "merged": false,
       "author": {
         "login": "cexbrayat",
@@ -72666,10 +72743,218 @@
     },
     "3075": {
       "number": 3075,
-      "updatedAt": "2026-12-02T10:12:30Z",
-      "merged": false,
+      "updatedAt": "2026-12-03T05:12:16Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3077": {
+      "number": 3077,
+      "updatedAt": "2026-12-04T02:52:23Z",
+      "merged": false,
+      "author": {
+        "login": "simonyang08",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3078": {
+      "number": 3078,
+      "updatedAt": "2026-12-03T02:32:03Z",
+      "merged": true,
+      "author": {
+        "login": "cexbrayat",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3079": {
+      "number": 3079,
+      "updatedAt": "2026-12-03T03:17:38Z",
+      "merged": true,
+      "author": {
+        "login": "cexbrayat",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3080": {
+      "number": 3080,
+      "updatedAt": "2026-12-04T02:51:00Z",
+      "merged": true,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3082": {
+      "number": 3082,
+      "updatedAt": "2026-12-04T02:53:39Z",
+      "merged": true,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3083": {
+      "number": 3083,
+      "updatedAt": "2026-12-04T03:01:44Z",
+      "merged": true,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3084": {
+      "number": 3084,
+      "updatedAt": "2026-12-04T04:23:59Z",
+      "merged": false,
+      "author": {
+        "login": "nglmercer",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3085": {
+      "number": 3085,
+      "updatedAt": "2026-12-04T01:41:54Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3086": {
+      "number": 3086,
+      "updatedAt": "2026-12-04T17:37:07Z",
+      "merged": false,
+      "author": {
+        "login": "aslanmuradov",
         "__typename": "User"
       },
       "closingIssuesReferences": {

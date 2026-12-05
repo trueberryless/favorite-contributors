@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-02T12:56:13.074Z",
+    "lastRunAt": "2026-12-05T08:52:41.340Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNC0wMlQxOTo0NjoxMVrOMIduEg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7390,6 +7390,13 @@
       "number": 1000,
       "user": {
         "login": "vicocotea",
+        "type": "User"
+      }
+    },
+    "1001": {
+      "number": 1001,
+      "user": {
+        "login": "Boulea7",
         "type": "User"
       }
     }
@@ -21317,8 +21324,8 @@
     },
     "976": {
       "number": 976,
-      "updatedAt": "2026-12-02T02:08:48Z",
-      "merged": false,
+      "updatedAt": "2026-12-02T23:47:31Z",
+      "merged": true,
       "author": {
         "login": "G-Rath",
         "__typename": "User"
@@ -21630,10 +21637,28 @@
     },
     "1000": {
       "number": 1000,
-      "updatedAt": "2026-11-21T00:31:20Z",
-      "merged": false,
+      "updatedAt": "2026-12-03T00:47:51Z",
+      "merged": true,
       "author": {
         "login": "vicocotea",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1001": {
+      "number": 1001,
+      "updatedAt": "2026-12-02T16:35:16Z",
+      "merged": false,
+      "author": {
+        "login": "Boulea7",
         "__typename": "User"
       },
       "closingIssuesReferences": {

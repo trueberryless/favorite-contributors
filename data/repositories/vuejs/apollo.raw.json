@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-02T12:57:00.570Z",
+    "lastRunAt": "2026-12-05T08:53:29.152Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wMi0yM1QwODo0NzozNFrOBmOJIA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -20880,7 +20880,7 @@
     },
     "1627": {
       "number": 1627,
-      "updatedAt": "2026-12-02T12:32:13Z",
+      "updatedAt": "2026-12-03T08:10:48Z",
       "merged": false,
       "author": {
         "login": "vBenTec",
@@ -20893,7 +20893,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "nickmessing",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

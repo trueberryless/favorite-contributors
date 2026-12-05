@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-02T12:56:59.921Z",
+    "lastRunAt": "2026-12-05T08:53:28.732Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wMS0xOFQxMzo1OTo0NVrOBhOrtA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -23675,6 +23675,9 @@
       "user": {
         "login": "sxzz",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "3106": {
@@ -25044,6 +25047,27 @@
       "number": 3293,
       "user": {
         "login": "FloEdelmann",
+        "type": "User"
+      }
+    },
+    "3294": {
+      "number": 3294,
+      "user": {
+        "login": "Alomary-Ali",
+        "type": "User"
+      }
+    },
+    "3295": {
+      "number": 3295,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3296": {
+      "number": 3296,
+      "user": {
+        "login": "ValentinYoushkevich",
         "type": "User"
       }
     }
@@ -78240,8 +78264,8 @@
     },
     "3175": {
       "number": 3175,
-      "updatedAt": "2026-11-27T13:52:11Z",
-      "merged": false,
+      "updatedAt": "2026-12-04T19:18:00Z",
+      "merged": true,
       "author": {
         "login": "ybai08",
         "__typename": "User"
@@ -78291,6 +78315,13 @@
           },
           {
             "state": "COMMENTED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "FloEdelmann",
               "__typename": "User"
@@ -79777,7 +79808,7 @@
     },
     "3221": {
       "number": 3221,
-      "updatedAt": "2026-10-28T03:38:02Z",
+      "updatedAt": "2026-12-02T14:42:41Z",
       "merged": false,
       "author": {
         "login": "Singmin",
@@ -80772,8 +80803,8 @@
     },
     "3252": {
       "number": 3252,
-      "updatedAt": "2026-12-01T13:31:38Z",
-      "merged": false,
+      "updatedAt": "2026-12-04T02:02:12Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
         "__typename": "User"
@@ -80834,13 +80865,20 @@
               "login": "FloEdelmann",
               "__typename": "User"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ota-meshi",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "3253": {
       "number": 3253,
-      "updatedAt": "2026-11-23T13:54:56Z",
+      "updatedAt": "2026-12-04T19:10:09Z",
       "merged": false,
       "author": {
         "login": "FloEdelmann",
@@ -81147,7 +81185,7 @@
     },
     "3262": {
       "number": 3262,
-      "updatedAt": "2026-11-23T13:33:27Z",
+      "updatedAt": "2026-12-04T19:10:06Z",
       "merged": false,
       "author": {
         "login": "ValentinYoushkevich",
@@ -81252,7 +81290,7 @@
     },
     "3265": {
       "number": 3265,
-      "updatedAt": "2026-11-23T13:54:08Z",
+      "updatedAt": "2026-12-04T19:10:06Z",
       "merged": false,
       "author": {
         "login": "ValentinYoushkevich",
@@ -81303,7 +81341,7 @@
     },
     "3270": {
       "number": 3270,
-      "updatedAt": "2026-11-19T16:38:18Z",
+      "updatedAt": "2026-12-05T04:09:46Z",
       "merged": false,
       "author": {
         "login": "Mini-ghost",
@@ -81588,7 +81626,7 @@
     },
     "3291": {
       "number": 3291,
-      "updatedAt": "2026-12-01T13:31:15Z",
+      "updatedAt": "2026-12-04T19:19:29Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -81646,10 +81684,79 @@
     },
     "3293": {
       "number": 3293,
-      "updatedAt": "2026-12-01T13:31:19Z",
-      "merged": false,
+      "updatedAt": "2026-12-04T15:41:14Z",
+      "merged": true,
       "author": {
         "login": "FloEdelmann",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3294": {
+      "number": 3294,
+      "updatedAt": "2026-12-05T00:47:43Z",
+      "merged": false,
+      "author": {
+        "login": "Alomary-Ali",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3295": {
+      "number": 3295,
+      "updatedAt": "2026-12-04T14:50:04Z",
+      "merged": false,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3296": {
+      "number": 3296,
+      "updatedAt": "2026-12-04T06:53:14Z",
+      "merged": false,
+      "author": {
+        "login": "ValentinYoushkevich",
         "__typename": "User"
       },
       "closingIssuesReferences": {

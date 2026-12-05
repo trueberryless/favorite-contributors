@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-02T12:57:18.912Z",
+    "lastRunAt": "2026-12-05T08:53:43.702Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMS0xN1QwNjo1ODoyNVrOLizwBQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8623,6 +8623,41 @@
     },
     "1198": {
       "number": 1198,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1199": {
+      "number": 1199,
+      "user": {
+        "login": "O1sumitkumar",
+        "type": "User"
+      }
+    },
+    "1200": {
+      "number": 1200,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1201": {
+      "number": 1201,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1202": {
+      "number": 1202,
+      "user": {
+        "login": "haoqunjiang",
+        "type": "User"
+      }
+    },
+    "1203": {
+      "number": 1203,
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
@@ -29334,7 +29369,7 @@
     },
     "1076": {
       "number": 1076,
-      "updatedAt": "2026-11-27T04:55:55Z",
+      "updatedAt": "2026-12-03T23:49:01Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -32078,8 +32113,8 @@
     },
     "1191": {
       "number": 1191,
-      "updatedAt": "2026-11-27T04:55:36Z",
-      "merged": false,
+      "updatedAt": "2026-12-03T06:41:21Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -32091,7 +32126,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1192": {
@@ -32148,8 +32191,8 @@
     },
     "1194": {
       "number": 1194,
-      "updatedAt": "2026-11-27T13:10:11Z",
-      "merged": false,
+      "updatedAt": "2026-12-03T06:39:22Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -32161,7 +32204,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1196": {
@@ -32192,7 +32250,7 @@
     },
     "1197": {
       "number": 1197,
-      "updatedAt": "2026-12-02T07:05:00Z",
+      "updatedAt": "2026-12-04T08:40:37Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -32210,7 +32268,7 @@
     },
     "1198": {
       "number": 1198,
-      "updatedAt": "2026-12-02T01:04:43Z",
+      "updatedAt": "2026-12-03T23:49:16Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -32224,6 +32282,120 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1199": {
+      "number": 1199,
+      "updatedAt": "2026-12-03T04:53:03Z",
+      "merged": false,
+      "author": {
+        "login": "O1sumitkumar",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1200": {
+      "number": 1200,
+      "updatedAt": "2026-12-03T07:23:03Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1201": {
+      "number": 1201,
+      "updatedAt": "2026-12-03T09:21:45Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1202": {
+      "number": 1202,
+      "updatedAt": "2026-12-03T10:53:40Z",
+      "merged": true,
+      "author": {
+        "login": "haoqunjiang",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1203": {
+      "number": 1203,
+      "updatedAt": "2026-12-03T23:49:18Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
