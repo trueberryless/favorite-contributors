@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:43:25.753Z",
+    "lastRunAt": "2026-12-09T15:19:38.792Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xNVQyMTo0MToxNlrOeINC8g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11197,6 +11197,62 @@
       },
       "reactions": {
         "total_count": 1
+      }
+    },
+    "1532": {
+      "number": 1532,
+      "user": {
+        "login": "dummdidumm",
+        "type": "User"
+      }
+    },
+    "1533": {
+      "number": 1533,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "1534": {
+      "number": 1534,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "1535": {
+      "number": 1535,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "1536": {
+      "number": 1536,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "1537": {
+      "number": 1537,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "1538": {
+      "number": 1538,
+      "user": {
+        "login": "guangdawang",
+        "type": "User"
+      }
+    },
+    "1539": {
+      "number": 1539,
+      "user": {
+        "login": "Xeltic69",
+        "type": "User"
       }
     }
   },
@@ -42561,8 +42617,8 @@
     },
     "1502": {
       "number": 1502,
-      "updatedAt": "2026-12-01T18:10:14Z",
-      "merged": false,
+      "updatedAt": "2026-12-09T09:14:00Z",
+      "merged": true,
       "author": {
         "login": "baseballyama",
         "__typename": "User"
@@ -42601,8 +42657,8 @@
     },
     "1503": {
       "number": 1503,
-      "updatedAt": "2026-12-05T19:46:27Z",
-      "merged": false,
+      "updatedAt": "2026-12-09T07:12:31Z",
+      "merged": true,
       "author": {
         "login": "jycouet",
         "__typename": "User"
@@ -42640,6 +42696,20 @@
             "state": "COMMENTED",
             "author": {
               "login": "jycouet",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
               "__typename": "User"
             }
           }
@@ -42787,8 +42857,8 @@
     },
     "1510": {
       "number": 1510,
-      "updatedAt": "2026-12-05T14:34:14Z",
-      "merged": false,
+      "updatedAt": "2026-12-09T07:27:14Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -42800,7 +42870,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1511": {
@@ -43233,7 +43311,7 @@
     },
     "1528": {
       "number": 1528,
-      "updatedAt": "2026-12-05T08:44:53Z",
+      "updatedAt": "2026-12-09T07:03:25Z",
       "merged": false,
       "author": {
         "login": "Rich-Harris",
@@ -43246,7 +43324,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1529": {
@@ -43324,8 +43410,8 @@
     },
     "1531": {
       "number": 1531,
-      "updatedAt": "2026-12-05T14:34:52Z",
-      "merged": false,
+      "updatedAt": "2026-12-09T06:43:02Z",
+      "merged": true,
       "author": {
         "login": "YouKnowChatta",
         "__typename": "User"
@@ -43344,8 +43430,128 @@
               "login": "jycouet",
               "__typename": "User"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
           }
         ]
+      }
+    },
+    "1532": {
+      "number": 1532,
+      "updatedAt": "2026-12-09T15:12:29Z",
+      "merged": false,
+      "author": {
+        "login": "dummdidumm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1533": {
+      "number": 1533,
+      "updatedAt": "2026-12-09T07:28:37Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1536": {
+      "number": 1536,
+      "updatedAt": "2026-12-09T09:12:57Z",
+      "merged": true,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1537": {
+      "number": 1537,
+      "updatedAt": "2026-12-09T09:15:59Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1539": {
+      "number": 1539,
+      "updatedAt": "2026-12-09T13:20:22Z",
+      "merged": false,
+      "author": {
+        "login": "Xeltic69",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

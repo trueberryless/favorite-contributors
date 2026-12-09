@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:42:03.633Z",
+    "lastRunAt": "2026-12-09T15:17:53.244Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0xMi0wOVQxNzoxNzoyOVrOBc1bwA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -657,6 +657,20 @@
     },
     "89": {
       "number": 89,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "90": {
+      "number": 90,
+      "user": {
+        "login": "zkochan",
+        "type": "User"
+      }
+    },
+    "91": {
+      "number": 91,
       "user": {
         "login": "dependabot[bot]",
         "type": "Bot"
@@ -2464,6 +2478,42 @@
       "number": 89,
       "updatedAt": "2026-12-01T13:54:57Z",
       "merged": true,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "90": {
+      "number": 90,
+      "updatedAt": "2026-12-08T11:11:35Z",
+      "merged": true,
+      "author": {
+        "login": "zkochan",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "91": {
+      "number": 91,
+      "updatedAt": "2026-12-08T11:30:48Z",
+      "merged": false,
       "author": {
         "login": "dependabot",
         "__typename": "Bot"
