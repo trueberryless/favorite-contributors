@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T15:55:39.688Z",
+    "lastRunAt": "2026-12-09T02:01:30.849Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNy0yMlQxNDoyOToxMFrO9OqwMQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -332,6 +332,27 @@
       "user": {
         "login": "christophehurpeau",
         "type": "User"
+      }
+    },
+    "47": {
+      "number": 47,
+      "user": {
+        "login": "meabed",
+        "type": "User"
+      }
+    },
+    "48": {
+      "number": 48,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "49": {
+      "number": 49,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -1078,6 +1099,42 @@
       "number": 44,
       "updatedAt": "2026-11-19T18:18:43Z",
       "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "48": {
+      "number": 48,
+      "updatedAt": "2026-12-08T06:21:03Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "49": {
+      "number": 49,
+      "updatedAt": "2026-12-08T06:36:54Z",
+      "merged": false,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"

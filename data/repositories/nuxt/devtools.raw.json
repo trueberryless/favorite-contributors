@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:41:20.564Z",
+    "lastRunAt": "2026-12-09T02:04:59.242Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNy0xNFQyMToxODo0NVrOOVF6Qg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8918,6 +8918,33 @@
       "number": 1189,
       "user": {
         "login": "lutejka",
+        "type": "User"
+      }
+    },
+    "1190": {
+      "number": 1190,
+      "user": {
+        "login": "fahadkhandev",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1191": {
+      "number": 1191,
+      "user": {
+        "login": "April-Gras",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1192": {
+      "number": 1192,
+      "user": {
+        "login": "ofri-peretz",
         "type": "User"
       }
     }
@@ -24926,6 +24953,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1192": {
+      "number": 1192,
+      "updatedAt": "2026-12-08T19:33:11Z",
+      "merged": false,
+      "author": {
+        "login": "ofri-peretz",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

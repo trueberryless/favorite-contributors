@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:41:24.377Z",
+    "lastRunAt": "2026-12-09T02:05:03.588Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0xNVQxMzowNDoyOFrOSggPtw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13301,6 +13301,65 @@
       },
       "reactions": {
         "total_count": 1
+      }
+    },
+    "1735": {
+      "number": 1735,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1736": {
+      "number": 1736,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      }
+    },
+    "1737": {
+      "number": 1737,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1738": {
+      "number": 1738,
+      "user": {
+        "login": "SelikBready",
+        "type": "User"
+      }
+    },
+    "1739": {
+      "number": 1739,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 3
+      }
+    },
+    "1740": {
+      "number": 1740,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1741": {
+      "number": 1741,
+      "user": {
+        "login": "HugoRCD",
+        "type": "User"
+      }
+    },
+    "1742": {
+      "number": 1742,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -45352,7 +45411,7 @@
     },
     "1663": {
       "number": 1663,
-      "updatedAt": "2026-11-30T15:48:05Z",
+      "updatedAt": "2026-12-07T10:35:26Z",
       "merged": false,
       "author": {
         "login": "atinux",
@@ -47035,7 +47094,7 @@
     },
     "1721": {
       "number": 1721,
-      "updatedAt": "2026-12-06T19:36:02Z",
+      "updatedAt": "2026-12-08T16:14:12Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -47193,8 +47252,8 @@
     },
     "1730": {
       "number": 1730,
-      "updatedAt": "2026-12-06T17:40:03Z",
-      "merged": false,
+      "updatedAt": "2026-12-07T09:58:55Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -47206,7 +47265,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1731": {
@@ -47277,6 +47344,171 @@
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1735": {
+      "number": 1735,
+      "updatedAt": "2026-12-07T11:08:26Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1736": {
+      "number": 1736,
+      "updatedAt": "2026-12-07T12:56:31Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1737": {
+      "number": 1737,
+      "updatedAt": "2026-12-07T11:42:43Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1739": {
+      "number": 1739,
+      "updatedAt": "2026-12-08T16:14:01Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 3
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1740": {
+      "number": 1740,
+      "updatedAt": "2026-12-09T00:19:58Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1741": {
+      "number": 1741,
+      "updatedAt": "2026-12-08T14:56:28Z",
+      "merged": false,
+      "author": {
+        "login": "HugoRCD",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1742": {
+      "number": 1742,
+      "updatedAt": "2026-12-08T16:14:17Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

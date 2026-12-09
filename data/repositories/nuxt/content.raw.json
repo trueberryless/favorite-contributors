@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:41:18.434Z",
+    "lastRunAt": "2026-12-09T02:04:55.243Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0wM1QxMjowOToxOFrOGJYZEQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -27774,6 +27774,13 @@
       "number": 3955,
       "user": {
         "login": "mnenie",
+        "type": "User"
+      }
+    },
+    "3956": {
+      "number": 3956,
+      "user": {
+        "login": "larbish",
         "type": "User"
       }
     }
@@ -72508,7 +72515,7 @@
     },
     "3864": {
       "number": 3864,
-      "updatedAt": "2026-11-30T17:09:39Z",
+      "updatedAt": "2026-12-08T03:05:45Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -72710,7 +72717,7 @@
     },
     "3874": {
       "number": 3874,
-      "updatedAt": "2026-12-03T23:10:56Z",
+      "updatedAt": "2026-12-08T03:06:04Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -73020,7 +73027,7 @@
     },
     "3888": {
       "number": 3888,
-      "updatedAt": "2026-12-03T23:10:04Z",
+      "updatedAt": "2026-12-08T03:04:37Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -73569,7 +73576,7 @@
     },
     "3908": {
       "number": 3908,
-      "updatedAt": "2026-12-04T14:00:09Z",
+      "updatedAt": "2026-12-08T03:06:56Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -73924,8 +73931,8 @@
     },
     "3925": {
       "number": 3925,
-      "updatedAt": "2026-11-18T14:56:09Z",
-      "merged": false,
+      "updatedAt": "2026-12-07T10:13:46Z",
+      "merged": true,
       "author": {
         "login": "rizen",
         "__typename": "User"
@@ -73950,6 +73957,13 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "farnabaz",
+              "__typename": "User"
             }
           }
         ]
@@ -74192,7 +74206,7 @@
     },
     "3932": {
       "number": 3932,
-      "updatedAt": "2026-12-04T13:55:14Z",
+      "updatedAt": "2026-12-07T14:58:12Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -74339,7 +74353,7 @@
     },
     "3938": {
       "number": 3938,
-      "updatedAt": "2026-12-03T23:11:03Z",
+      "updatedAt": "2026-12-08T03:05:34Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -74357,7 +74371,7 @@
     },
     "3939": {
       "number": 3939,
-      "updatedAt": "2026-12-03T23:12:24Z",
+      "updatedAt": "2026-12-07T10:21:24Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -74630,8 +74644,8 @@
     },
     "3948": {
       "number": 3948,
-      "updatedAt": "2026-12-02T12:30:02Z",
-      "merged": false,
+      "updatedAt": "2026-12-07T14:57:49Z",
+      "merged": true,
       "author": {
         "login": "ankur-arch",
         "__typename": "User"
@@ -74649,6 +74663,20 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ankur-arch",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "farnabaz",
+              "__typename": "User"
             }
           }
         ]
@@ -74820,14 +74848,47 @@
     },
     "3954": {
       "number": 3954,
-      "updatedAt": "2026-12-04T17:47:11Z",
-      "merged": false,
+      "updatedAt": "2026-12-07T10:10:20Z",
+      "merged": true,
       "author": {
         "login": "aslanmuradov",
         "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "farnabaz",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3956": {
+      "number": 3956,
+      "updatedAt": "2026-12-07T15:30:14Z",
+      "merged": false,
+      "author": {
+        "login": "larbish",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

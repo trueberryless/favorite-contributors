@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:41:23.453Z",
+    "lastRunAt": "2026-12-09T02:05:01.906Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wMy0xNFQxMzo0NToyN1rON_gp8A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8036,6 +8036,20 @@
         "login": "harlan-zw",
         "type": "User"
       }
+    },
+    "1008": {
+      "number": 1008,
+      "user": {
+        "login": "harlan-zw",
+        "type": "User"
+      }
+    },
+    "1009": {
+      "number": 1009,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
     }
   },
   "prs": {
@@ -13471,7 +13485,7 @@
     },
     "450": {
       "number": 450,
-      "updatedAt": "2026-12-02T18:19:33Z",
+      "updatedAt": "2026-12-08T01:18:38Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23272,7 +23286,7 @@
     },
     "952": {
       "number": 952,
-      "updatedAt": "2026-12-06T07:08:46Z",
+      "updatedAt": "2026-12-08T22:18:00Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23588,7 +23602,7 @@
     },
     "965": {
       "number": 965,
-      "updatedAt": "2026-12-02T17:52:48Z",
+      "updatedAt": "2026-12-08T01:18:31Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23642,7 +23656,7 @@
     },
     "968": {
       "number": 968,
-      "updatedAt": "2026-11-30T19:26:21Z",
+      "updatedAt": "2026-12-08T01:18:26Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23660,7 +23674,7 @@
     },
     "969": {
       "number": 969,
-      "updatedAt": "2026-12-02T18:14:49Z",
+      "updatedAt": "2026-12-08T01:16:56Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23740,7 +23754,7 @@
     },
     "975": {
       "number": 975,
-      "updatedAt": "2026-12-02T07:48:21Z",
+      "updatedAt": "2026-12-08T01:18:23Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23758,7 +23772,7 @@
     },
     "976": {
       "number": 976,
-      "updatedAt": "2026-12-02T17:52:10Z",
+      "updatedAt": "2026-12-08T01:18:25Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -24094,7 +24108,7 @@
     },
     "988": {
       "number": 988,
-      "updatedAt": "2026-11-30T19:23:10Z",
+      "updatedAt": "2026-12-08T01:10:02Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -24344,7 +24358,7 @@
     },
     "1000": {
       "number": 1000,
-      "updatedAt": "2026-12-02T18:17:56Z",
+      "updatedAt": "2026-12-08T01:16:07Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -24599,6 +24613,64 @@
       "author": {
         "login": "harlan-zw",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1008": {
+      "number": 1008,
+      "updatedAt": "2026-12-07T03:52:57Z",
+      "merged": true,
+      "author": {
+        "login": "harlan-zw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "harlan-zw",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "harlan-zw",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1009": {
+      "number": 1009,
+      "updatedAt": "2026-12-08T01:18:34Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:41:16.816Z",
+    "lastRunAt": "2026-12-09T02:04:54.522Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wOC0yNlQxNjo0NzoxM1rOEoT8zA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13153,6 +13153,20 @@
     },
     "1905": {
       "number": 1905,
+      "user": {
+        "login": "yamachi4416",
+        "type": "User"
+      }
+    },
+    "1906": {
+      "number": 1906,
+      "user": {
+        "login": "yamachi4416",
+        "type": "User"
+      }
+    },
+    "1907": {
+      "number": 1907,
       "user": {
         "login": "yamachi4416",
         "type": "User"
@@ -43071,7 +43085,7 @@
     },
     "1887": {
       "number": 1887,
-      "updatedAt": "2026-12-06T19:28:10Z",
+      "updatedAt": "2026-12-08T18:39:32Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -43115,7 +43129,7 @@
     },
     "1890": {
       "number": 1890,
-      "updatedAt": "2026-12-04T16:34:54Z",
+      "updatedAt": "2026-12-07T22:02:42Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -43466,7 +43480,7 @@
     },
     "1900": {
       "number": 1900,
-      "updatedAt": "2026-12-06T19:35:27Z",
+      "updatedAt": "2026-12-08T18:40:08Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -43602,6 +43616,65 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1906": {
+      "number": 1906,
+      "updatedAt": "2026-12-08T22:10:37Z",
+      "merged": false,
+      "author": {
+        "login": "yamachi4416",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1907": {
+      "number": 1907,
+      "updatedAt": "2026-12-08T12:41:32Z",
+      "merged": false,
+      "author": {
+        "login": "yamachi4416",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

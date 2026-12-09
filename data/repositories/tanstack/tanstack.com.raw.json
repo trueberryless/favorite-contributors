@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T15:55:33.545Z",
+    "lastRunAt": "2026-12-09T02:01:24.294Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMi0wM1QwMzoyNDo0OFrOIJWaww==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11863,6 +11863,34 @@
       "number": 1651,
       "user": {
         "login": "Abeuty",
+        "type": "User"
+      }
+    },
+    "1652": {
+      "number": 1652,
+      "user": {
+        "login": "AlemTuzlak",
+        "type": "User"
+      }
+    },
+    "1653": {
+      "number": 1653,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "1654": {
+      "number": 1654,
+      "user": {
+        "login": "jhislop-design",
+        "type": "User"
+      }
+    },
+    "1655": {
+      "number": 1655,
+      "user": {
+        "login": "tannerlinsley",
         "type": "User"
       }
     }
@@ -32310,7 +32338,7 @@
     },
     "1075": {
       "number": 1075,
-      "updatedAt": "2026-10-26T18:34:44Z",
+      "updatedAt": "2026-12-07T17:50:57Z",
       "merged": true,
       "author": {
         "login": "Abeuty",
@@ -32384,6 +32412,13 @@
             "state": "APPROVED",
             "author": {
               "login": "suchat12052528-ctrl",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "hmafridy1-sketch",
               "__typename": "User"
             }
           }
@@ -38490,7 +38525,7 @@
     },
     "1364": {
       "number": 1364,
-      "updatedAt": "2026-11-19T11:03:37Z",
+      "updatedAt": "2026-12-08T16:10:12Z",
       "merged": false,
       "author": {
         "login": "KayleeWilliams",
@@ -38504,6 +38539,41 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
@@ -44856,8 +44926,8 @@
     },
     "1651": {
       "number": 1651,
-      "updatedAt": "2026-12-05T22:32:33Z",
-      "merged": false,
+      "updatedAt": "2026-12-08T22:02:58Z",
+      "merged": true,
       "author": {
         "login": "Abeuty",
         "__typename": "User"
@@ -44876,8 +44946,95 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
           }
         ]
+      }
+    },
+    "1652": {
+      "number": 1652,
+      "updatedAt": "2026-12-07T16:05:40Z",
+      "merged": false,
+      "author": {
+        "login": "AlemTuzlak",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1653": {
+      "number": 1653,
+      "updatedAt": "2026-12-07T21:17:50Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1654": {
+      "number": 1654,
+      "updatedAt": "2026-12-08T02:38:32Z",
+      "merged": false,
+      "author": {
+        "login": "jhislop-design",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1655": {
+      "number": 1655,
+      "updatedAt": "2026-12-08T18:53:39Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

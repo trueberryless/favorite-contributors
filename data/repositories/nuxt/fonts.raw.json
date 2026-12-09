@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T22:41:26.197Z",
+    "lastRunAt": "2026-12-09T02:05:05.939Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wMi0xOVQyMzoyOTo0OFrOZ1J0_g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7281,6 +7281,13 @@
       "number": 994,
       "user": {
         "login": "davidschubert",
+        "type": "User"
+      }
+    },
+    "995": {
+      "number": 995,
+      "user": {
+        "login": "shaheryar-ahmed-ten",
         "type": "User"
       }
     }
@@ -27255,6 +27262,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "995": {
+      "number": 995,
+      "updatedAt": "2026-12-08T23:13:24Z",
+      "merged": false,
+      "author": {
+        "login": "shaheryar-ahmed-ten",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-06T15:57:11.578Z",
+    "lastRunAt": "2026-12-09T02:03:17.027Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xN1QyMjo1ODo0NFrOeKY8tA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2172,6 +2172,13 @@
       "number": 303,
       "user": {
         "login": "zula321",
+        "type": "User"
+      }
+    },
+    "304": {
+      "number": 304,
+      "user": {
+        "login": "0xque",
         "type": "User"
       }
     }
@@ -6681,6 +6688,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "304": {
+      "number": 304,
+      "updatedAt": "2026-12-07T16:23:17Z",
+      "merged": false,
+      "author": {
+        "login": "0xque",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
