@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-07T16:03:08.731Z",
+    "lastRunAt": "2026-12-10T22:05:22.072Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wNS0xMVQxODozODoyMlrOBCfYWA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5635,6 +5635,55 @@
       "user": {
         "login": "allcontributors[bot]",
         "type": "Bot"
+      }
+    },
+    "769": {
+      "number": 769,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "770": {
+      "number": 770,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "771": {
+      "number": 771,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "772": {
+      "number": 772,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "773": {
+      "number": 773,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "774": {
+      "number": 774,
+      "user": {
+        "login": "michaelfaith",
+        "type": "User"
+      }
+    },
+    "775": {
+      "number": 775,
+      "user": {
+        "login": "michaelfaith",
+        "type": "User"
       }
     }
   },
@@ -17459,7 +17508,7 @@
     },
     "571": {
       "number": 571,
-      "updatedAt": "2026-12-01T14:05:36Z",
+      "updatedAt": "2026-12-10T18:23:41Z",
       "merged": false,
       "author": {
         "login": "JoshuaKGoldberg",
@@ -17552,6 +17601,13 @@
           },
           {
             "state": "COMMENTED",
+            "author": {
+              "login": "michaelfaith",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "michaelfaith",
               "__typename": "User"
@@ -21098,7 +21154,7 @@
     },
     "760": {
       "number": 760,
-      "updatedAt": "2026-12-07T00:03:10Z",
+      "updatedAt": "2026-12-08T20:46:39Z",
       "merged": false,
       "author": {
         "login": "TruTruMaster",
@@ -21111,7 +21167,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "michaelfaith",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "TruTruMaster",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "761": {
@@ -21206,8 +21277,8 @@
     },
     "766": {
       "number": 766,
-      "updatedAt": "2026-12-07T12:01:54Z",
-      "merged": false,
+      "updatedAt": "2026-12-10T02:55:02Z",
+      "merged": true,
       "author": {
         "login": "allcontributors",
         "__typename": "Bot"
@@ -21219,13 +21290,47 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "lwasser",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "767": {
       "number": 767,
-      "updatedAt": "2026-12-07T12:02:18Z",
+      "updatedAt": "2026-12-10T02:55:19Z",
       "merged": false,
+      "author": {
+        "login": "allcontributors",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "lwasser",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "768": {
+      "number": 768,
+      "updatedAt": "2026-12-10T18:21:14Z",
+      "merged": true,
       "author": {
         "login": "allcontributors",
         "__typename": "Bot"
@@ -21240,16 +21345,132 @@
         "nodes": []
       }
     },
-    "768": {
-      "number": 768,
-      "updatedAt": "2026-12-07T12:07:42Z",
-      "merged": false,
+    "769": {
+      "number": 769,
+      "updatedAt": "2026-12-08T17:47:52Z",
+      "merged": true,
       "author": {
-        "login": "allcontributors",
+        "login": "renovate",
         "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "770": {
+      "number": 770,
+      "updatedAt": "2026-12-09T01:43:52Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "771": {
+      "number": 771,
+      "updatedAt": "2026-12-10T02:56:37Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "772": {
+      "number": 772,
+      "updatedAt": "2026-12-09T19:02:19Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "773": {
+      "number": 773,
+      "updatedAt": "2026-12-10T18:22:56Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "774": {
+      "number": 774,
+      "updatedAt": "2026-12-10T18:29:14Z",
+      "merged": false,
+      "author": {
+        "login": "michaelfaith",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "michaelfaith",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "775": {
+      "number": 775,
+      "updatedAt": "2026-12-10T18:38:55Z",
+      "merged": false,
+      "author": {
+        "login": "michaelfaith",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0

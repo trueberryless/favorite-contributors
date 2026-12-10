@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-08T04:57:12.538Z",
+    "lastRunAt": "2026-12-10T22:07:26.594Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0xMS0wNVQxNzowMjo1NFrOXm0cPA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8176,6 +8176,20 @@
       "number": 1230,
       "user": {
         "login": "haohaaaa",
+        "type": "User"
+      }
+    },
+    "1231": {
+      "number": 1231,
+      "user": {
+        "login": "ematipico",
+        "type": "User"
+      }
+    },
+    "1232": {
+      "number": 1232,
+      "user": {
+        "login": "ematipico",
         "type": "User"
       }
     }
@@ -24433,8 +24447,8 @@
     },
     "1199": {
       "number": 1199,
-      "updatedAt": "2026-11-29T18:43:04Z",
-      "merged": false,
+      "updatedAt": "2026-12-09T11:17:50Z",
+      "merged": true,
       "author": {
         "login": "nhedger",
         "__typename": "User"
@@ -24458,6 +24472,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "nhedger",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ematipico",
               "__typename": "User"
             }
           }
@@ -24538,7 +24559,7 @@
     },
     "1205": {
       "number": 1205,
-      "updatedAt": "2026-12-07T21:59:22Z",
+      "updatedAt": "2026-12-09T11:13:40Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -24912,6 +24933,58 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1231": {
+      "number": 1231,
+      "updatedAt": "2026-12-09T11:38:15Z",
+      "merged": true,
+      "author": {
+        "login": "ematipico",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "nhedger",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1232": {
+      "number": 1232,
+      "updatedAt": "2026-12-09T11:13:04Z",
+      "merged": true,
+      "author": {
+        "login": "ematipico",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "nhedger",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

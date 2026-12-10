@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-08T04:57:14.693Z",
+    "lastRunAt": "2026-12-10T22:07:29.072Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNC0wOFQxOTozOToyMlrObAzomw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -33943,6 +33943,34 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "4842": {
+      "number": 4842,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "4843": {
+      "number": 4843,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "4844": {
+      "number": 4844,
+      "user": {
+        "login": "ematipico",
+        "type": "User"
+      }
+    },
+    "4845": {
+      "number": 4845,
+      "user": {
+        "login": "ematipico",
+        "type": "User"
       }
     }
   },
@@ -128459,7 +128487,7 @@
     },
     "4751": {
       "number": 4751,
-      "updatedAt": "2026-11-24T13:11:47Z",
+      "updatedAt": "2026-12-10T06:48:55Z",
       "merged": false,
       "author": {
         "login": "ematipico",
@@ -129539,7 +129567,7 @@
     },
     "4807": {
       "number": 4807,
-      "updatedAt": "2026-12-08T04:29:38Z",
+      "updatedAt": "2026-12-10T01:59:05Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -129680,7 +129708,7 @@
     },
     "4814": {
       "number": 4814,
-      "updatedAt": "2026-11-30T11:52:22Z",
+      "updatedAt": "2026-12-09T06:27:35Z",
       "merged": false,
       "author": {
         "login": "Tsfuture2",
@@ -130040,7 +130068,7 @@
     },
     "4829": {
       "number": 4829,
-      "updatedAt": "2026-12-07T15:50:41Z",
+      "updatedAt": "2026-12-08T19:08:21Z",
       "merged": false,
       "author": {
         "login": "jdanyow",
@@ -130059,6 +130087,13 @@
             "author": {
               "login": "yanthomasdev",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
             }
           }
         ]
@@ -130289,6 +130324,86 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "4842": {
+      "number": 4842,
+      "updatedAt": "2026-12-08T10:05:47Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4843": {
+      "number": 4843,
+      "updatedAt": "2026-12-09T00:21:41Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4844": {
+      "number": 4844,
+      "updatedAt": "2026-12-09T10:20:33Z",
+      "merged": true,
+      "author": {
+        "login": "ematipico",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4845": {
+      "number": 4845,
+      "updatedAt": "2026-12-10T06:45:53Z",
+      "merged": true,
+      "author": {
+        "login": "ematipico",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "yanthomasdev",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-07T16:02:30.535Z",
+    "lastRunAt": "2026-12-10T22:04:41.726Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wOS0wMlQyMDo1NDozOVrOpl321A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2462,6 +2462,20 @@
     },
     "402": {
       "number": 402,
+      "user": {
+        "login": "goulvenclech",
+        "type": "User"
+      }
+    },
+    "403": {
+      "number": 403,
+      "user": {
+        "login": "vitaliytv",
+        "type": "User"
+      }
+    },
+    "404": {
+      "number": 404,
       "user": {
         "login": "goulvenclech",
         "type": "User"
@@ -8936,8 +8950,8 @@
     },
     "396": {
       "number": 396,
-      "updatedAt": "2026-12-07T12:29:13Z",
-      "merged": false,
+      "updatedAt": "2026-12-10T21:23:56Z",
+      "merged": true,
       "author": {
         "login": "goulvenclech",
         "__typename": "User"
@@ -8962,7 +8976,7 @@
     },
     "397": {
       "number": 397,
-      "updatedAt": "2026-12-07T12:29:05Z",
+      "updatedAt": "2026-12-10T21:34:15Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -9068,8 +9082,8 @@
     },
     "402": {
       "number": 402,
-      "updatedAt": "2026-12-07T12:19:24Z",
-      "merged": false,
+      "updatedAt": "2026-12-10T21:05:35Z",
+      "merged": true,
       "author": {
         "login": "goulvenclech",
         "__typename": "User"
@@ -9082,6 +9096,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "403": {
+      "number": 403,
+      "updatedAt": "2026-12-08T17:35:47Z",
+      "merged": false,
+      "author": {
+        "login": "vitaliytv",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sampo-s-bot",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
