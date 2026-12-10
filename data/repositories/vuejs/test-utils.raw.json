@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-07T04:04:29.115Z",
+    "lastRunAt": "2026-12-10T05:53:46.911Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wMi0yNFQxMzoyMjoxMVrOFpKUmw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -21158,6 +21158,9 @@
       "user": {
         "login": "cexbrayat",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "3066": {
@@ -21318,6 +21321,20 @@
       "number": 3088,
       "user": {
         "login": "aslanmuradov",
+        "type": "User"
+      }
+    },
+    "3089": {
+      "number": 3089,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3090": {
+      "number": 3090,
+      "user": {
+        "login": "cexbrayat",
         "type": "User"
       }
     }
@@ -72587,7 +72604,7 @@
     },
     "3065": {
       "number": 3065,
-      "updatedAt": "2026-12-07T04:01:11Z",
+      "updatedAt": "2026-12-09T06:58:45Z",
       "merged": false,
       "author": {
         "login": "cexbrayat",
@@ -72597,7 +72614,7 @@
         "totalCount": 0
       },
       "reactions": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reviews": {
         "nodes": []
@@ -73005,6 +73022,50 @@
       "merged": false,
       "author": {
         "login": "aslanmuradov",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3089": {
+      "number": 3089,
+      "updatedAt": "2026-12-09T06:17:19Z",
+      "merged": true,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3090": {
+      "number": 3090,
+      "updatedAt": "2026-12-09T07:02:54Z",
+      "merged": true,
+      "author": {
+        "login": "cexbrayat",
         "__typename": "User"
       },
       "closingIssuesReferences": {

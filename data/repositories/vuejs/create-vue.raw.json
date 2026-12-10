@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-07T04:04:31.808Z",
+    "lastRunAt": "2026-12-10T05:53:50.138Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMS0xN1QwNjo1ODoyNVrOLizwBQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8668,6 +8668,62 @@
       "user": {
         "login": "btea",
         "type": "User"
+      }
+    },
+    "1206": {
+      "number": 1206,
+      "user": {
+        "login": "haoqunjiang",
+        "type": "User"
+      }
+    },
+    "1207": {
+      "number": 1207,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1208": {
+      "number": 1208,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1209": {
+      "number": 1209,
+      "user": {
+        "login": "friedman-max",
+        "type": "User"
+      }
+    },
+    "1210": {
+      "number": 1210,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1211": {
+      "number": 1211,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1212": {
+      "number": 1212,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1213": {
+      "number": 1213,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -29376,7 +29432,7 @@
     },
     "1076": {
       "number": 1076,
-      "updatedAt": "2026-12-06T00:05:26Z",
+      "updatedAt": "2026-12-09T23:26:08Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -32283,8 +32339,8 @@
     },
     "1198": {
       "number": 1198,
-      "updatedAt": "2026-12-06T00:07:00Z",
-      "merged": false,
+      "updatedAt": "2026-12-07T04:24:09Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -32297,6 +32353,13 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          },
           {
             "state": "APPROVED",
             "author": {
@@ -32445,6 +32508,190 @@
             }
           }
         ]
+      }
+    },
+    "1206": {
+      "number": 1206,
+      "updatedAt": "2026-12-08T06:41:41Z",
+      "merged": false,
+      "author": {
+        "login": "haoqunjiang",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1207": {
+      "number": 1207,
+      "updatedAt": "2026-12-08T08:18:59Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1208": {
+      "number": 1208,
+      "updatedAt": "2026-12-09T00:45:50Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1209": {
+      "number": 1209,
+      "updatedAt": "2026-12-08T23:49:48Z",
+      "merged": false,
+      "author": {
+        "login": "friedman-max",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1210": {
+      "number": 1210,
+      "updatedAt": "2026-12-09T23:26:22Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1211": {
+      "number": 1211,
+      "updatedAt": "2026-12-09T09:35:51Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "haoqunjiang",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1212": {
+      "number": 1212,
+      "updatedAt": "2026-12-09T23:26:25Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "cexbrayat",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1213": {
+      "number": 1213,
+      "updatedAt": "2026-12-10T05:36:39Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

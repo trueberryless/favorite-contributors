@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-07T15:59:59.260Z",
+    "lastRunAt": "2026-12-10T05:56:06.736Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNy0wNVQxMjo1NjowN1rOOtosNw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -65,6 +65,13 @@
       "number": 9,
       "user": {
         "login": "backwardspy",
+        "type": "User"
+      }
+    },
+    "10": {
+      "number": 10,
+      "user": {
+        "login": "journaljemmy",
         "type": "User"
       }
     }
@@ -168,6 +175,24 @@
       "merged": true,
       "author": {
         "login": "backwardspy",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10": {
+      "number": 10,
+      "updatedAt": "2026-12-08T15:43:44Z",
+      "merged": false,
+      "author": {
+        "login": "journaljemmy",
         "__typename": "User"
       },
       "closingIssuesReferences": {

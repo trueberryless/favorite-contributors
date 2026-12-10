@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-07T04:05:52.754Z",
+    "lastRunAt": "2026-12-10T05:55:22.082Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0wOFQyMzo0NDo0M1rOSZHnmg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5135,6 +5135,13 @@
       "number": 659,
       "user": {
         "login": "Abmichael01",
+        "type": "User"
+      }
+    },
+    "660": {
+      "number": 660,
+      "user": {
+        "login": "phatstraws",
         "type": "User"
       }
     }
@@ -17664,7 +17671,7 @@
     },
     "639": {
       "number": 639,
-      "updatedAt": "2026-11-30T23:43:21Z",
+      "updatedAt": "2026-12-08T22:31:08Z",
       "merged": false,
       "author": {
         "login": "bombshell-bot",
@@ -17819,8 +17826,8 @@
     },
     "647": {
       "number": 647,
-      "updatedAt": "2026-11-25T22:56:57Z",
-      "merged": false,
+      "updatedAt": "2026-12-08T22:29:43Z",
+      "merged": true,
       "author": {
         "login": "43081j",
         "__typename": "User"
@@ -17943,7 +17950,7 @@
     },
     "656": {
       "number": 656,
-      "updatedAt": "2026-12-02T16:25:45Z",
+      "updatedAt": "2026-12-08T07:07:35Z",
       "merged": false,
       "author": {
         "login": "a2499123744-del",
@@ -17961,8 +17968,8 @@
     },
     "657": {
       "number": 657,
-      "updatedAt": "2026-12-03T15:29:29Z",
-      "merged": false,
+      "updatedAt": "2026-12-08T22:23:09Z",
+      "merged": true,
       "author": {
         "login": "clean99",
         "__typename": "User"
@@ -17974,13 +17981,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "658": {
       "number": 658,
-      "updatedAt": "2026-12-03T18:46:41Z",
-      "merged": false,
+      "updatedAt": "2026-12-08T22:04:36Z",
+      "merged": true,
       "author": {
         "login": "ronavkarumsi04",
         "__typename": "User"
@@ -17998,6 +18013,13 @@
             "author": {
               "login": "copilot-pull-request-reviewer",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
             }
           }
         ]
@@ -18019,6 +18041,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "660": {
+      "number": 660,
+      "updatedAt": "2026-12-08T19:40:53Z",
+      "merged": true,
+      "author": {
+        "login": "phatstraws",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
