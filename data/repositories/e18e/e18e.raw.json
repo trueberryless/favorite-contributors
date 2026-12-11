@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-08T04:58:24.883Z",
+    "lastRunAt": "2026-12-11T11:42:50.774Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNS0wNFQxNzoyMDo0NVrObow3Ig==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10873,7 +10873,7 @@
     },
     "267": {
       "number": 267,
-      "updatedAt": "2026-12-06T10:24:19Z",
+      "updatedAt": "2026-12-10T22:38:50Z",
       "merged": false,
       "author": {
         "login": "dreyfus92",
@@ -10886,13 +10886,42 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "AlexanderKaran",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "AlexanderKaran",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "AlexanderKaran",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "AlexanderKaran",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "268": {
       "number": 268,
-      "updatedAt": "2026-12-07T22:28:34Z",
-      "merged": false,
+      "updatedAt": "2026-12-08T09:14:07Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
