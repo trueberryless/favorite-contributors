@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-09T02:01:22.051Z",
+    "lastRunAt": "2026-12-12T05:20:33.282Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0xMi0xOVQwMTo1NjoxMFrOBd7kfg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -16020,6 +16020,55 @@
       "number": 2523,
       "user": {
         "login": "ofri-peretz",
+        "type": "User"
+      }
+    },
+    "2524": {
+      "number": 2524,
+      "user": {
+        "login": "m3tinbekar",
+        "type": "User"
+      }
+    },
+    "2525": {
+      "number": 2525,
+      "user": {
+        "login": "LeCarbonator",
+        "type": "User"
+      }
+    },
+    "2526": {
+      "number": 2526,
+      "user": {
+        "login": "EnesKartal",
+        "type": "User"
+      }
+    },
+    "2527": {
+      "number": 2527,
+      "user": {
+        "login": "LeCarbonator",
+        "type": "User"
+      }
+    },
+    "2528": {
+      "number": 2528,
+      "user": {
+        "login": "LeCarbonator",
+        "type": "User"
+      }
+    },
+    "2529": {
+      "number": 2529,
+      "user": {
+        "login": "LeCarbonator",
+        "type": "User"
+      }
+    },
+    "2530": {
+      "number": 2530,
+      "user": {
+        "login": "RafuCyberSec",
         "type": "User"
       }
     }
@@ -32317,7 +32366,7 @@
     },
     "1426": {
       "number": 1426,
-      "updatedAt": "2026-05-29T19:30:12Z",
+      "updatedAt": "2026-12-10T09:07:18Z",
       "merged": false,
       "author": {
         "login": "Pascalmh",
@@ -33812,7 +33861,7 @@
     },
     "1558": {
       "number": 1558,
-      "updatedAt": "2026-08-31T15:03:03Z",
+      "updatedAt": "2026-12-09T16:51:01Z",
       "merged": false,
       "author": {
         "login": "LeCarbonator",
@@ -49042,6 +49091,186 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "2524": {
+      "number": 2524,
+      "updatedAt": "2026-12-10T08:40:17Z",
+      "merged": true,
+      "author": {
+        "login": "m3tinbekar",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "LeCarbonator",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2525": {
+      "number": 2525,
+      "updatedAt": "2026-12-10T10:35:54Z",
+      "merged": true,
+      "author": {
+        "login": "LeCarbonator",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2526": {
+      "number": 2526,
+      "updatedAt": "2026-12-11T06:57:54Z",
+      "merged": false,
+      "author": {
+        "login": "EnesKartal",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2527": {
+      "number": 2527,
+      "updatedAt": "2026-12-10T20:51:46Z",
+      "merged": true,
+      "author": {
+        "login": "LeCarbonator",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2528": {
+      "number": 2528,
+      "updatedAt": "2026-12-11T09:19:10Z",
+      "merged": true,
+      "author": {
+        "login": "LeCarbonator",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2529": {
+      "number": 2529,
+      "updatedAt": "2026-12-11T12:22:36Z",
+      "merged": false,
+      "author": {
+        "login": "LeCarbonator",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2530": {
+      "number": 2530,
+      "updatedAt": "2026-12-11T22:16:38Z",
+      "merged": false,
+      "author": {
+        "login": "RafuCyberSec",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
