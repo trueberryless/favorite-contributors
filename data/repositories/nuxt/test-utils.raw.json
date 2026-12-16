@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-12T20:59:36.374Z",
+    "lastRunAt": "2026-12-16T17:30:07.496Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wOC0yNlQxNjo0NzoxM1rOEoT8zA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13206,6 +13206,13 @@
         "login": "Q16solver",
         "type": "User"
       }
+    },
+    "1913": {
+      "number": 1913,
+      "user": {
+        "login": "yamachi4416",
+        "type": "User"
+      }
     }
   },
   "prs": {
@@ -20892,7 +20899,7 @@
     },
     "881": {
       "number": 881,
-      "updatedAt": "2024-11-28T09:35:34Z",
+      "updatedAt": "2026-12-16T14:47:51Z",
       "merged": false,
       "author": {
         "login": "Barbapapazes",
@@ -43844,7 +43851,7 @@
     },
     "1911": {
       "number": 1911,
-      "updatedAt": "2026-12-11T23:13:19Z",
+      "updatedAt": "2026-12-16T14:50:42Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -43858,6 +43865,46 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1913": {
+      "number": 1913,
+      "updatedAt": "2026-12-13T06:48:59Z",
+      "merged": false,
+      "author": {
+        "login": "yamachi4416",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yamachi4416",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

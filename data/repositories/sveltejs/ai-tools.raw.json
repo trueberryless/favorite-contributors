@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-13T09:02:53.227Z",
+    "lastRunAt": "2026-12-16T17:33:08.406Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wOS0xNlQwODoxMDo1M1rOqKWCXQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2358,6 +2358,20 @@
       "number": 328,
       "user": {
         "login": "banksythequantLab",
+        "type": "User"
+      }
+    },
+    "329": {
+      "number": 329,
+      "user": {
+        "login": "Cdddo",
+        "type": "User"
+      }
+    },
+    "330": {
+      "number": 330,
+      "user": {
+        "login": "paoloricciuti",
         "type": "User"
       }
     }
@@ -6092,7 +6106,7 @@
     },
     "150": {
       "number": 150,
-      "updatedAt": "2026-12-12T10:06:33Z",
+      "updatedAt": "2026-12-16T00:55:56Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -8834,7 +8848,7 @@
     },
     "259": {
       "number": 259,
-      "updatedAt": "2026-11-30T16:29:40Z",
+      "updatedAt": "2026-12-16T00:57:00Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -10161,7 +10175,7 @@
     },
     "326": {
       "number": 326,
-      "updatedAt": "2026-11-26T16:02:24Z",
+      "updatedAt": "2026-12-14T22:57:47Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -10175,6 +10189,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "330": {
+      "number": 330,
+      "updatedAt": "2026-12-14T22:56:13Z",
+      "merged": true,
+      "author": {
+        "login": "paoloricciuti",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-12T20:59:43.854Z",
+    "lastRunAt": "2026-12-16T17:30:16.670Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wOS0wNlQxMDo1MToxMFrOPmaFBg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4643,6 +4643,20 @@
       "number": 602,
       "user": {
         "login": "SHANNWD",
+        "type": "User"
+      }
+    },
+    "603": {
+      "number": 603,
+      "user": {
+        "login": "rcolman6",
+        "type": "User"
+      }
+    },
+    "604": {
+      "number": 604,
+      "user": {
+        "login": "benjamincanac",
         "type": "User"
       }
     }
@@ -11528,6 +11542,50 @@
       "merged": false,
       "author": {
         "login": "SHANNWD",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "603": {
+      "number": 603,
+      "updatedAt": "2026-12-13T05:31:21Z",
+      "merged": false,
+      "author": {
+        "login": "rcolman6",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "604": {
+      "number": 604,
+      "updatedAt": "2026-12-16T15:48:21Z",
+      "merged": false,
+      "author": {
+        "login": "benjamincanac",
         "__typename": "User"
       },
       "closingIssuesReferences": {

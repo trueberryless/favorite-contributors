@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-13T09:02:53.187Z",
+    "lastRunAt": "2026-12-16T17:33:08.345Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xNVQyMTo0MToxNlrOeINC8g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11413,6 +11413,118 @@
       "number": 1562,
       "user": {
         "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1563": {
+      "number": 1563,
+      "user": {
+        "login": "ChinesePrince07",
+        "type": "User"
+      }
+    },
+    "1564": {
+      "number": 1564,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1565": {
+      "number": 1565,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1566": {
+      "number": 1566,
+      "user": {
+        "login": "gimmixAT",
+        "type": "User"
+      }
+    },
+    "1567": {
+      "number": 1567,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
+      }
+    },
+    "1568": {
+      "number": 1568,
+      "user": {
+        "login": "wubeZ",
+        "type": "User"
+      }
+    },
+    "1569": {
+      "number": 1569,
+      "user": {
+        "login": "wubeZ",
+        "type": "User"
+      }
+    },
+    "1570": {
+      "number": 1570,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "1571": {
+      "number": 1571,
+      "user": {
+        "login": "dummdidumm",
+        "type": "User"
+      }
+    },
+    "1572": {
+      "number": 1572,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "1573": {
+      "number": 1573,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "1574": {
+      "number": 1574,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1575": {
+      "number": 1575,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
+      }
+    },
+    "1576": {
+      "number": 1576,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1577": {
+      "number": 1577,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1578": {
+      "number": 1578,
+      "user": {
+        "login": "manuel3108",
         "type": "User"
       }
     }
@@ -40158,7 +40270,7 @@
     },
     "1381": {
       "number": 1381,
-      "updatedAt": "2026-11-15T13:04:16Z",
+      "updatedAt": "2026-12-16T15:35:45Z",
       "merged": false,
       "author": {
         "login": "manuel3108",
@@ -40171,7 +40283,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1383": {
@@ -40486,8 +40606,8 @@
     },
     "1397": {
       "number": 1397,
-      "updatedAt": "2026-11-15T12:48:41Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T11:58:22Z",
+      "merged": true,
       "author": {
         "login": "jycouet",
         "__typename": "User"
@@ -40499,7 +40619,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1398": {
@@ -43095,7 +43223,7 @@
     },
     "1514": {
       "number": 1514,
-      "updatedAt": "2026-12-12T13:33:52Z",
+      "updatedAt": "2026-12-16T07:48:21Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -43127,6 +43255,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "manuel3108",
               "__typename": "User"
             }
           }
@@ -43604,7 +43739,7 @@
     },
     "1532": {
       "number": 1532,
-      "updatedAt": "2026-12-11T23:53:56Z",
+      "updatedAt": "2026-12-15T10:46:05Z",
       "merged": false,
       "author": {
         "login": "dummdidumm",
@@ -44151,8 +44286,8 @@
     },
     "1558": {
       "number": 1558,
-      "updatedAt": "2026-12-12T06:49:33Z",
-      "merged": false,
+      "updatedAt": "2026-12-15T06:10:37Z",
+      "merged": true,
       "author": {
         "login": "sacrosanctic",
         "__typename": "User"
@@ -44164,12 +44299,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1559": {
       "number": 1559,
-      "updatedAt": "2026-12-12T14:21:03Z",
+      "updatedAt": "2026-12-16T16:44:06Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -44182,12 +44325,27 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1560": {
       "number": 1560,
-      "updatedAt": "2026-12-12T18:23:15Z",
+      "updatedAt": "2026-12-15T20:23:55Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -44213,7 +44371,7 @@
     },
     "1561": {
       "number": 1561,
-      "updatedAt": "2026-12-12T15:34:55Z",
+      "updatedAt": "2026-12-16T15:24:52Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -44233,13 +44391,34 @@
               "login": "teemingc",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "1562": {
       "number": 1562,
-      "updatedAt": "2026-12-12T21:14:17Z",
+      "updatedAt": "2026-12-14T00:41:25Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -44253,6 +44432,373 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1563": {
+      "number": 1563,
+      "updatedAt": "2026-12-16T09:07:45Z",
+      "merged": true,
+      "author": {
+        "login": "ChinesePrince07",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1564": {
+      "number": 1564,
+      "updatedAt": "2026-12-14T00:40:54Z",
+      "merged": false,
+      "author": {
+        "login": "sacrosanctic",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1565": {
+      "number": 1565,
+      "updatedAt": "2026-12-16T15:32:12Z",
+      "merged": true,
+      "author": {
+        "login": "sacrosanctic",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1567": {
+      "number": 1567,
+      "updatedAt": "2026-12-15T17:08:29Z",
+      "merged": false,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1568": {
+      "number": 1568,
+      "updatedAt": "2026-12-16T08:18:03Z",
+      "merged": true,
+      "author": {
+        "login": "wubeZ",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1569": {
+      "number": 1569,
+      "updatedAt": "2026-12-16T08:18:03Z",
+      "merged": true,
+      "author": {
+        "login": "wubeZ",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1570": {
+      "number": 1570,
+      "updatedAt": "2026-12-16T15:53:29Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1571": {
+      "number": 1571,
+      "updatedAt": "2026-12-16T06:36:54Z",
+      "merged": true,
+      "author": {
+        "login": "dummdidumm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1572": {
+      "number": 1572,
+      "updatedAt": "2026-12-16T10:16:01Z",
+      "merged": true,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1573": {
+      "number": 1573,
+      "updatedAt": "2026-12-15T16:18:38Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1574": {
+      "number": 1574,
+      "updatedAt": "2026-12-16T06:33:05Z",
+      "merged": true,
+      "author": {
+        "login": "sacrosanctic",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "jycouet",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1575": {
+      "number": 1575,
+      "updatedAt": "2026-12-16T15:58:20Z",
+      "merged": false,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1576": {
+      "number": 1576,
+      "updatedAt": "2026-12-16T07:22:52Z",
+      "merged": true,
+      "author": {
+        "login": "sacrosanctic",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "manuel3108",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1578": {
+      "number": 1578,
+      "updatedAt": "2026-12-16T15:52:53Z",
+      "merged": true,
+      "author": {
+        "login": "manuel3108",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

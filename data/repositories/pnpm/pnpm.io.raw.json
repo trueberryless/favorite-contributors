@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-12T21:00:32.848Z",
+    "lastRunAt": "2026-12-16T17:31:10.254Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wNy0wNlQyMDo0MjowOFrOB7QF9A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7485,6 +7485,16 @@
       "number": 1004,
       "user": {
         "login": "naman-sharma12345",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1005": {
+      "number": 1005,
+      "user": {
+        "login": "THEclaudi1",
         "type": "User"
       },
       "reactions": {
@@ -30461,7 +30471,7 @@
     },
     "994": {
       "number": 994,
-      "updatedAt": "2026-11-12T18:47:47Z",
+      "updatedAt": "2026-12-15T01:06:23Z",
       "merged": true,
       "author": {
         "login": "zkochan",
@@ -30656,7 +30666,7 @@
     },
     "998": {
       "number": 998,
-      "updatedAt": "2026-11-22T21:12:26Z",
+      "updatedAt": "2026-12-15T01:25:06Z",
       "merged": true,
       "author": {
         "login": "zkochan",
@@ -31082,6 +31092,39 @@
           },
           {
             "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1005": {
+      "number": 1005,
+      "updatedAt": "2026-12-13T06:33:23Z",
+      "merged": false,
+      "author": {
+        "login": "THEclaudi1",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"

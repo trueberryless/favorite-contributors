@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-12T21:00:35.265Z",
+    "lastRunAt": "2026-12-16T17:31:12.671Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNS0xMVQxNjo0NTozOVrO2k91Kg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -965,6 +965,40 @@
       "number": 116,
       "user": {
         "login": "zkochan",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "117": {
+      "number": 117,
+      "user": {
+        "login": "benjavicente",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "118": {
+      "number": 118,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "119": {
+      "number": 119,
+      "user": {
+        "login": "benjavicente",
+        "type": "User"
+      }
+    },
+    "120": {
+      "number": 120,
+      "user": {
+        "login": "benjavicente",
         "type": "User"
       },
       "reactions": {
@@ -4678,6 +4712,101 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "117": {
+      "number": 117,
+      "updatedAt": "2026-12-16T17:26:09Z",
+      "merged": false,
+      "author": {
+        "login": "benjavicente",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "118": {
+      "number": 118,
+      "updatedAt": "2026-12-16T01:39:28Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "119": {
+      "number": 119,
+      "updatedAt": "2026-12-16T17:26:20Z",
+      "merged": false,
+      "author": {
+        "login": "benjavicente",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "120": {
+      "number": 120,
+      "updatedAt": "2026-12-16T17:28:50Z",
+      "merged": false,
+      "author": {
+        "login": "benjavicente",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

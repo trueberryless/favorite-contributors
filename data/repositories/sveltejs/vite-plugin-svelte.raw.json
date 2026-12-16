@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-13T09:02:49.771Z",
+    "lastRunAt": "2026-12-16T17:33:05.138Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wMy0xOVQyMzoyNjowM1rOI5EfKQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10528,6 +10528,20 @@
       },
       "reactions": {
         "total_count": 1
+      }
+    },
+    "1470": {
+      "number": 1470,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1471": {
+      "number": 1471,
+      "user": {
+        "login": "FreHu",
+        "type": "User"
       }
     }
   },
@@ -38926,7 +38940,7 @@
     },
     "1375": {
       "number": 1375,
-      "updatedAt": "2026-12-12T09:23:03Z",
+      "updatedAt": "2026-12-16T16:29:17Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -39654,7 +39668,7 @@
     },
     "1403": {
       "number": 1403,
-      "updatedAt": "2026-12-13T06:18:19Z",
+      "updatedAt": "2026-12-16T16:29:33Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -40685,7 +40699,7 @@
     },
     "1452": {
       "number": 1452,
-      "updatedAt": "2026-12-11T19:53:36Z",
+      "updatedAt": "2026-12-16T17:13:41Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -40699,6 +40713,34 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Nic-Polumeyv",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Nic-Polumeyv",
+              "__typename": "User"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
@@ -40979,8 +41021,8 @@
     },
     "1469": {
       "number": 1469,
-      "updatedAt": "2026-12-11T03:16:56Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T16:34:46Z",
+      "merged": true,
       "author": {
         "login": "sapphi-red",
         "__typename": "User"
@@ -40992,7 +41034,41 @@
         "totalCount": 1
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1470": {
+      "number": 1470,
+      "updatedAt": "2026-12-16T16:27:45Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

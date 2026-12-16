@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-13T09:02:52.631Z",
+    "lastRunAt": "2026-12-16T17:33:08.131Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNi0xMFQxODowNzozNlrOcf8RgA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17504,6 +17504,97 @@
       "user": {
         "login": "THEclaudi1",
         "type": "User"
+      }
+    },
+    "2451": {
+      "number": 2451,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
+      }
+    },
+    "2452": {
+      "number": 2452,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2453": {
+      "number": 2453,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2454": {
+      "number": 2454,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2455": {
+      "number": 2455,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2456": {
+      "number": 2456,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2457": {
+      "number": 2457,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2458": {
+      "number": 2458,
+      "user": {
+        "login": "mdang",
+        "type": "User"
+      }
+    },
+    "2459": {
+      "number": 2459,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2460": {
+      "number": 2460,
+      "user": {
+        "login": "leereamsnyder",
+        "type": "User"
+      }
+    },
+    "2461": {
+      "number": 2461,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2462": {
+      "number": 2462,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "2463": {
+      "number": 2463,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -50492,7 +50583,7 @@
     },
     "1877": {
       "number": 1877,
-      "updatedAt": "2026-12-11T18:33:01Z",
+      "updatedAt": "2026-12-14T13:15:21Z",
       "merged": false,
       "author": {
         "login": "aymericzip",
@@ -61697,7 +61788,7 @@
     },
     "2342": {
       "number": 2342,
-      "updatedAt": "2026-12-11T17:33:07Z",
+      "updatedAt": "2026-12-14T17:57:21Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -63676,8 +63767,8 @@
     },
     "2435": {
       "number": 2435,
-      "updatedAt": "2026-12-13T01:19:25Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T23:15:56Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -63689,7 +63780,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2436": {
@@ -63984,6 +64083,287 @@
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2451": {
+      "number": 2451,
+      "updatedAt": "2026-12-14T18:07:32Z",
+      "merged": false,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "paoloricciuti",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "paoloricciuti",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2452": {
+      "number": 2452,
+      "updatedAt": "2026-12-14T09:46:58Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2453": {
+      "number": 2453,
+      "updatedAt": "2026-12-14T13:34:36Z",
+      "merged": true,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Nic-Polumeyv",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2454": {
+      "number": 2454,
+      "updatedAt": "2026-12-14T13:39:45Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2455": {
+      "number": 2455,
+      "updatedAt": "2026-12-14T16:45:38Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2456": {
+      "number": 2456,
+      "updatedAt": "2026-12-14T17:24:21Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2457": {
+      "number": 2457,
+      "updatedAt": "2026-12-14T16:50:04Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2458": {
+      "number": 2458,
+      "updatedAt": "2026-12-14T18:33:44Z",
+      "merged": true,
+      "author": {
+        "login": "mdang",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2459": {
+      "number": 2459,
+      "updatedAt": "2026-12-15T13:43:35Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2461": {
+      "number": 2461,
+      "updatedAt": "2026-12-16T10:43:24Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2463": {
+      "number": 2463,
+      "updatedAt": "2026-12-16T15:54:31Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

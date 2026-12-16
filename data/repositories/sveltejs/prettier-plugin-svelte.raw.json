@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-13T09:02:45.677Z",
+    "lastRunAt": "2026-12-16T17:33:00.922Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNS0wNVQxMTowNjo1MFrOEFZa7A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4391,6 +4391,27 @@
       "number": 574,
       "user": {
         "login": "MuhamadZafarSyah",
+        "type": "User"
+      }
+    },
+    "575": {
+      "number": 575,
+      "user": {
+        "login": "TheeCoderAhmed",
+        "type": "User"
+      }
+    },
+    "576": {
+      "number": 576,
+      "user": {
+        "login": "Yahiro025",
+        "type": "User"
+      }
+    },
+    "577": {
+      "number": 577,
+      "user": {
+        "login": "guru-bharadwaj20",
         "type": "User"
       }
     }
@@ -10135,6 +10156,68 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "575": {
+      "number": 575,
+      "updatedAt": "2026-12-13T21:09:57Z",
+      "merged": false,
+      "author": {
+        "login": "TheeCoderAhmed",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "576": {
+      "number": 576,
+      "updatedAt": "2026-12-15T07:24:29Z",
+      "merged": false,
+      "author": {
+        "login": "Yahiro025",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "577": {
+      "number": 577,
+      "updatedAt": "2026-12-15T14:39:57Z",
+      "merged": false,
+      "author": {
+        "login": "guru-bharadwaj20",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-12T20:59:38.347Z",
+    "lastRunAt": "2026-12-16T17:30:09.706Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wOS0zMFQxMzozMjo0NVrOHYjpvA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -18097,6 +18097,34 @@
       "number": 2416,
       "user": {
         "login": "toooni",
+        "type": "User"
+      }
+    },
+    "2417": {
+      "number": 2417,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      }
+    },
+    "2418": {
+      "number": 2418,
+      "user": {
+        "login": "lafllamme",
+        "type": "User"
+      }
+    },
+    "2419": {
+      "number": 2419,
+      "user": {
+        "login": "lafllamme",
+        "type": "User"
+      }
+    },
+    "2420": {
+      "number": 2420,
+      "user": {
+        "login": "danielroe",
         "type": "User"
       }
     }
@@ -46656,7 +46684,7 @@
     },
     "2037": {
       "number": 2037,
-      "updatedAt": "2026-11-05T09:23:38Z",
+      "updatedAt": "2026-12-14T18:12:02Z",
       "merged": false,
       "author": {
         "login": "Leon338",
@@ -55918,6 +55946,109 @@
             }
           }
         ]
+      }
+    },
+    "2417": {
+      "number": 2417,
+      "updatedAt": "2026-12-16T09:26:55Z",
+      "merged": false,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2418": {
+      "number": 2418,
+      "updatedAt": "2026-12-15T20:43:35Z",
+      "merged": false,
+      "author": {
+        "login": "lafllamme",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2419": {
+      "number": 2419,
+      "updatedAt": "2026-12-15T20:57:36Z",
+      "merged": false,
+      "author": {
+        "login": "lafllamme",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2420": {
+      "number": 2420,
+      "updatedAt": "2026-12-16T09:24:00Z",
+      "merged": false,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

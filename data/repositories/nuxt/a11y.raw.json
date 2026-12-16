@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-12T20:59:45.859Z",
+    "lastRunAt": "2026-12-16T17:30:18.908Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOS0xOFQxMDo1MDoxNVrOWonZIw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2683,6 +2683,13 @@
     },
     "376": {
       "number": 376,
+      "user": {
+        "login": "DamianGlowala",
+        "type": "User"
+      }
+    },
+    "377": {
+      "number": 377,
       "user": {
         "login": "DamianGlowala",
         "type": "User"
@@ -11174,8 +11181,8 @@
     },
     "357": {
       "number": 357,
-      "updatedAt": "2026-12-12T15:49:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-15T10:34:15Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -11187,7 +11194,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "358": {
@@ -11270,7 +11285,7 @@
     },
     "361": {
       "number": 361,
-      "updatedAt": "2026-12-09T22:31:06Z",
+      "updatedAt": "2026-12-15T10:39:54Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -11550,8 +11565,8 @@
     },
     "372": {
       "number": 372,
-      "updatedAt": "2026-11-25T11:05:59Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T19:24:33Z",
+      "merged": true,
       "author": {
         "login": "DamianGlowala",
         "__typename": "User"
@@ -11563,7 +11578,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "373": {
@@ -11679,6 +11702,32 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "377": {
+      "number": 377,
+      "updatedAt": "2026-12-14T18:56:11Z",
+      "merged": true,
+      "author": {
+        "login": "DamianGlowala",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
             }
           }
         ]

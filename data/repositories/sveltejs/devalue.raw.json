@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-13T09:02:43.281Z",
+    "lastRunAt": "2026-12-16T17:32:58.784Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOC0wMy0xMFQyMzo0NjoyN1rOCmH-jw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1929,6 +1929,13 @@
       "number": 266,
       "user": {
         "login": "elliott-with-the-longest-name-on-github",
+        "type": "User"
+      }
+    },
+    "267": {
+      "number": 267,
+      "user": {
+        "login": "Rich-Harris",
         "type": "User"
       }
     }
@@ -5788,7 +5795,7 @@
     },
     "223": {
       "number": 223,
-      "updatedAt": "2026-12-09T23:30:05Z",
+      "updatedAt": "2026-12-14T15:02:00Z",
       "merged": false,
       "author": {
         "login": "elliott-with-the-longest-name-on-github",
@@ -5801,7 +5808,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "225": {
@@ -6636,7 +6651,7 @@
     },
     "261": {
       "number": 261,
-      "updatedAt": "2026-12-09T22:59:47Z",
+      "updatedAt": "2026-12-15T19:32:32Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -6743,6 +6758,24 @@
       "merged": false,
       "author": {
         "login": "elliott-with-the-longest-name-on-github",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "267": {
+      "number": 267,
+      "updatedAt": "2026-12-15T19:32:15Z",
+      "merged": true,
+      "author": {
+        "login": "Rich-Harris",
         "__typename": "User"
       },
       "closingIssuesReferences": {
