@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T01:15:44.422Z",
+    "lastRunAt": "2026-12-16T23:34:34.728Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0wOFQyMzo0NDo0M1rOSZHnmg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5149,6 +5149,27 @@
       "number": 661,
       "user": {
         "login": "robin11030o",
+        "type": "User"
+      }
+    },
+    "662": {
+      "number": 662,
+      "user": {
+        "login": "43081j",
+        "type": "User"
+      }
+    },
+    "663": {
+      "number": 663,
+      "user": {
+        "login": "kuldeepsinh19",
+        "type": "User"
+      }
+    },
+    "664": {
+      "number": 664,
+      "user": {
+        "login": "A3GlS",
         "type": "User"
       }
     }
@@ -17678,7 +17699,7 @@
     },
     "639": {
       "number": 639,
-      "updatedAt": "2026-12-08T22:31:08Z",
+      "updatedAt": "2026-12-14T12:43:05Z",
       "merged": false,
       "author": {
         "login": "bombshell-bot",
@@ -17921,8 +17942,8 @@
     },
     "654": {
       "number": 654,
-      "updatedAt": "2026-11-30T18:24:17Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T12:41:20Z",
+      "merged": true,
       "author": {
         "login": "kuldeepsinh19",
         "__typename": "User"
@@ -17934,7 +17955,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "655": {
@@ -18092,6 +18121,68 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "662": {
+      "number": 662,
+      "updatedAt": "2026-12-14T12:49:43Z",
+      "merged": false,
+      "author": {
+        "login": "43081j",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "663": {
+      "number": 663,
+      "updatedAt": "2026-12-15T18:11:50Z",
+      "merged": false,
+      "author": {
+        "login": "kuldeepsinh19",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "664": {
+      "number": 664,
+      "updatedAt": "2026-12-16T12:14:21Z",
+      "merged": false,
+      "author": {
+        "login": "A3GlS",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

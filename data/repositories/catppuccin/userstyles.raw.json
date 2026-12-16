@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T01:16:50.663Z",
+    "lastRunAt": "2026-12-16T23:35:34.357Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMy0xOFQyMzozNjowN1rOTGCltw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -16975,6 +16975,16 @@
       "user": {
         "login": "sujal-taneja",
         "type": "User"
+      }
+    },
+    "2401": {
+      "number": 2401,
+      "user": {
+        "login": "cuducos",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     }
   },
@@ -69737,7 +69747,7 @@
     },
     "1830": {
       "number": 1830,
-      "updatedAt": "2026-11-24T01:11:13Z",
+      "updatedAt": "2026-12-14T17:44:21Z",
       "merged": false,
       "author": {
         "login": "NekoDrone",
@@ -82212,7 +82222,7 @@
     },
     "2281": {
       "number": 2281,
-      "updatedAt": "2026-12-12T00:27:37Z",
+      "updatedAt": "2026-12-15T21:59:32Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -83651,7 +83661,7 @@
     },
     "2341": {
       "number": 2341,
-      "updatedAt": "2026-11-21T22:28:19Z",
+      "updatedAt": "2026-12-16T16:01:56Z",
       "merged": false,
       "author": {
         "login": "phucisstupid",
@@ -84864,7 +84874,7 @@
     },
     "2398": {
       "number": 2398,
-      "updatedAt": "2026-12-13T21:19:57Z",
+      "updatedAt": "2026-12-14T17:45:35Z",
       "merged": false,
       "author": {
         "login": "theveryawesomeone",
@@ -84890,7 +84900,7 @@
     },
     "2399": {
       "number": 2399,
-      "updatedAt": "2026-12-13T15:41:29Z",
+      "updatedAt": "2026-12-14T17:40:45Z",
       "merged": false,
       "author": {
         "login": "ELHart05",
@@ -84908,7 +84918,7 @@
     },
     "2400": {
       "number": 2400,
-      "updatedAt": "2026-12-13T17:27:16Z",
+      "updatedAt": "2026-12-16T19:34:53Z",
       "merged": false,
       "author": {
         "login": "sujal-taneja",
@@ -84921,7 +84931,69 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "watatomo",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "uncenter",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2401": {
+      "number": 2401,
+      "updatedAt": "2026-12-15T02:21:11Z",
+      "merged": false,
+      "author": {
+        "login": "cuducos",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "uncenter",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "cuducos",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "42willow",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "42willow",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
