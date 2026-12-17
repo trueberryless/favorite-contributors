@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-15T12:58:10.782Z",
+    "lastRunAt": "2026-12-17T17:19:14.498Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNS0xNlQxNjowNDowMVrOb6xwWw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -3692,6 +3692,13 @@
       "number": 512,
       "user": {
         "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "513": {
+      "number": 513,
+      "user": {
+        "login": "oxc-guard[bot]",
         "type": "Bot"
       }
     }
@@ -12975,6 +12982,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "513": {
+      "number": 513,
+      "updatedAt": "2026-12-15T18:11:04Z",
+      "merged": true,
+      "author": {
+        "login": "oxc-guard",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "camc314",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

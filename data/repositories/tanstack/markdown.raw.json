@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T06:24:30.740Z",
+    "lastRunAt": "2026-12-17T17:22:04.544Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNy0yMlQxNDoyOToxMFrO9OqwMQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -350,6 +350,34 @@
     },
     "49": {
       "number": 49,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "50": {
+      "number": 50,
+      "user": {
+        "login": "shnakatani",
+        "type": "User"
+      }
+    },
+    "51": {
+      "number": 51,
+      "user": {
+        "login": "kirana-maintainer",
+        "type": "User"
+      }
+    },
+    "52": {
+      "number": 52,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "53": {
+      "number": 53,
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
@@ -1135,6 +1163,42 @@
       "number": 49,
       "updatedAt": "2026-12-13T17:02:26Z",
       "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "52": {
+      "number": 52,
+      "updatedAt": "2026-12-17T13:58:38Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "53": {
+      "number": 53,
+      "updatedAt": "2026-12-17T14:03:37Z",
+      "merged": false,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"

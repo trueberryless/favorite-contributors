@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T06:23:40.241Z",
+    "lastRunAt": "2026-12-17T17:21:21.300Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wMi0xNVQyMDo1NjoxOVrOA4qP4g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -83827,7 +83827,7 @@
         "type": "User"
       },
       "reactions": {
-        "total_count": 2
+        "total_count": 3
       }
     },
     "10472": {
@@ -83876,6 +83876,34 @@
       "number": 10478,
       "user": {
         "login": "SunsetTechuila",
+        "type": "User"
+      }
+    },
+    "10479": {
+      "number": 10479,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10480": {
+      "number": 10480,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10481": {
+      "number": 10481,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10483": {
+      "number": 10483,
+      "user": {
+        "login": "fisker",
         "type": "User"
       }
     }
@@ -271938,8 +271966,8 @@
     },
     "10460": {
       "number": 10460,
-      "updatedAt": "2026-12-15T16:16:30Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T08:11:18Z",
+      "merged": true,
       "author": {
         "login": "Adiker",
         "__typename": "User"
@@ -272033,7 +272061,7 @@
     },
     "10464": {
       "number": 10464,
-      "updatedAt": "2026-12-15T18:53:07Z",
+      "updatedAt": "2026-12-16T16:22:17Z",
       "merged": false,
       "author": {
         "login": "t-ukisu",
@@ -272060,14 +272088,42 @@
               "login": "t-ukisu",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "fregante",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "t-ukisu",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "fregante",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "t-ukisu",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "10465": {
       "number": 10465,
-      "updatedAt": "2026-12-15T14:58:31Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T08:57:47Z",
+      "merged": true,
       "author": {
         "login": "magnificent-salmon",
         "__typename": "User"
@@ -272200,7 +272256,7 @@
     },
     "10475": {
       "number": 10475,
-      "updatedAt": "2026-12-16T05:47:32Z",
+      "updatedAt": "2026-12-16T09:10:41Z",
       "merged": false,
       "author": {
         "login": "kovsu",
@@ -272218,10 +272274,72 @@
     },
     "10476": {
       "number": 10476,
-      "updatedAt": "2026-12-15T20:41:43Z",
+      "updatedAt": "2026-12-16T08:04:58Z",
       "merged": false,
       "author": {
         "login": "kovsu",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10479": {
+      "number": 10479,
+      "updatedAt": "2026-12-16T09:11:32Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "fregante",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "10480": {
+      "number": 10480,
+      "updatedAt": "2026-12-16T08:56:28Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10481": {
+      "number": 10481,
+      "updatedAt": "2026-12-16T10:58:56Z",
+      "merged": false,
+      "author": {
+        "login": "fregante",
         "__typename": "User"
       },
       "closingIssuesReferences": {

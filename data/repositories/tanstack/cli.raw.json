@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T06:24:26.502Z",
+    "lastRunAt": "2026-12-17T17:22:00.481Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wMi0xOFQwMjoxOTo0MVrOi3_cXQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4208,6 +4208,69 @@
     },
     "593": {
       "number": 593,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "594": {
+      "number": 594,
+      "user": {
+        "login": "ohad6k",
+        "type": "User"
+      }
+    },
+    "595": {
+      "number": 595,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "596": {
+      "number": 596,
+      "user": {
+        "login": "fakhyy",
+        "type": "User"
+      }
+    },
+    "597": {
+      "number": 597,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "598": {
+      "number": 598,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "599": {
+      "number": 599,
+      "user": {
+        "login": "hyfdev",
+        "type": "User"
+      }
+    },
+    "600": {
+      "number": 600,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "601": {
+      "number": 601,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "602": {
+      "number": 602,
       "user": {
         "login": "tannerlinsley",
         "type": "User"
@@ -9543,7 +9606,7 @@
     },
     "426": {
       "number": 426,
-      "updatedAt": "2026-11-04T17:36:14Z",
+      "updatedAt": "2026-12-17T15:54:27Z",
       "merged": false,
       "author": {
         "login": "ouvreboite",
@@ -9556,7 +9619,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "427": {
@@ -12869,7 +12940,7 @@
     },
     "557": {
       "number": 557,
-      "updatedAt": "2026-11-12T05:32:20Z",
+      "updatedAt": "2026-12-17T00:02:57Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -13200,7 +13271,7 @@
     },
     "572": {
       "number": 572,
-      "updatedAt": "2026-11-19T23:09:08Z",
+      "updatedAt": "2026-12-16T22:57:33Z",
       "merged": false,
       "author": {
         "login": "akanyane",
@@ -13387,7 +13458,7 @@
     },
     "577": {
       "number": 577,
-      "updatedAt": "2026-11-09T04:48:40Z",
+      "updatedAt": "2026-12-17T00:12:47Z",
       "merged": false,
       "author": {
         "login": "tannerlinsley",
@@ -13514,8 +13585,8 @@
     },
     "581": {
       "number": 581,
-      "updatedAt": "2026-11-19T17:08:40Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T22:53:56Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -13554,8 +13625,8 @@
     },
     "582": {
       "number": 582,
-      "updatedAt": "2026-11-19T16:00:16Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T21:52:02Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -13567,13 +13638,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "SeanCassiere",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "583": {
       "number": 583,
-      "updatedAt": "2026-11-19T17:49:30Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T22:53:42Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -13590,8 +13669,8 @@
     },
     "584": {
       "number": 584,
-      "updatedAt": "2026-11-19T23:09:19Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T22:54:27Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -13623,8 +13702,8 @@
     },
     "585": {
       "number": 585,
-      "updatedAt": "2026-11-20T01:34:48Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T23:03:03Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -13768,6 +13847,194 @@
             }
           }
         ]
+      }
+    },
+    "595": {
+      "number": 595,
+      "updatedAt": "2026-12-16T22:14:13Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "596": {
+      "number": 596,
+      "updatedAt": "2026-12-16T22:00:29Z",
+      "merged": false,
+      "author": {
+        "login": "fakhyy",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "597": {
+      "number": 597,
+      "updatedAt": "2026-12-16T23:52:13Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "598": {
+      "number": 598,
+      "updatedAt": "2026-12-17T01:03:22Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "599": {
+      "number": 599,
+      "updatedAt": "2026-12-17T02:33:40Z",
+      "merged": false,
+      "author": {
+        "login": "hyfdev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "hyfdev",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "600": {
+      "number": 600,
+      "updatedAt": "2026-12-17T17:16:30Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "601": {
+      "number": 601,
+      "updatedAt": "2026-12-17T17:10:56Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "602": {
+      "number": 602,
+      "updatedAt": "2026-12-17T17:16:01Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

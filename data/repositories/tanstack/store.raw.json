@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T06:24:25.695Z",
+    "lastRunAt": "2026-12-17T17:21:58.914Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOC0zMVQyMTozNzo0OFrOWUfnYQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2964,6 +2964,20 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "434": {
+      "number": 434,
+      "user": {
+        "login": "shreyam1008",
+        "type": "User"
+      }
+    },
+    "435": {
+      "number": 435,
+      "user": {
+        "login": "shreyam1008",
+        "type": "User"
       }
     }
   },
@@ -11508,6 +11522,46 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "435": {
+      "number": 435,
+      "updatedAt": "2026-12-17T04:57:21Z",
+      "merged": false,
+      "author": {
+        "login": "shreyam1008",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "shreyam1008",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
