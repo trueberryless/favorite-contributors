@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T16:08:59.676Z",
+    "lastRunAt": "2026-12-17T04:57:05.182Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMC0wNFQxMTowNTowMFrOE1kPBQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5513,6 +5513,20 @@
       "user": {
         "login": "beeequeue",
         "type": "User"
+      }
+    },
+    "754": {
+      "number": 754,
+      "user": {
+        "login": "Andarist",
+        "type": "User"
+      }
+    },
+    "755": {
+      "number": 755,
+      "user": {
+        "login": "changesets-org-version-bot[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -18407,7 +18421,7 @@
     },
     "735": {
       "number": 735,
-      "updatedAt": "2026-09-07T11:47:06Z",
+      "updatedAt": "2026-12-14T18:32:54Z",
       "merged": true,
       "author": {
         "login": "bluwy",
@@ -18439,6 +18453,13 @@
             "state": "APPROVED",
             "author": {
               "login": "beeequeue",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "mirs7mare",
               "__typename": "User"
             }
           }
@@ -18631,7 +18652,7 @@
     },
     "746": {
       "number": 746,
-      "updatedAt": "2026-12-01T06:04:22Z",
+      "updatedAt": "2026-12-15T13:22:33Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -18675,8 +18696,8 @@
     },
     "753": {
       "number": 753,
-      "updatedAt": "2026-12-13T14:40:46Z",
-      "merged": false,
+      "updatedAt": "2026-12-15T13:21:33Z",
+      "merged": true,
       "author": {
         "login": "beeequeue",
         "__typename": "User"
@@ -18700,6 +18721,79 @@
             "state": "COMMENTED",
             "author": {
               "login": "beeequeue",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Andarist",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "beeequeue",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "754": {
+      "number": 754,
+      "updatedAt": "2026-12-15T15:59:00Z",
+      "merged": true,
+      "author": {
+        "login": "Andarist",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "beeequeue",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "755": {
+      "number": 755,
+      "updatedAt": "2026-12-15T16:08:10Z",
+      "merged": true,
+      "author": {
+        "login": "changesets-org-version-bot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Andarist",
               "__typename": "User"
             }
           }

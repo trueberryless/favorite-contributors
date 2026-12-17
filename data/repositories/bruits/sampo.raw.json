@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T01:18:22.422Z",
+    "lastRunAt": "2026-12-17T04:56:04.181Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wOS0wMlQyMDo1NDozOVrOpl321A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2507,6 +2507,13 @@
       "user": {
         "login": "rafaeelaudibert",
         "type": "User"
+      }
+    },
+    "409": {
+      "number": 409,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -9066,8 +9073,8 @@
     },
     "400": {
       "number": 400,
-      "updatedAt": "2026-12-07T09:22:21Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T10:10:45Z",
+      "merged": true,
       "author": {
         "login": "vitaliytv",
         "__typename": "User"
@@ -9086,13 +9093,20 @@
               "login": "sampo-s-bot",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "goulvenclech",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "401": {
       "number": 401,
-      "updatedAt": "2026-12-07T10:55:45Z",
+      "updatedAt": "2026-12-14T11:59:04Z",
       "merged": false,
       "author": {
         "login": "vitaliytv",
@@ -9136,8 +9150,8 @@
     },
     "403": {
       "number": 403,
-      "updatedAt": "2026-12-08T17:35:47Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T10:17:30Z",
+      "merged": true,
       "author": {
         "login": "vitaliytv",
         "__typename": "User"
@@ -9155,6 +9169,13 @@
             "author": {
               "login": "sampo-s-bot",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "goulvenclech",
+              "__typename": "User"
             }
           }
         ]
@@ -9214,8 +9235,8 @@
     },
     "407": {
       "number": 407,
-      "updatedAt": "2026-12-12T08:43:35Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T12:14:26Z",
+      "merged": true,
       "author": {
         "login": "jrandolf",
         "__typename": "User"
@@ -9233,6 +9254,13 @@
             "author": {
               "login": "sampo-s-bot",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "goulvenclech",
+              "__typename": "User"
             }
           }
         ]
@@ -9262,6 +9290,24 @@
             }
           }
         ]
+      }
+    },
+    "409": {
+      "number": 409,
+      "updatedAt": "2026-12-14T12:21:36Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

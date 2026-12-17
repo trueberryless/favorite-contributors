@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T01:17:39.602Z",
+    "lastRunAt": "2026-12-17T04:55:32.199Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMy0yOVQwOToyNjo0N1rOTSTdTA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -29316,6 +29316,55 @@
       "number": 4496,
       "user": {
         "login": "headlark-info",
+        "type": "User"
+      }
+    },
+    "4497": {
+      "number": 4497,
+      "user": {
+        "login": "MiloAgudelo",
+        "type": "User"
+      }
+    },
+    "4498": {
+      "number": 4498,
+      "user": {
+        "login": "MiloAgudelo",
+        "type": "User"
+      }
+    },
+    "4499": {
+      "number": 4499,
+      "user": {
+        "login": "jsparkdev",
+        "type": "User"
+      }
+    },
+    "4500": {
+      "number": 4500,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "4502": {
+      "number": 4502,
+      "user": {
+        "login": "florian-lefebvre",
+        "type": "User"
+      }
+    },
+    "4503": {
+      "number": 4503,
+      "user": {
+        "login": "wigsdev",
+        "type": "User"
+      }
+    },
+    "4504": {
+      "number": 4504,
+      "user": {
+        "login": "wigsdev",
         "type": "User"
       }
     }
@@ -140738,14 +140787,14 @@
     },
     "4397": {
       "number": 4397,
-      "updatedAt": "2026-11-23T20:52:01Z",
+      "updatedAt": "2026-12-14T17:01:28Z",
       "merged": false,
       "author": {
         "login": "delucis",
         "__typename": "User"
       },
       "closingIssuesReferences": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 2
@@ -142826,8 +142875,8 @@
     },
     "4486": {
       "number": 4486,
-      "updatedAt": "2026-12-11T20:59:20Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T08:57:19Z",
+      "merged": true,
       "author": {
         "login": "kevinWangSheng",
         "__typename": "User"
@@ -142839,7 +142888,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "4489": {
@@ -142934,8 +142991,8 @@
     },
     "4494": {
       "number": 4494,
-      "updatedAt": "2026-12-13T09:53:37Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T08:27:11Z",
+      "merged": true,
       "author": {
         "login": "OscarRoLlo",
         "__typename": "User"
@@ -142947,12 +143004,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "4495": {
       "number": 4495,
-      "updatedAt": "2026-12-13T17:41:48Z",
+      "updatedAt": "2026-12-14T15:12:11Z",
       "merged": false,
       "author": {
         "login": "isdamian",
@@ -142965,15 +143030,197 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "4496": {
       "number": 4496,
-      "updatedAt": "2026-12-13T18:50:27Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T08:35:50Z",
+      "merged": true,
       "author": {
         "login": "headlark-info",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4497": {
+      "number": 4497,
+      "updatedAt": "2026-12-17T02:49:02Z",
+      "merged": false,
+      "author": {
+        "login": "MiloAgudelo",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "wigsdev",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4498": {
+      "number": 4498,
+      "updatedAt": "2026-12-17T02:50:07Z",
+      "merged": false,
+      "author": {
+        "login": "MiloAgudelo",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "wigsdev",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4499": {
+      "number": 4499,
+      "updatedAt": "2026-12-15T22:54:03Z",
+      "merged": true,
+      "author": {
+        "login": "jsparkdev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "delucis",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4500": {
+      "number": 4500,
+      "updatedAt": "2026-12-15T11:33:56Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "delucis",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4502": {
+      "number": 4502,
+      "updatedAt": "2026-12-16T12:49:05Z",
+      "merged": false,
+      "author": {
+        "login": "florian-lefebvre",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4503": {
+      "number": 4503,
+      "updatedAt": "2026-12-17T03:19:27Z",
+      "merged": false,
+      "author": {
+        "login": "wigsdev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4504": {
+      "number": 4504,
+      "updatedAt": "2026-12-17T03:30:30Z",
+      "merged": false,
+      "author": {
+        "login": "wigsdev",
         "__typename": "User"
       },
       "closingIssuesReferences": {

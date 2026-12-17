@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T16:08:59.676Z",
+    "lastRunAt": "2026-12-17T04:57:05.182Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNS0wM1QwMTozOTozMVrOEGfL8w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17010,6 +17010,13 @@
       "user": {
         "login": "JounQin",
         "type": "User"
+      }
+    },
+    "2442": {
+      "number": 2442,
+      "user": {
+        "login": "changesets-org-version-bot[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -60796,7 +60803,7 @@
     },
     "2358": {
       "number": 2358,
-      "updatedAt": "2026-12-02T02:15:14Z",
+      "updatedAt": "2026-12-15T14:48:25Z",
       "merged": false,
       "author": {
         "login": "leochiu-a",
@@ -61833,7 +61840,7 @@
     },
     "2405": {
       "number": 2405,
-      "updatedAt": "2026-12-02T05:59:45Z",
+      "updatedAt": "2026-12-15T15:08:52Z",
       "merged": false,
       "author": {
         "login": "draarivpatel-ui",
@@ -62017,7 +62024,7 @@
     },
     "2412": {
       "number": 2412,
-      "updatedAt": "2026-12-10T10:44:40Z",
+      "updatedAt": "2026-12-15T12:15:27Z",
       "merged": false,
       "author": {
         "login": "beeequeue",
@@ -62042,6 +62049,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "beeequeue",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Andarist",
               "__typename": "User"
             }
           }
@@ -62440,8 +62454,8 @@
     },
     "2435": {
       "number": 2435,
-      "updatedAt": "2026-12-10T13:08:47Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T10:05:22Z",
+      "merged": true,
       "author": {
         "login": "simbo",
         "__typename": "User"
@@ -62453,7 +62467,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Andarist",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2436": {
@@ -62498,7 +62520,7 @@
     },
     "2437": {
       "number": 2437,
-      "updatedAt": "2026-12-12T20:04:04Z",
+      "updatedAt": "2026-12-16T09:58:23Z",
       "merged": false,
       "author": {
         "login": "pv2cpa",
@@ -62511,12 +62533,27 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "Andarist",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Andarist",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2438": {
       "number": 2438,
-      "updatedAt": "2026-12-13T10:45:32Z",
+      "updatedAt": "2026-12-15T11:47:12Z",
       "merged": false,
       "author": {
         "login": "luxiaoyu070",
@@ -62529,7 +62566,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Andarist",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2439": {
@@ -62552,7 +62597,7 @@
     },
     "2440": {
       "number": 2440,
-      "updatedAt": "2026-12-13T15:55:03Z",
+      "updatedAt": "2026-12-15T00:52:48Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -62575,6 +62620,24 @@
       "author": {
         "login": "JounQin",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2442": {
+      "number": 2442,
+      "updatedAt": "2026-12-16T10:08:10Z",
+      "merged": false,
+      "author": {
+        "login": "changesets-org-version-bot",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0
