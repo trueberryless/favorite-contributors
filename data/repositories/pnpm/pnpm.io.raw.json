@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:31:10.254Z",
+    "lastRunAt": "2026-12-17T21:30:05.902Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wNy0wNlQyMDo0MjowOFrOB7QF9A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7495,6 +7495,16 @@
       "number": 1005,
       "user": {
         "login": "THEclaudi1",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1006": {
+      "number": 1006,
+      "user": {
+        "login": "marwan2585",
         "type": "User"
       },
       "reactions": {
@@ -31127,6 +31137,53 @@
             "state": "APPROVED",
             "author": {
               "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1006": {
+      "number": 1006,
+      "updatedAt": "2026-12-17T19:02:34Z",
+      "merged": false,
+      "author": {
+        "login": "marwan2585",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "DISMISSED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
               "__typename": "Bot"
             }
           }

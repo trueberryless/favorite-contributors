@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T06:26:37.993Z",
+    "lastRunAt": "2026-12-17T21:28:36.055Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMS0yMlQxODowNzoxMFrOvrttxw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -27488,6 +27488,48 @@
       "number": 3536,
       "user": {
         "login": "trueberryless",
+        "type": "User"
+      }
+    },
+    "3537": {
+      "number": 3537,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "3538": {
+      "number": 3538,
+      "user": {
+        "login": "erikpr1994",
+        "type": "User"
+      }
+    },
+    "3539": {
+      "number": 3539,
+      "user": {
+        "login": "erikpr1994",
+        "type": "User"
+      }
+    },
+    "3540": {
+      "number": 3540,
+      "user": {
+        "login": "skiniks",
+        "type": "User"
+      }
+    },
+    "3541": {
+      "number": 3541,
+      "user": {
+        "login": "ljharb",
+        "type": "User"
+      }
+    },
+    "3542": {
+      "number": 3542,
+      "user": {
+        "login": "ljharb",
         "type": "User"
       }
     }
@@ -121157,7 +121199,7 @@
     },
     "3188": {
       "number": 3188,
-      "updatedAt": "2026-11-23T20:37:39Z",
+      "updatedAt": "2026-12-17T21:10:26Z",
       "merged": false,
       "author": {
         "login": "ljharb",
@@ -123337,7 +123379,7 @@
     },
     "3265": {
       "number": 3265,
-      "updatedAt": "2026-11-24T16:06:35Z",
+      "updatedAt": "2026-12-16T18:05:58Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -130601,7 +130643,7 @@
     },
     "3487": {
       "number": 3487,
-      "updatedAt": "2026-11-29T15:23:29Z",
+      "updatedAt": "2026-12-17T07:20:28Z",
       "merged": false,
       "author": {
         "login": "ahsansheikh94",
@@ -130614,7 +130656,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "3489": {
@@ -131031,7 +131081,7 @@
     },
     "3502": {
       "number": 3502,
-      "updatedAt": "2026-12-16T01:37:18Z",
+      "updatedAt": "2026-12-17T13:07:58Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -131049,7 +131099,7 @@
     },
     "3503": {
       "number": 3503,
-      "updatedAt": "2026-12-14T18:06:08Z",
+      "updatedAt": "2026-12-17T13:08:28Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -131352,8 +131402,8 @@
     },
     "3517": {
       "number": 3517,
-      "updatedAt": "2026-12-11T21:28:57Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T19:14:42Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -131365,7 +131415,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "patak-cat",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "3519": {
@@ -131388,7 +131453,7 @@
     },
     "3520": {
       "number": 3520,
-      "updatedAt": "2026-12-10T06:58:38Z",
+      "updatedAt": "2026-12-17T13:08:49Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -131517,7 +131582,7 @@
     },
     "3524": {
       "number": 3524,
-      "updatedAt": "2026-12-13T03:57:45Z",
+      "updatedAt": "2026-12-17T13:08:56Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -131796,6 +131861,96 @@
       "merged": false,
       "author": {
         "login": "trueberryless",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3537": {
+      "number": 3537,
+      "updatedAt": "2026-12-16T18:09:04Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3539": {
+      "number": 3539,
+      "updatedAt": "2026-12-16T19:37:51Z",
+      "merged": false,
+      "author": {
+        "login": "erikpr1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3540": {
+      "number": 3540,
+      "updatedAt": "2026-12-16T21:46:17Z",
+      "merged": false,
+      "author": {
+        "login": "skiniks",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3541": {
+      "number": 3541,
+      "updatedAt": "2026-12-17T21:14:13Z",
+      "merged": false,
+      "author": {
+        "login": "ljharb",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3542": {
+      "number": 3542,
+      "updatedAt": "2026-12-17T21:16:00Z",
+      "merged": false,
+      "author": {
+        "login": "ljharb",
         "__typename": "User"
       },
       "closingIssuesReferences": {

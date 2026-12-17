@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:30:09.706Z",
+    "lastRunAt": "2026-12-17T21:29:22.312Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wOS0zMFQxMzozMjo0NVrOHYjpvA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -54298,7 +54298,7 @@
     },
     "2349": {
       "number": 2349,
-      "updatedAt": "2026-12-12T15:54:22Z",
+      "updatedAt": "2026-12-17T12:50:35Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -54909,7 +54909,7 @@
     },
     "2372": {
       "number": 2372,
-      "updatedAt": "2026-12-08T10:15:53Z",
+      "updatedAt": "2026-12-17T13:13:21Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -55135,7 +55135,7 @@
     },
     "2381": {
       "number": 2381,
-      "updatedAt": "2026-12-09T22:30:14Z",
+      "updatedAt": "2026-12-17T12:50:35Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -55899,8 +55899,8 @@
     },
     "2415": {
       "number": 2415,
-      "updatedAt": "2026-12-08T11:42:03Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T12:48:17Z",
+      "merged": true,
       "author": {
         "login": "DamianGlowala",
         "__typename": "User"
@@ -55912,7 +55912,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2416": {
@@ -55950,7 +55958,7 @@
     },
     "2417": {
       "number": 2417,
-      "updatedAt": "2026-12-16T09:26:55Z",
+      "updatedAt": "2026-12-17T13:10:46Z",
       "merged": false,
       "author": {
         "login": "danielroe",
@@ -55964,6 +55972,13 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
@@ -56035,8 +56050,8 @@
     },
     "2420": {
       "number": 2420,
-      "updatedAt": "2026-12-16T09:24:00Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T13:12:11Z",
+      "merged": true,
       "author": {
         "login": "danielroe",
         "__typename": "User"
@@ -56048,7 +56063,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "DamianGlowala",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

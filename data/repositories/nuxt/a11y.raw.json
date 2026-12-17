@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:30:18.908Z",
+    "lastRunAt": "2026-12-17T21:29:29.970Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOS0xOFQxMDo1MDoxNVrOWonZIw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2686,6 +2686,9 @@
       "user": {
         "login": "DamianGlowala",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "377": {
@@ -11285,7 +11288,7 @@
     },
     "361": {
       "number": 361,
-      "updatedAt": "2026-12-15T10:39:54Z",
+      "updatedAt": "2026-12-17T13:26:34Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -11591,7 +11594,7 @@
     },
     "373": {
       "number": 373,
-      "updatedAt": "2026-11-26T09:13:12Z",
+      "updatedAt": "2026-12-17T18:28:41Z",
       "merged": false,
       "author": {
         "login": "DamianGlowala",
@@ -11683,8 +11686,8 @@
     },
     "376": {
       "number": 376,
-      "updatedAt": "2026-12-08T12:26:55Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T13:24:45Z",
+      "merged": true,
       "author": {
         "login": "DamianGlowala",
         "__typename": "User"
@@ -11693,7 +11696,7 @@
         "totalCount": 0
       },
       "reactions": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reviews": {
         "nodes": [
@@ -11702,6 +11705,13 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
             }
           }
         ]

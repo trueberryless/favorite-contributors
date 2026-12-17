@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:30:17.027Z",
+    "lastRunAt": "2026-12-17T21:29:28.469Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0xNVQxMzowNDoyOFrOSggPtw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13407,6 +13407,16 @@
       "number": 1748,
       "user": {
         "login": "servernobes",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1749": {
+      "number": 1749,
+      "user": {
+        "login": "s1mpLyy",
         "type": "User"
       },
       "reactions": {
@@ -47516,7 +47526,7 @@
     },
     "1740": {
       "number": 1740,
-      "updatedAt": "2026-12-16T17:12:21Z",
+      "updatedAt": "2026-12-17T03:32:12Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -47610,6 +47620,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1749": {
+      "number": 1749,
+      "updatedAt": "2026-12-17T21:21:58Z",
+      "merged": false,
+      "author": {
+        "login": "s1mpLyy",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

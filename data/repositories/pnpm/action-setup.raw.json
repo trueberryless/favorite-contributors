@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:31:11.800Z",
+    "lastRunAt": "2026-12-17T21:30:07.487Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0wOFQxNDozOTo0M1rOGMB2DA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2403,6 +2403,16 @@
       "user": {
         "login": "muhammet-ali86-prog",
         "type": "User"
+      }
+    },
+    "301": {
+      "number": 301,
+      "user": {
+        "login": "snoopuppy582",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     }
   },
@@ -6714,6 +6724,53 @@
             "state": "COMMENTED",
             "author": {
               "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "301": {
+      "number": 301,
+      "updatedAt": "2026-12-17T18:47:25Z",
+      "merged": false,
+      "author": {
+        "login": "snoopuppy582",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
               "__typename": "Bot"
             }
           },

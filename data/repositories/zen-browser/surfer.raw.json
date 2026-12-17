@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T06:25:54.660Z",
+    "lastRunAt": "2026-12-17T21:28:02.868Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0yOFQxMzo0MzoxOVrOeV5G9w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -428,6 +428,13 @@
       "number": 60,
       "user": {
         "login": "cupcakearmy",
+        "type": "User"
+      }
+    },
+    "61": {
+      "number": 61,
+      "user": {
+        "login": "andrewlevada",
         "type": "User"
       }
     }
@@ -1343,6 +1350,24 @@
             }
           }
         ]
+      }
+    },
+    "61": {
+      "number": 61,
+      "updatedAt": "2026-12-16T14:14:21Z",
+      "merged": false,
+      "author": {
+        "login": "andrewlevada",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }
