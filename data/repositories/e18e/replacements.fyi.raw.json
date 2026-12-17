@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T16:11:56.830Z",
+    "lastRunAt": "2026-12-17T11:30:39.888Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNC0xNlQxNzo0NToyNFrO0wuQ-g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -782,6 +782,20 @@
       "number": 107,
       "user": {
         "login": "paoloricciuti",
+        "type": "User"
+      }
+    },
+    "108": {
+      "number": 108,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "109": {
+      "number": 109,
+      "user": {
+        "login": "maksimgm",
         "type": "User"
       }
     }
@@ -2908,6 +2922,50 @@
             }
           }
         ]
+      }
+    },
+    "108": {
+      "number": 108,
+      "updatedAt": "2026-12-17T07:18:10Z",
+      "merged": false,
+      "author": {
+        "login": "maksimgm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "paoloricciuti",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "109": {
+      "number": 109,
+      "updatedAt": "2026-12-17T08:59:17Z",
+      "merged": false,
+      "author": {
+        "login": "maksimgm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

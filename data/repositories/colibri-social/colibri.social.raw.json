@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T16:11:15.471Z",
+    "lastRunAt": "2026-12-17T11:29:56.447Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMy0wNVQxNzoxMjoxMVrOxyzgsA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1555,6 +1555,20 @@
       "user": {
         "login": "colibri-release-bot[bot]",
         "type": "Bot"
+      }
+    },
+    "222": {
+      "number": 222,
+      "user": {
+        "login": "maybeanerd",
+        "type": "User"
+      }
+    },
+    "223": {
+      "number": 223,
+      "user": {
+        "login": "BeepSterr",
+        "type": "User"
       }
     }
   },
@@ -4562,7 +4576,7 @@
     },
     "221": {
       "number": 221,
-      "updatedAt": "2026-12-13T21:34:13Z",
+      "updatedAt": "2026-12-16T09:31:46Z",
       "merged": false,
       "author": {
         "login": "colibri-release-bot",
@@ -4576,6 +4590,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "222": {
+      "number": 222,
+      "updatedAt": "2026-12-16T09:31:00Z",
+      "merged": true,
+      "author": {
+        "login": "maybeanerd",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

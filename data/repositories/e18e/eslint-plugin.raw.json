@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-14T16:11:56.804Z",
+    "lastRunAt": "2026-12-17T11:30:39.883Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0xMi0wMlQxNTozMzowMlrOtmqIdQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -403,7 +403,7 @@
         "type": "User"
       },
       "reactions": {
-        "total_count": 2
+        "total_count": 3
       }
     },
     "56": {
@@ -1473,6 +1473,83 @@
     },
     "203": {
       "number": 203,
+      "user": {
+        "login": "43081j",
+        "type": "User"
+      }
+    },
+    "204": {
+      "number": 204,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "205": {
+      "number": 205,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "206": {
+      "number": 206,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "207": {
+      "number": 207,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "208": {
+      "number": 208,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "209": {
+      "number": 209,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "210": {
+      "number": 210,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "211": {
+      "number": 211,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "212": {
+      "number": 212,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "213": {
+      "number": 213,
+      "user": {
+        "login": "maksimgm",
+        "type": "User"
+      }
+    },
+    "214": {
+      "number": 214,
       "user": {
         "login": "43081j",
         "type": "User"
@@ -4717,8 +4794,8 @@
     },
     "193": {
       "number": 193,
-      "updatedAt": "2026-12-06T22:15:34Z",
-      "merged": false,
+      "updatedAt": "2026-12-16T00:25:27Z",
+      "merged": true,
       "author": {
         "login": "maksimgm",
         "__typename": "User"
@@ -4730,7 +4807,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "194": {
@@ -4789,7 +4881,7 @@
     },
     "197": {
       "number": 197,
-      "updatedAt": "2026-12-10T11:15:42Z",
+      "updatedAt": "2026-12-14T20:56:51Z",
       "merged": true,
       "author": {
         "login": "maksimgm",
@@ -4917,14 +5009,99 @@
     },
     "202": {
       "number": 202,
-      "updatedAt": "2026-12-14T10:49:04Z",
-      "merged": false,
+      "updatedAt": "2026-12-14T23:12:33Z",
+      "merged": true,
       "author": {
         "login": "43081j",
         "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "203": {
+      "number": 203,
+      "updatedAt": "2026-12-15T14:45:02Z",
+      "merged": true,
+      "author": {
+        "login": "43081j",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "204": {
+      "number": 204,
+      "updatedAt": "2026-12-15T17:53:55Z",
+      "merged": true,
+      "author": {
+        "login": "maksimgm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "209": {
+      "number": 209,
+      "updatedAt": "2026-12-16T04:13:24Z",
+      "merged": false,
+      "author": {
+        "login": "maksimgm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0
@@ -4933,9 +5110,45 @@
         "nodes": []
       }
     },
-    "203": {
-      "number": 203,
-      "updatedAt": "2026-12-14T14:46:28Z",
+    "210": {
+      "number": 210,
+      "updatedAt": "2026-12-16T04:53:12Z",
+      "merged": false,
+      "author": {
+        "login": "maksimgm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "211": {
+      "number": 211,
+      "updatedAt": "2026-12-16T05:27:49Z",
+      "merged": false,
+      "author": {
+        "login": "maksimgm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "214": {
+      "number": 214,
+      "updatedAt": "2026-12-17T10:20:42Z",
       "merged": false,
       "author": {
         "login": "43081j",
@@ -4948,7 +5161,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
