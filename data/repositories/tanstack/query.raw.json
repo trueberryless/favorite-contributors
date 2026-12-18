@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T17:21:58.276Z",
+    "lastRunAt": "2026-12-18T22:21:13.399Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNy0xMVQwMToyODo1MlrOGqrGVA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -63277,6 +63277,13 @@
         "type": "User"
       }
     },
+    "12627": {
+      "number": 12627,
+      "user": {
+        "login": "vurumalla92",
+        "type": "User"
+      }
+    },
     "12628": {
       "number": 12628,
       "user": {
@@ -64869,6 +64876,13 @@
       "user": {
         "login": "luixo",
         "type": "User"
+      }
+    },
+    "12868": {
+      "number": 12868,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -216154,7 +216168,7 @@
     },
     "12558": {
       "number": 12558,
-      "updatedAt": "2026-12-10T14:35:56Z",
+      "updatedAt": "2026-12-18T12:55:30Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -216190,7 +216204,7 @@
     },
     "12560": {
       "number": 12560,
-      "updatedAt": "2026-12-16T03:02:10Z",
+      "updatedAt": "2026-12-18T12:51:00Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -217352,7 +217366,7 @@
     },
     "12600": {
       "number": 12600,
-      "updatedAt": "2026-12-10T14:34:42Z",
+      "updatedAt": "2026-12-18T12:55:37Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -217947,6 +217961,24 @@
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "12627": {
+      "number": 12627,
+      "updatedAt": "2026-12-18T17:21:12Z",
+      "merged": false,
+      "author": {
+        "login": "vurumalla92",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0
@@ -219640,7 +219672,7 @@
     },
     "12725": {
       "number": 12725,
-      "updatedAt": "2026-12-10T14:36:01Z",
+      "updatedAt": "2026-12-18T12:55:06Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -221920,7 +221952,7 @@
     },
     "12819": {
       "number": 12819,
-      "updatedAt": "2026-12-17T17:20:56Z",
+      "updatedAt": "2026-12-18T14:40:36Z",
       "merged": false,
       "author": {
         "login": "DogPawHat",
@@ -222347,8 +222379,8 @@
     },
     "12843": {
       "number": 12843,
-      "updatedAt": "2026-12-15T13:13:47Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T16:26:03Z",
+      "merged": true,
       "author": {
         "login": "solssak",
         "__typename": "User"
@@ -222366,6 +222398,13 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "TkDodo",
+              "__typename": "User"
             }
           }
         ]
@@ -223198,6 +223237,24 @@
             }
           }
         ]
+      }
+    },
+    "12868": {
+      "number": 12868,
+      "updatedAt": "2026-12-18T18:43:02Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

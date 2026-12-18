@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T21:28:02.868Z",
+    "lastRunAt": "2026-12-18T22:22:52.487Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNy0xNFQxNTowMTo0N1rOdVEJrQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -25329,8 +25329,8 @@
     },
     "1127": {
       "number": 1127,
-      "updatedAt": "2026-12-16T17:57:47Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T11:30:25Z",
+      "merged": true,
       "author": {
         "login": "JosueGalRe",
         "__typename": "User"
@@ -25342,7 +25342,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "mr-cheffy",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

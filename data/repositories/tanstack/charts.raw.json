@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T17:22:04.691Z",
+    "lastRunAt": "2026-12-18T22:21:20.371Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNy0yOVQwMToyMzowMVrO97ywkQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2032,6 +2032,37 @@
       "number": 286,
       "user": {
         "login": "phibr0",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "287": {
+      "number": 287,
+      "user": {
+        "login": "sebastiang",
+        "type": "User"
+      }
+    },
+    "288": {
+      "number": 288,
+      "user": {
+        "login": "kirana-maintainer",
+        "type": "User"
+      }
+    },
+    "289": {
+      "number": 289,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "290": {
+      "number": 290,
+      "user": {
+        "login": "tannerlinsley",
         "type": "User"
       },
       "reactions": {
@@ -7105,6 +7136,79 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "289": {
+      "number": 289,
+      "updatedAt": "2026-12-18T15:33:29Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "nx-cloud",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "tannerlinsley",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "290": {
+      "number": 290,
+      "updatedAt": "2026-12-18T17:54:43Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
