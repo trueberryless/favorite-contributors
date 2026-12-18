@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T04:57:05.182Z",
+    "lastRunAt": "2026-12-18T13:13:36.610Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNS0wM1QwMTozOTozMVrOEGfL8w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17017,6 +17017,34 @@
       "user": {
         "login": "changesets-org-version-bot[bot]",
         "type": "Bot"
+      }
+    },
+    "2443": {
+      "number": 2443,
+      "user": {
+        "login": "wardpeet",
+        "type": "User"
+      }
+    },
+    "2444": {
+      "number": 2444,
+      "user": {
+        "login": "wardpeet",
+        "type": "User"
+      }
+    },
+    "2445": {
+      "number": 2445,
+      "user": {
+        "login": "Andarist",
+        "type": "User"
+      }
+    },
+    "2446": {
+      "number": 2446,
+      "user": {
+        "login": "rehaanajani",
+        "type": "User"
       }
     }
   },
@@ -62217,7 +62245,7 @@
     },
     "2423": {
       "number": 2423,
-      "updatedAt": "2026-12-02T22:54:11Z",
+      "updatedAt": "2026-12-17T11:12:21Z",
       "merged": false,
       "author": {
         "login": "toyeshhm",
@@ -62520,7 +62548,7 @@
     },
     "2437": {
       "number": 2437,
-      "updatedAt": "2026-12-16T09:58:23Z",
+      "updatedAt": "2026-12-17T10:28:21Z",
       "merged": false,
       "author": {
         "login": "pv2cpa",
@@ -62545,6 +62573,13 @@
             "state": "APPROVED",
             "author": {
               "login": "Andarist",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "beeequeue",
               "__typename": "User"
             }
           }
@@ -62633,11 +62668,102 @@
     },
     "2442": {
       "number": 2442,
-      "updatedAt": "2026-12-16T10:08:10Z",
+      "updatedAt": "2026-12-17T17:56:17Z",
       "merged": false,
       "author": {
         "login": "changesets-org-version-bot",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2444": {
+      "number": 2444,
+      "updatedAt": "2026-12-18T09:14:56Z",
+      "merged": false,
+      "author": {
+        "login": "wardpeet",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "beeequeue",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "beeequeue",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "wardpeet",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "wardpeet",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2445": {
+      "number": 2445,
+      "updatedAt": "2026-12-17T17:52:30Z",
+      "merged": true,
+      "author": {
+        "login": "Andarist",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "beeequeue",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2446": {
+      "number": 2446,
+      "updatedAt": "2026-12-17T19:10:41Z",
+      "merged": false,
+      "author": {
+        "login": "rehaanajani",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0
