@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:33:08.131Z",
+    "lastRunAt": "2026-12-18T00:56:58.866Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNi0xMFQxODowNzozNlrOcf8RgA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17595,6 +17595,44 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "2464": {
+      "number": 2464,
+      "user": {
+        "login": "Prinzhorn",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 2
+      }
+    },
+    "2465": {
+      "number": 2465,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
+      }
+    },
+    "2466": {
+      "number": 2466,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2467": {
+      "number": 2467,
+      "user": {
+        "login": "dummdidumm",
+        "type": "User"
+      }
+    },
+    "2468": {
+      "number": 2468,
+      "user": {
+        "login": "dummdidumm",
+        "type": "User"
       }
     }
   },
@@ -36816,8 +36854,8 @@
     },
     "1300": {
       "number": 1300,
-      "updatedAt": "2026-02-24T22:27:11Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T15:07:49Z",
+      "merged": true,
       "author": {
         "login": "7nik",
         "__typename": "User"
@@ -36829,7 +36867,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1301": {
@@ -64217,7 +64263,7 @@
     },
     "2455": {
       "number": 2455,
-      "updatedAt": "2026-12-14T16:45:38Z",
+      "updatedAt": "2026-12-17T15:50:21Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -64242,6 +64288,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
               "__typename": "User"
             }
           }
@@ -64338,8 +64391,8 @@
     },
     "2461": {
       "number": 2461,
-      "updatedAt": "2026-12-16T10:43:24Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T00:32:58Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -64351,16 +64404,120 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2463": {
       "number": 2463,
-      "updatedAt": "2026-12-16T15:54:31Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T11:15:05Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2465": {
+      "number": 2465,
+      "updatedAt": "2026-12-16T23:53:08Z",
+      "merged": true,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2466": {
+      "number": 2466,
+      "updatedAt": "2026-12-18T00:34:09Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2467": {
+      "number": 2467,
+      "updatedAt": "2026-12-17T23:14:39Z",
+      "merged": true,
+      "author": {
+        "login": "dummdidumm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2468": {
+      "number": 2468,
+      "updatedAt": "2026-12-17T23:19:43Z",
+      "merged": false,
+      "author": {
+        "login": "dummdidumm",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0

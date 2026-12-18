@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:34:01.837Z",
+    "lastRunAt": "2026-12-18T00:57:44.731Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0xMi0wMlQxMjo1MjozM1rORCLjPw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10612,6 +10612,9 @@
       "user": {
         "login": "dtno-tomas-sarnhammar",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "1547": {
@@ -11318,6 +11321,13 @@
       "number": 1649,
       "user": {
         "login": "hyfdev",
+        "type": "User"
+      }
+    },
+    "1650": {
+      "number": 1650,
+      "user": {
+        "login": "shulaoda",
         "type": "User"
       }
     }
@@ -33971,7 +33981,7 @@
     },
     "1438": {
       "number": 1438,
-      "updatedAt": "2026-08-27T06:29:50Z",
+      "updatedAt": "2026-12-17T08:38:51Z",
       "merged": false,
       "author": {
         "login": "sapphi-red",
@@ -33996,6 +34006,13 @@
             "state": "APPROVED",
             "author": {
               "login": "ArnaudBarre",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "hi-ogawa",
               "__typename": "User"
             }
           }
@@ -36673,7 +36690,7 @@
     },
     "1608": {
       "number": 1608,
-      "updatedAt": "2026-12-03T04:07:54Z",
+      "updatedAt": "2026-12-16T21:30:39Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36691,7 +36708,7 @@
     },
     "1609": {
       "number": 1609,
-      "updatedAt": "2026-12-03T04:18:07Z",
+      "updatedAt": "2026-12-16T21:30:32Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36709,7 +36726,7 @@
     },
     "1610": {
       "number": 1610,
-      "updatedAt": "2026-12-03T04:28:20Z",
+      "updatedAt": "2026-12-16T21:30:26Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36727,7 +36744,7 @@
     },
     "1611": {
       "number": 1611,
-      "updatedAt": "2026-12-03T05:21:25Z",
+      "updatedAt": "2026-12-16T21:30:20Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36745,7 +36762,7 @@
     },
     "1612": {
       "number": 1612,
-      "updatedAt": "2026-12-03T05:36:42Z",
+      "updatedAt": "2026-12-16T21:30:14Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36763,7 +36780,7 @@
     },
     "1613": {
       "number": 1613,
-      "updatedAt": "2026-12-03T05:42:35Z",
+      "updatedAt": "2026-12-16T21:30:07Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36781,7 +36798,7 @@
     },
     "1614": {
       "number": 1614,
-      "updatedAt": "2026-12-03T05:55:39Z",
+      "updatedAt": "2026-12-16T21:30:02Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -36943,7 +36960,7 @@
     },
     "1623": {
       "number": 1623,
-      "updatedAt": "2026-12-04T11:11:16Z",
+      "updatedAt": "2026-12-17T04:44:00Z",
       "merged": false,
       "author": {
         "login": "Cynnamoroll",
@@ -37318,6 +37335,32 @@
             "author": {
               "login": "copilot-pull-request-reviewer",
               "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1650": {
+      "number": 1650,
+      "updatedAt": "2026-12-17T09:23:11Z",
+      "merged": true,
+      "author": {
+        "login": "shulaoda",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "hi-ogawa",
+              "__typename": "User"
             }
           }
         ]

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-16T17:33:05.892Z",
+    "lastRunAt": "2026-12-18T00:56:56.803Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNC0yN1QwMToxNTozMFrOJSC2xg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8021,6 +8021,20 @@
       "user": {
         "login": "that-richan",
         "type": "User"
+      }
+    },
+    "1142": {
+      "number": 1142,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "1143": {
+      "number": 1143,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -29105,6 +29119,42 @@
       "number": 1140,
       "updatedAt": "2026-12-16T04:27:36Z",
       "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1142": {
+      "number": 1142,
+      "updatedAt": "2026-12-16T18:50:43Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1143": {
+      "number": 1143,
+      "updatedAt": "2026-12-17T19:54:54Z",
+      "merged": false,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
