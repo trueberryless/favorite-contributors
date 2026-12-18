@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T11:31:42.544Z",
+    "lastRunAt": "2026-12-18T18:19:38.050Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0xNlQxMDowMDo1MFrOGPbq3Q==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -52919,6 +52919,13 @@
       "number": 8700,
       "user": {
         "login": "fehmer",
+        "type": "User"
+      }
+    },
+    "8702": {
+      "number": 8702,
+      "user": {
+        "login": "AmranGoodboy",
         "type": "User"
       }
     }
@@ -191203,7 +191210,7 @@
     },
     "8697": {
       "number": 8697,
-      "updatedAt": "2026-12-13T17:14:24Z",
+      "updatedAt": "2026-12-17T19:56:30Z",
       "merged": false,
       "author": {
         "login": "karstenx10",
@@ -191257,10 +191264,28 @@
     },
     "8700": {
       "number": 8700,
-      "updatedAt": "2026-12-17T10:59:34Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T12:20:26Z",
+      "merged": true,
       "author": {
         "login": "fehmer",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "8702": {
+      "number": 8702,
+      "updatedAt": "2026-12-17T18:42:20Z",
+      "merged": false,
+      "author": {
+        "login": "AmranGoodboy",
         "__typename": "User"
       },
       "closingIssuesReferences": {

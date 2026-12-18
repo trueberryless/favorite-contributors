@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T17:19:18.495Z",
+    "lastRunAt": "2026-12-18T18:20:51.429Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0xMC0wMVQxODowMDoyNVrPAAAAARh6x0s=",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10778,6 +10778,51 @@
       "user": {
         "login": "mikesherovdd",
         "type": "User"
+      }
+    },
+    "1423": {
+      "number": 1423,
+      "user": {
+        "login": "ulrichstark",
+        "type": "User"
+      }
+    },
+    "1424": {
+      "number": 1424,
+      "user": {
+        "login": "ulrichstark",
+        "type": "User"
+      }
+    },
+    "1425": {
+      "number": 1425,
+      "user": {
+        "login": "ulrichstark",
+        "type": "User"
+      }
+    },
+    "1426": {
+      "number": 1426,
+      "user": {
+        "login": "camc314",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 4
+      }
+    },
+    "1427": {
+      "number": 1427,
+      "user": {
+        "login": "mikesherovdd",
+        "type": "User"
+      }
+    },
+    "1428": {
+      "number": 1428,
+      "user": {
+        "login": "oxc-captain[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -36061,8 +36106,8 @@
     },
     "1407": {
       "number": 1407,
-      "updatedAt": "2026-12-14T04:29:55Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T11:20:33Z",
+      "merged": true,
       "author": {
         "login": "Andarist",
         "__typename": "User"
@@ -36074,7 +36119,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "camc314",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1408": {
@@ -36167,8 +36220,8 @@
     },
     "1413": {
       "number": 1413,
-      "updatedAt": "2026-12-16T09:19:38Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T10:26:02Z",
+      "merged": true,
       "author": {
         "login": "magurotuna",
         "__typename": "User"
@@ -36180,7 +36233,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "camc314",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1414": {
@@ -36347,6 +36408,111 @@
       "author": {
         "login": "ulrichstark",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1423": {
+      "number": 1423,
+      "updatedAt": "2026-12-17T20:44:55Z",
+      "merged": true,
+      "author": {
+        "login": "ulrichstark",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1424": {
+      "number": 1424,
+      "updatedAt": "2026-12-17T20:44:55Z",
+      "merged": true,
+      "author": {
+        "login": "ulrichstark",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1425": {
+      "number": 1425,
+      "updatedAt": "2026-12-17T22:40:32Z",
+      "merged": true,
+      "author": {
+        "login": "ulrichstark",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1426": {
+      "number": 1426,
+      "updatedAt": "2026-12-18T10:17:32Z",
+      "merged": true,
+      "author": {
+        "login": "camc314",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 4
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1428": {
+      "number": 1428,
+      "updatedAt": "2026-12-18T16:18:47Z",
+      "merged": true,
+      "author": {
+        "login": "oxc-captain",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0
