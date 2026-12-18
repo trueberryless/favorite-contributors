@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T04:56:04.181Z",
+    "lastRunAt": "2026-12-18T06:22:32.669Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNC0wNVQxMzo0NToxMlrO0AsyQw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -584,7 +584,7 @@
         "type": "User"
       },
       "reactions": {
-        "total_count": 2
+        "total_count": 3
       }
     },
     "86": {
@@ -8330,7 +8330,7 @@
     },
     "382": {
       "number": 382,
-      "updatedAt": "2026-12-16T07:28:47Z",
+      "updatedAt": "2026-12-17T16:24:51Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -8438,8 +8438,8 @@
     },
     "389": {
       "number": 389,
-      "updatedAt": "2026-12-16T15:48:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T16:09:59Z",
+      "merged": true,
       "author": {
         "login": "Saeris",
         "__typename": "User"
@@ -8451,13 +8451,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Princesseuh",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "390": {
       "number": 390,
-      "updatedAt": "2026-12-16T15:51:24Z",
-      "merged": false,
+      "updatedAt": "2026-12-17T16:15:41Z",
+      "merged": true,
       "author": {
         "login": "Saeris",
         "__typename": "User"
@@ -8469,7 +8477,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Princesseuh",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "392": {
