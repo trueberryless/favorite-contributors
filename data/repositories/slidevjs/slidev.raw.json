@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T00:55:52.678Z",
+    "lastRunAt": "2026-12-19T01:34:06.943Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNS0wNVQwODoxODozM1rOJZLi4w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -20523,6 +20523,41 @@
       "number": 3005,
       "user": {
         "login": "seunggabi",
+        "type": "User"
+      }
+    },
+    "3006": {
+      "number": 3006,
+      "user": {
+        "login": "gilangabdian",
+        "type": "User"
+      }
+    },
+    "3007": {
+      "number": 3007,
+      "user": {
+        "login": "gilangabdian",
+        "type": "User"
+      }
+    },
+    "3008": {
+      "number": 3008,
+      "user": {
+        "login": "emanuelenardi",
+        "type": "User"
+      }
+    },
+    "3009": {
+      "number": 3009,
+      "user": {
+        "login": "wufei-png",
+        "type": "User"
+      }
+    },
+    "3010": {
+      "number": 3010,
+      "user": {
+        "login": "Mattbusel",
         "type": "User"
       }
     }
@@ -48255,6 +48290,68 @@
       "merged": false,
       "author": {
         "login": "seunggabi",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3007": {
+      "number": 3007,
+      "updatedAt": "2026-12-18T08:48:59Z",
+      "merged": false,
+      "author": {
+        "login": "gilangabdian",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3008": {
+      "number": 3008,
+      "updatedAt": "2026-12-18T12:07:56Z",
+      "merged": false,
+      "author": {
+        "login": "emanuelenardi",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3010": {
+      "number": 3010,
+      "updatedAt": "2026-12-18T21:55:55Z",
+      "merged": false,
+      "author": {
+        "login": "Mattbusel",
         "__typename": "User"
       },
       "closingIssuesReferences": {

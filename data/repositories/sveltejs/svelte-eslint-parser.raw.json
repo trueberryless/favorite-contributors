@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T00:56:56.803Z",
+    "lastRunAt": "2026-12-19T01:35:03.013Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNC0yN1QwMToxNTozMFrOJSC2xg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8032,6 +8032,13 @@
     },
     "1143": {
       "number": 1143,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1144": {
+      "number": 1144,
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
@@ -28496,7 +28503,7 @@
     },
     "1110": {
       "number": 1110,
-      "updatedAt": "2026-12-16T04:28:05Z",
+      "updatedAt": "2026-12-18T22:30:25Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -28991,7 +28998,7 @@
     },
     "1133": {
       "number": 1133,
-      "updatedAt": "2026-12-10T00:26:12Z",
+      "updatedAt": "2026-12-18T20:56:38Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -29027,8 +29034,8 @@
     },
     "1135": {
       "number": 1135,
-      "updatedAt": "2026-12-04T00:19:57Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T22:26:14Z",
+      "merged": true,
       "author": {
         "login": "Rich-Harris",
         "__typename": "User"
@@ -29040,7 +29047,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1136": {
@@ -29135,8 +29150,8 @@
     },
     "1142": {
       "number": 1142,
-      "updatedAt": "2026-12-16T18:50:43Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T22:29:49Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -29148,12 +29163,38 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1143": {
       "number": 1143,
-      "updatedAt": "2026-12-17T19:54:54Z",
+      "updatedAt": "2026-12-18T03:05:33Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1144": {
+      "number": 1144,
+      "updatedAt": "2026-12-18T22:32:37Z",
       "merged": false,
       "author": {
         "login": "renovate",

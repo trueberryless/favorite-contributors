@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-17T21:29:25.310Z",
+    "lastRunAt": "2026-12-19T01:32:11.952Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wMi0wMlQxMzo0OToyNlrOMfVTEg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -20121,6 +20121,47 @@
       "number": 2798,
       "user": {
         "login": "larbish",
+        "type": "User"
+      }
+    },
+    "2799": {
+      "number": 2799,
+      "user": {
+        "login": "HugoRCD",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 2
+      }
+    },
+    "2800": {
+      "number": 2800,
+      "user": {
+        "login": "atinux",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 2
+      }
+    },
+    "2801": {
+      "number": 2801,
+      "user": {
+        "login": "HugoRCD",
+        "type": "User"
+      }
+    },
+    "2802": {
+      "number": 2802,
+      "user": {
+        "login": "HugoRCD",
+        "type": "User"
+      }
+    },
+    "2803": {
+      "number": 2803,
+      "user": {
+        "login": "HugoRCD",
         "type": "User"
       }
     }
@@ -55638,7 +55679,7 @@
     },
     "2316": {
       "number": 2316,
-      "updatedAt": "2026-12-12T02:18:57Z",
+      "updatedAt": "2026-12-18T10:57:01Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -64047,7 +64088,7 @@
     },
     "2626": {
       "number": 2626,
-      "updatedAt": "2026-12-09T16:20:01Z",
+      "updatedAt": "2026-12-18T10:57:25Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -65906,8 +65947,8 @@
     },
     "2677": {
       "number": 2677,
-      "updatedAt": "2026-12-14T15:08:31Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T10:47:38Z",
+      "merged": true,
       "author": {
         "login": "HugoRCD",
         "__typename": "User"
@@ -65939,6 +65980,13 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "atinux",
+              "__typename": "User"
             }
           }
         ]
@@ -69194,7 +69242,7 @@
     },
     "2790": {
       "number": 2790,
-      "updatedAt": "2026-12-17T17:25:19Z",
+      "updatedAt": "2026-12-18T10:47:24Z",
       "merged": false,
       "author": {
         "login": "larbish",
@@ -69386,6 +69434,169 @@
       "merged": false,
       "author": {
         "login": "larbish",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2799": {
+      "number": 2799,
+      "updatedAt": "2026-12-18T10:24:20Z",
+      "merged": false,
+      "author": {
+        "login": "HugoRCD",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 2
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2800": {
+      "number": 2800,
+      "updatedAt": "2026-12-18T14:54:53Z",
+      "merged": false,
+      "author": {
+        "login": "atinux",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 2
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2801": {
+      "number": 2801,
+      "updatedAt": "2026-12-18T21:25:35Z",
+      "merged": false,
+      "author": {
+        "login": "HugoRCD",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2802": {
+      "number": 2802,
+      "updatedAt": "2026-12-18T20:41:08Z",
+      "merged": true,
+      "author": {
+        "login": "HugoRCD",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2803": {
+      "number": 2803,
+      "updatedAt": "2026-12-18T20:58:02Z",
+      "merged": true,
+      "author": {
+        "login": "HugoRCD",
         "__typename": "User"
       },
       "closingIssuesReferences": {
