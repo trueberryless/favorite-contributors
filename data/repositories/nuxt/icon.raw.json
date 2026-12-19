@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T01:32:14.137Z",
+    "lastRunAt": "2026-12-19T23:51:08.990Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wOS0wNlQxMDo1MToxMFrOPmaFBg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4657,6 +4657,13 @@
       "number": 604,
       "user": {
         "login": "benjamincanac",
+        "type": "User"
+      }
+    },
+    "605": {
+      "number": 605,
+      "user": {
+        "login": "danielroe",
         "type": "User"
       }
     }
@@ -11582,10 +11589,28 @@
     },
     "604": {
       "number": 604,
-      "updatedAt": "2026-12-16T15:48:21Z",
+      "updatedAt": "2026-12-19T23:19:55Z",
       "merged": false,
       "author": {
         "login": "benjamincanac",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "605": {
+      "number": 605,
+      "updatedAt": "2026-12-19T23:16:44Z",
+      "merged": false,
+      "author": {
+        "login": "danielroe",
         "__typename": "User"
       },
       "closingIssuesReferences": {

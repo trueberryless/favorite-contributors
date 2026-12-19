@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T01:32:11.272Z",
+    "lastRunAt": "2026-12-19T23:51:06.511Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMS0xOFQxMzoxNTo0NlrOLraJ-A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -58085,6 +58085,20 @@
       "number": 7661,
       "user": {
         "login": "benjamincanac",
+        "type": "User"
+      }
+    },
+    "7662": {
+      "number": 7662,
+      "user": {
+        "login": "tannn86",
+        "type": "User"
+      }
+    },
+    "7663": {
+      "number": 7663,
+      "user": {
+        "login": "tannn86",
         "type": "User"
       }
     }
@@ -170133,6 +170147,65 @@
           },
           {
             "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "7662": {
+      "number": 7662,
+      "updatedAt": "2026-12-19T17:41:12Z",
+      "merged": false,
+      "author": {
+        "login": "tannn86",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "7663": {
+      "number": 7663,
+      "updatedAt": "2026-12-19T17:41:37Z",
+      "merged": false,
+      "author": {
+        "login": "tannn86",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"

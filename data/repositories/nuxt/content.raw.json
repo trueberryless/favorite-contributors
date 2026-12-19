@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T01:32:07.079Z",
+    "lastRunAt": "2026-12-19T23:51:02.598Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0wM1QxMjowOToxOFrOGJYZEQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -28011,6 +28011,13 @@
       "number": 3988,
       "user": {
         "login": "shahdevansh",
+        "type": "User"
+      }
+    },
+    "3989": {
+      "number": 3989,
+      "user": {
+        "login": "dielenol",
         "type": "User"
       }
     }
@@ -74591,7 +74598,7 @@
     },
     "3938": {
       "number": 3938,
-      "updatedAt": "2026-12-18T10:35:39Z",
+      "updatedAt": "2026-12-19T07:51:17Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -76245,6 +76252,39 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3989": {
+      "number": 3989,
+      "updatedAt": "2026-12-19T15:32:50Z",
+      "merged": false,
+      "author": {
+        "login": "dielenol",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dielenol",
+              "__typename": "User"
             }
           }
         ]
