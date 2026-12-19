@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T18:20:51.174Z",
+    "lastRunAt": "2026-12-19T20:58:32.219Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMi0wNFQwOTo0NDozOFrOwWroFA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -3330,6 +3330,13 @@
     },
     "458": {
       "number": 458,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "459": {
+      "number": 459,
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
@@ -10231,6 +10238,24 @@
       "number": 458,
       "updatedAt": "2026-12-18T06:11:13Z",
       "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "459": {
+      "number": 459,
+      "updatedAt": "2026-12-19T04:53:16Z",
+      "merged": false,
       "author": {
         "login": "renovate",
         "__typename": "Bot"

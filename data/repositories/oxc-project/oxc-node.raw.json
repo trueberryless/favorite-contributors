@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T18:20:48.411Z",
+    "lastRunAt": "2026-12-19T20:58:30.303Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNy0wOFQxMzoyODo1N1rOdI6dEg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -6925,6 +6925,13 @@
       "number": 964,
       "user": {
         "login": "tlq5l",
+        "type": "User"
+      }
+    },
+    "965": {
+      "number": 965,
+      "user": {
+        "login": "fengmk2",
         "type": "User"
       }
     }
@@ -24719,8 +24726,8 @@
     },
     "937": {
       "number": 937,
-      "updatedAt": "2026-12-17T16:24:36Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T08:30:33Z",
+      "merged": true,
       "author": {
         "login": "fengmk2",
         "__typename": "User"
@@ -24732,7 +24739,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Brooooooklyn",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "938": {
@@ -25263,8 +25278,8 @@
     },
     "963": {
       "number": 963,
-      "updatedAt": "2026-12-18T11:47:30Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T14:58:09Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -25289,14 +25304,40 @@
     },
     "964": {
       "number": 964,
-      "updatedAt": "2026-12-18T14:06:59Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T15:29:36Z",
+      "merged": true,
       "author": {
         "login": "tlq5l",
         "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "fengmk2",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "965": {
+      "number": 965,
+      "updatedAt": "2026-12-19T14:46:36Z",
+      "merged": true,
+      "author": {
+        "login": "fengmk2",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

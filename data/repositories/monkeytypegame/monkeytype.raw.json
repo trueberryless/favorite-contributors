@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T18:19:38.050Z",
+    "lastRunAt": "2026-12-19T20:57:35.363Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0xNlQxMDowMDo1MFrOGPbq3Q==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -52926,6 +52926,20 @@
       "number": 8702,
       "user": {
         "login": "AmranGoodboy",
+        "type": "User"
+      }
+    },
+    "8704": {
+      "number": 8704,
+      "user": {
+        "login": "ZeeEmn",
+        "type": "User"
+      }
+    },
+    "8705": {
+      "number": 8705,
+      "user": {
+        "login": "dev11062004",
         "type": "User"
       }
     }
@@ -190748,7 +190762,7 @@
     },
     "8673": {
       "number": 8673,
-      "updatedAt": "2026-12-08T00:25:44Z",
+      "updatedAt": "2026-12-19T00:31:53Z",
       "merged": false,
       "author": {
         "login": "ZenzerJs",
@@ -190843,7 +190857,7 @@
     },
     "8679": {
       "number": 8679,
-      "updatedAt": "2026-12-09T22:32:58Z",
+      "updatedAt": "2026-12-19T00:31:56Z",
       "merged": false,
       "author": {
         "login": "ZenzerJs",
@@ -191174,7 +191188,7 @@
     },
     "8695": {
       "number": 8695,
-      "updatedAt": "2026-12-13T02:39:47Z",
+      "updatedAt": "2026-12-19T20:53:23Z",
       "merged": false,
       "author": {
         "login": "DynamicDoughnut",
@@ -191192,7 +191206,7 @@
     },
     "8696": {
       "number": 8696,
-      "updatedAt": "2026-12-13T03:00:49Z",
+      "updatedAt": "2026-12-18T19:08:59Z",
       "merged": false,
       "author": {
         "login": "AzureNightlock",
@@ -191296,6 +191310,50 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "8704": {
+      "number": 8704,
+      "updatedAt": "2026-12-19T09:30:28Z",
+      "merged": false,
+      "author": {
+        "login": "ZeeEmn",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "8705": {
+      "number": 8705,
+      "updatedAt": "2026-12-19T13:38:36Z",
+      "merged": false,
+      "author": {
+        "login": "dev11062004",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

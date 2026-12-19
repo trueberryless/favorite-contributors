@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T18:20:45.932Z",
+    "lastRunAt": "2026-12-19T20:58:27.196Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOS0wMlQwNjozNDowNlrOeh02lQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1844,6 +1844,23 @@
     },
     "259": {
       "number": 259,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "260": {
+      "number": 260,
+      "user": {
+        "login": "camc314",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "261": {
+      "number": 261,
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
@@ -6374,6 +6391,50 @@
     "259": {
       "number": 259,
       "updatedAt": "2026-12-15T22:01:20Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "260": {
+      "number": 260,
+      "updatedAt": "2026-12-18T22:47:28Z",
+      "merged": true,
+      "author": {
+        "login": "camc314",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "261": {
+      "number": 261,
+      "updatedAt": "2026-12-19T04:55:48Z",
       "merged": true,
       "author": {
         "login": "renovate",
