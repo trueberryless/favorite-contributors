@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T06:19:53.102Z",
+    "lastRunAt": "2026-12-19T06:58:12.113Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0wOFQyMzo0NDo0M1rOSZHnmg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5170,6 +5170,13 @@
       "number": 664,
       "user": {
         "login": "A3GlS",
+        "type": "User"
+      }
+    },
+    "665": {
+      "number": 665,
+      "user": {
+        "login": "clean99",
         "type": "User"
       }
     }
@@ -17699,7 +17706,7 @@
     },
     "639": {
       "number": 639,
-      "updatedAt": "2026-12-14T12:43:05Z",
+      "updatedAt": "2026-12-18T17:47:25Z",
       "merged": false,
       "author": {
         "login": "bombshell-bot",
@@ -18161,8 +18168,8 @@
     },
     "664": {
       "number": 664,
-      "updatedAt": "2026-12-16T12:14:21Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T17:45:21Z",
+      "merged": true,
       "author": {
         "login": "A3GlS",
         "__typename": "User"
@@ -18183,6 +18190,24 @@
             }
           }
         ]
+      }
+    },
+    "665": {
+      "number": 665,
+      "updatedAt": "2026-12-18T22:24:14Z",
+      "merged": false,
+      "author": {
+        "login": "clean99",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

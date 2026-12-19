@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T00:59:34.368Z",
+    "lastRunAt": "2026-12-19T06:56:47.649Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMS0yMFQwNTowNzoxNVrOFHNjDQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -14343,6 +14343,27 @@
       "number": 3258,
       "user": {
         "login": "AnshulDesai",
+        "type": "User"
+      }
+    },
+    "3259": {
+      "number": 3259,
+      "user": {
+        "login": "yaopengguan4-lab",
+        "type": "User"
+      }
+    },
+    "3260": {
+      "number": 3260,
+      "user": {
+        "login": "Alind1007",
+        "type": "User"
+      }
+    },
+    "3261": {
+      "number": 3261,
+      "user": {
+        "login": "Bembaby",
         "type": "User"
       }
     }
@@ -40939,6 +40960,83 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "3259": {
+      "number": 3259,
+      "updatedAt": "2026-12-18T07:09:52Z",
+      "merged": true,
+      "author": {
+        "login": "yaopengguan4-lab",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "posva",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3260": {
+      "number": 3260,
+      "updatedAt": "2026-12-18T14:52:07Z",
+      "merged": true,
+      "author": {
+        "login": "Alind1007",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3261": {
+      "number": 3261,
+      "updatedAt": "2026-12-19T06:54:47Z",
+      "merged": false,
+      "author": {
+        "login": "Bembaby",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Bembaby",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

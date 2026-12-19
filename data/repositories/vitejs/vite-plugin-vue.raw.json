@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T00:57:45.062Z",
+    "lastRunAt": "2026-12-19T06:54:46.926Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0xMi0wM1QxMDowNjoxNlrORDHjHw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -6050,6 +6050,13 @@
       "number": 913,
       "user": {
         "login": "windsonR",
+        "type": "User"
+      }
+    },
+    "914": {
+      "number": 914,
+      "user": {
+        "login": "danielroe",
         "type": "User"
       }
     }
@@ -15683,7 +15690,7 @@
     },
     "832": {
       "number": 832,
-      "updatedAt": "2026-12-17T08:02:05Z",
+      "updatedAt": "2026-12-18T03:06:31Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -15701,7 +15708,7 @@
     },
     "833": {
       "number": 833,
-      "updatedAt": "2026-12-17T08:01:44Z",
+      "updatedAt": "2026-12-18T13:57:32Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -15975,7 +15982,7 @@
     },
     "848": {
       "number": 848,
-      "updatedAt": "2026-12-17T08:01:08Z",
+      "updatedAt": "2026-12-18T13:57:11Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -16393,7 +16400,7 @@
     },
     "874": {
       "number": 874,
-      "updatedAt": "2026-12-17T08:00:54Z",
+      "updatedAt": "2026-12-18T13:56:58Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -17011,8 +17018,8 @@
     },
     "906": {
       "number": 906,
-      "updatedAt": "2026-12-08T19:16:06Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T03:03:38Z",
+      "merged": true,
       "author": {
         "login": "danielroe",
         "__typename": "User"
@@ -17024,7 +17031,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sapphi-red",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "907": {
@@ -17123,6 +17138,24 @@
       "merged": false,
       "author": {
         "login": "windsonR",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "914": {
+      "number": 914,
+      "updatedAt": "2026-12-18T13:44:50Z",
+      "merged": false,
+      "author": {
+        "login": "danielroe",
         "__typename": "User"
       },
       "closingIssuesReferences": {
