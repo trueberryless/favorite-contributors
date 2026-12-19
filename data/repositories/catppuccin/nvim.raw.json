@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T06:20:39.198Z",
+    "lastRunAt": "2026-12-19T12:59:18.964Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wOC0yNlQwMjowODo1MFrOKtqUdg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7327,6 +7327,20 @@
       "number": 1028,
       "user": {
         "login": "akioweh",
+        "type": "User"
+      }
+    },
+    "1029": {
+      "number": 1029,
+      "user": {
+        "login": "probablynotval",
+        "type": "User"
+      }
+    },
+    "1030": {
+      "number": 1030,
+      "user": {
+        "login": "probablynotval",
         "type": "User"
       }
     }
@@ -20451,6 +20465,50 @@
       "merged": false,
       "author": {
         "login": "akioweh",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1029": {
+      "number": 1029,
+      "updatedAt": "2026-12-19T07:28:44Z",
+      "merged": false,
+      "author": {
+        "login": "probablynotval",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "vollowx",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1030": {
+      "number": 1030,
+      "updatedAt": "2026-12-19T02:41:53Z",
+      "merged": false,
+      "author": {
+        "login": "probablynotval",
         "__typename": "User"
       },
       "closingIssuesReferences": {

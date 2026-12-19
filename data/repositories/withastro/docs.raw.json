@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T06:21:49.213Z",
+    "lastRunAt": "2026-12-19T13:00:26.938Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNi0xN1QyMDozMjoyN1rOKBwlfg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -107313,6 +107313,20 @@
       "number": 15303,
       "user": {
         "login": "wigsdev",
+        "type": "User"
+      }
+    },
+    "15304": {
+      "number": 15304,
+      "user": {
+        "login": "asari194617",
+        "type": "User"
+      }
+    },
+    "15305": {
+      "number": 15305,
+      "user": {
+        "login": "asari194617",
         "type": "User"
       }
     }
@@ -574094,8 +574108,8 @@
     },
     "14960": {
       "number": 14960,
-      "updatedAt": "2026-12-13T03:04:14Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T11:11:40Z",
+      "merged": true,
       "author": {
         "login": "wigsdev",
         "__typename": "User"
@@ -574121,13 +574135,20 @@
               "login": "wigsdev",
               "__typename": "User"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "14961": {
       "number": 14961,
-      "updatedAt": "2026-12-01T13:43:25Z",
+      "updatedAt": "2026-12-19T11:22:12Z",
       "merged": false,
       "author": {
         "login": "4sapp",
@@ -574723,8 +574744,8 @@
     },
     "14980": {
       "number": 14980,
-      "updatedAt": "2026-12-17T03:19:04Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T23:57:43Z",
+      "merged": true,
       "author": {
         "login": "wigsdev",
         "__typename": "User"
@@ -574762,6 +574783,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "Fuan200",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
               "__typename": "User"
             }
           }
@@ -578112,8 +578140,8 @@
     },
     "15127": {
       "number": 15127,
-      "updatedAt": "2026-12-06T04:31:34Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T11:28:21Z",
+      "merged": true,
       "author": {
         "login": "wigsdev",
         "__typename": "User"
@@ -578125,7 +578153,36 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Fuan200",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "wigsdev",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Fuan200",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15128": {
@@ -579083,7 +579140,7 @@
     },
     "15164": {
       "number": 15164,
-      "updatedAt": "2026-12-08T21:35:47Z",
+      "updatedAt": "2026-12-19T11:12:19Z",
       "merged": false,
       "author": {
         "login": "lib1399265",
@@ -580883,8 +580940,8 @@
     },
     "15228": {
       "number": 15228,
-      "updatedAt": "2026-12-12T14:12:39Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T21:26:40Z",
+      "merged": true,
       "author": {
         "login": "awwa",
         "__typename": "User"
@@ -580896,13 +580953,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15229": {
       "number": 15229,
-      "updatedAt": "2026-12-12T14:12:52Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T21:33:40Z",
+      "merged": true,
       "author": {
         "login": "awwa",
         "__typename": "User"
@@ -580914,13 +580979,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15230": {
       "number": 15230,
-      "updatedAt": "2026-12-12T14:13:02Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T21:45:29Z",
+      "merged": true,
       "author": {
         "login": "awwa",
         "__typename": "User"
@@ -580932,7 +581005,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15231": {
@@ -580955,8 +581036,8 @@
     },
     "15232": {
       "number": 15232,
-      "updatedAt": "2026-12-12T22:35:12Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T11:20:05Z",
+      "merged": true,
       "author": {
         "login": "isdamian",
         "__typename": "User"
@@ -580968,7 +581049,57 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Fuan200",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "isdamian",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "isdamian",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "isdamian",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Fuan200",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Fuan200",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15233": {
@@ -581125,8 +581256,8 @@
     },
     "15238": {
       "number": 15238,
-      "updatedAt": "2026-12-13T08:28:33Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T21:50:48Z",
+      "merged": true,
       "author": {
         "login": "awwa",
         "__typename": "User"
@@ -581138,7 +581269,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15239": {
@@ -581161,8 +581300,8 @@
     },
     "15240": {
       "number": 15240,
-      "updatedAt": "2026-12-13T08:28:50Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T21:57:31Z",
+      "merged": true,
       "author": {
         "login": "awwa",
         "__typename": "User"
@@ -581174,7 +581313,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15241": {
@@ -581215,8 +581362,8 @@
     },
     "15243": {
       "number": 15243,
-      "updatedAt": "2026-12-13T09:49:06Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T22:03:30Z",
+      "merged": true,
       "author": {
         "login": "awwa",
         "__typename": "User"
@@ -581228,7 +581375,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "15244": {
@@ -582454,8 +582609,8 @@
     },
     "15294": {
       "number": 15294,
-      "updatedAt": "2026-12-18T04:34:33Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T20:25:50Z",
+      "merged": true,
       "author": {
         "login": "isdamian",
         "__typename": "User"
@@ -582472,6 +582627,13 @@
             "state": "APPROVED",
             "author": {
               "login": "wigsdev",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
               "__typename": "User"
             }
           }
@@ -582480,8 +582642,8 @@
     },
     "15295": {
       "number": 15295,
-      "updatedAt": "2026-12-18T04:35:30Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T20:34:33Z",
+      "merged": true,
       "author": {
         "login": "isdamian",
         "__typename": "User"
@@ -582500,14 +582662,21 @@
               "login": "wigsdev",
               "__typename": "User"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "15296": {
       "number": 15296,
-      "updatedAt": "2026-12-18T04:36:46Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T18:33:36Z",
+      "merged": true,
       "author": {
         "login": "isdamian",
         "__typename": "User"
@@ -582524,6 +582693,13 @@
             "state": "APPROVED",
             "author": {
               "login": "wigsdev",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
               "__typename": "User"
             }
           }
@@ -582594,7 +582770,7 @@
     },
     "15300": {
       "number": 15300,
-      "updatedAt": "2026-12-17T22:12:10Z",
+      "updatedAt": "2026-12-18T22:24:55Z",
       "merged": false,
       "author": {
         "login": "ArmandPhilippot",
@@ -582630,7 +582806,33 @@
     },
     "15302": {
       "number": 15302,
-      "updatedAt": "2026-12-18T04:27:42Z",
+      "updatedAt": "2026-12-18T20:19:07Z",
+      "merged": true,
+      "author": {
+        "login": "wigsdev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ArmandPhilippot",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "15303": {
+      "number": 15303,
+      "updatedAt": "2026-12-18T04:37:22Z",
       "merged": false,
       "author": {
         "login": "wigsdev",
@@ -582646,12 +582848,30 @@
         "nodes": []
       }
     },
-    "15303": {
-      "number": 15303,
-      "updatedAt": "2026-12-18T04:37:22Z",
+    "15304": {
+      "number": 15304,
+      "updatedAt": "2026-12-19T07:49:51Z",
       "merged": false,
       "author": {
-        "login": "wigsdev",
+        "login": "asari194617",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "15305": {
+      "number": 15305,
+      "updatedAt": "2026-12-19T07:54:31Z",
+      "merged": false,
+      "author": {
+        "login": "asari194617",
         "__typename": "User"
       },
       "closingIssuesReferences": {

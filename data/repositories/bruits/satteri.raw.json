@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T06:22:32.669Z",
+    "lastRunAt": "2026-12-19T13:01:33.396Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNC0wNVQxMzo0NToxMlrO0AsyQw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2917,6 +2917,20 @@
       "number": 409,
       "user": {
         "login": "Princesseuh",
+        "type": "User"
+      }
+    },
+    "410": {
+      "number": 410,
+      "user": {
+        "login": "Saeris",
+        "type": "User"
+      }
+    },
+    "411": {
+      "number": 411,
+      "user": {
+        "login": "Saeris",
         "type": "User"
       }
     }
@@ -8196,8 +8210,8 @@
     },
     "373": {
       "number": 373,
-      "updatedAt": "2026-12-16T15:55:41Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T21:42:58Z",
+      "merged": true,
       "author": {
         "login": "Princesseuh",
         "__typename": "User"
@@ -8276,8 +8290,8 @@
     },
     "379": {
       "number": 379,
-      "updatedAt": "2026-12-16T15:58:03Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T22:11:41Z",
+      "merged": true,
       "author": {
         "login": "Princesseuh",
         "__typename": "User"
@@ -8330,7 +8344,7 @@
     },
     "382": {
       "number": 382,
-      "updatedAt": "2026-12-17T16:24:51Z",
+      "updatedAt": "2026-12-19T10:16:55Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -8770,6 +8784,50 @@
       "merged": true,
       "author": {
         "login": "Princesseuh",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "410": {
+      "number": 410,
+      "updatedAt": "2026-12-19T10:10:56Z",
+      "merged": true,
+      "author": {
+        "login": "Saeris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Princesseuh",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "411": {
+      "number": 411,
+      "updatedAt": "2026-12-18T23:31:33Z",
+      "merged": false,
+      "author": {
+        "login": "Saeris",
         "__typename": "User"
       },
       "closingIssuesReferences": {
