@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-18T13:16:05.702Z",
+    "lastRunAt": "2026-12-19T17:33:08.827Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMy0wNVQxNzoxMjoxMVrOxyzgsA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1582,6 +1582,13 @@
       "number": 225,
       "user": {
         "login": "fatfingers23",
+        "type": "User"
+      }
+    },
+    "226": {
+      "number": 226,
+      "user": {
+        "login": "timconspicuous",
         "type": "User"
       }
     }
@@ -4415,7 +4422,7 @@
     },
     "213": {
       "number": 213,
-      "updatedAt": "2026-12-18T13:08:02Z",
+      "updatedAt": "2026-12-18T22:20:41Z",
       "merged": false,
       "author": {
         "login": "clxxiii",
@@ -4438,6 +4445,13 @@
           },
           {
             "state": "COMMENTED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
             "author": {
               "login": "louisescher",
               "__typename": "User"
@@ -4597,7 +4611,7 @@
     },
     "221": {
       "number": 221,
-      "updatedAt": "2026-12-18T11:21:21Z",
+      "updatedAt": "2026-12-18T20:24:12Z",
       "merged": false,
       "author": {
         "login": "colibri-release-bot",
@@ -4641,8 +4655,8 @@
     },
     "224": {
       "number": 224,
-      "updatedAt": "2026-12-17T20:05:18Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T15:11:34Z",
+      "merged": true,
       "author": {
         "login": "timconspicuous",
         "__typename": "User"
@@ -4654,13 +4668,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "225": {
       "number": 225,
-      "updatedAt": "2026-12-17T23:43:39Z",
-      "merged": false,
+      "updatedAt": "2026-12-18T13:59:01Z",
+      "merged": true,
       "author": {
         "login": "fatfingers23",
         "__typename": "User"
@@ -4672,7 +4694,41 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "226": {
+      "number": 226,
+      "updatedAt": "2026-12-18T20:23:32Z",
+      "merged": true,
+      "author": {
+        "login": "timconspicuous",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
