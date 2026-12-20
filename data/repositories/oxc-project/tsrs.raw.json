@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T20:58:32.238Z",
+    "lastRunAt": "2026-12-20T19:53:53.082Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0xMC0wMVQxODowMDoyNVrPAAAAARh6x0s=",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10888,6 +10888,48 @@
       "number": 1437,
       "user": {
         "login": "maschwenk",
+        "type": "User"
+      }
+    },
+    "1438": {
+      "number": 1438,
+      "user": {
+        "login": "maschwenk",
+        "type": "User"
+      }
+    },
+    "1439": {
+      "number": 1439,
+      "user": {
+        "login": "Boshen",
+        "type": "User"
+      }
+    },
+    "1440": {
+      "number": 1440,
+      "user": {
+        "login": "kixelated",
+        "type": "User"
+      }
+    },
+    "1441": {
+      "number": 1441,
+      "user": {
+        "login": "ShumRain",
+        "type": "User"
+      }
+    },
+    "1442": {
+      "number": 1442,
+      "user": {
+        "login": "ulrichstark",
+        "type": "User"
+      }
+    },
+    "1443": {
+      "number": 1443,
+      "user": {
+        "login": "ulrichstark",
         "type": "User"
       }
     }
@@ -36662,6 +36704,86 @@
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1438": {
+      "number": 1438,
+      "updatedAt": "2026-12-20T02:09:06Z",
+      "merged": true,
+      "author": {
+        "login": "maschwenk",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1439": {
+      "number": 1439,
+      "updatedAt": "2026-12-20T15:57:07Z",
+      "merged": true,
+      "author": {
+        "login": "Boshen",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1442": {
+      "number": 1442,
+      "updatedAt": "2026-12-20T19:17:04Z",
+      "merged": false,
+      "author": {
+        "login": "ulrichstark",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1443": {
+      "number": 1443,
+      "updatedAt": "2026-12-20T19:46:00Z",
+      "merged": false,
+      "author": {
+        "login": "ulrichstark",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

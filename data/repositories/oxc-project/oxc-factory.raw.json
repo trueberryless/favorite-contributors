@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T20:58:32.650Z",
+    "lastRunAt": "2026-12-20T19:53:53.205Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0xMi0wMVQwNzo0MDoxNlrPAAAAAUyrE9k=",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1954,6 +1954,13 @@
     },
     "281": {
       "number": 281,
+      "user": {
+        "login": "oxc-captain[bot]",
+        "type": "Bot"
+      }
+    },
+    "282": {
+      "number": 282,
       "user": {
         "login": "oxc-captain[bot]",
         "type": "Bot"
@@ -7708,6 +7715,32 @@
       "number": 281,
       "updatedAt": "2026-12-19T11:03:22Z",
       "merged": false,
+      "author": {
+        "login": "oxc-captain",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "oxc-captain",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "282": {
+      "number": 282,
+      "updatedAt": "2026-12-20T03:37:36Z",
+      "merged": true,
       "author": {
         "login": "oxc-captain",
         "__typename": "Bot"
