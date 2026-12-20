@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T06:56:34.955Z",
+    "lastRunAt": "2026-12-20T09:58:31.092Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wNC0xMVQyMDowNDowMFrOA-_kxQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11001,6 +11001,13 @@
       "number": 1702,
       "user": {
         "login": "Tkkg1994",
+        "type": "User"
+      }
+    },
+    "1703": {
+      "number": 1703,
+      "user": {
+        "login": "MaxonT",
         "type": "User"
       }
     }
@@ -31621,6 +31628,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1703": {
+      "number": 1703,
+      "updatedAt": "2026-12-20T04:34:00Z",
+      "merged": false,
+      "author": {
+        "login": "MaxonT",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

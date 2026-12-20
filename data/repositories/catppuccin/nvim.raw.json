@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T12:59:18.964Z",
+    "lastRunAt": "2026-12-20T10:01:05.092Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wOC0yNlQwMjowODo1MFrOKtqUdg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -19915,7 +19915,7 @@
     },
     "989": {
       "number": 989,
-      "updatedAt": "2026-08-09T06:43:06Z",
+      "updatedAt": "2026-12-19T16:07:29Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -20479,8 +20479,8 @@
     },
     "1029": {
       "number": 1029,
-      "updatedAt": "2026-12-19T07:28:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T16:06:55Z",
+      "merged": true,
       "author": {
         "login": "probablynotval",
         "__typename": "User"
@@ -20499,13 +20499,20 @@
               "login": "vollowx",
               "__typename": "User"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "comfysage",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "1030": {
       "number": 1030,
-      "updatedAt": "2026-12-19T02:41:53Z",
+      "updatedAt": "2026-12-20T03:03:39Z",
       "merged": false,
       "author": {
         "login": "probablynotval",
@@ -20518,7 +20525,29 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "comfysage",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "probablynotval",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "vollowx",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

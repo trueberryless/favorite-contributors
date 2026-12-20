@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T06:56:47.649Z",
+    "lastRunAt": "2026-12-20T09:58:42.557Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMS0yMFQwNTowNzoxNVrOFHNjDQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -14364,6 +14364,20 @@
       "number": 3261,
       "user": {
         "login": "Bembaby",
+        "type": "User"
+      }
+    },
+    "3262": {
+      "number": 3262,
+      "user": {
+        "login": "tannn86",
+        "type": "User"
+      }
+    },
+    "3263": {
+      "number": 3263,
+      "user": {
+        "login": "tannn86",
         "type": "User"
       }
     }
@@ -41008,7 +41022,7 @@
     },
     "3261": {
       "number": 3261,
-      "updatedAt": "2026-12-19T06:54:47Z",
+      "updatedAt": "2026-12-19T09:53:06Z",
       "merged": false,
       "author": {
         "login": "Bembaby",
@@ -41035,8 +41049,51 @@
               "login": "Bembaby",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
           }
         ]
+      }
+    },
+    "3262": {
+      "number": 3262,
+      "updatedAt": "2026-12-19T17:36:24Z",
+      "merged": false,
+      "author": {
+        "login": "tannn86",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3263": {
+      "number": 3263,
+      "updatedAt": "2026-12-19T17:35:59Z",
+      "merged": false,
+      "author": {
+        "login": "tannn86",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }
