@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T13:02:59.898Z",
+    "lastRunAt": "2026-12-20T15:39:07.023Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMC0wNFQwMToxMDowNVrOE1b7RQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1062,6 +1062,13 @@
       "user": {
         "login": "dependabot[bot]",
         "type": "Bot"
+      }
+    },
+    "138": {
+      "number": 138,
+      "user": {
+        "login": "OMD-123",
+        "type": "User"
       }
     }
   },
@@ -3106,6 +3113,24 @@
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "138": {
+      "number": 138,
+      "updatedAt": "2026-12-19T14:12:31Z",
+      "merged": false,
+      "author": {
+        "login": "OMD-123",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0

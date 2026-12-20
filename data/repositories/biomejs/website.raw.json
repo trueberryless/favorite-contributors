@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T17:32:28.673Z",
+    "lastRunAt": "2026-12-20T15:40:42.481Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNC0wOFQxOTozOToyMlrObAzomw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -130132,8 +130132,8 @@
     },
     "4826": {
       "number": 4826,
-      "updatedAt": "2026-12-15T19:50:04Z",
-      "merged": false,
+      "updatedAt": "2026-12-20T10:41:01Z",
+      "merged": true,
       "author": {
         "login": "trueberryless",
         "__typename": "User"
@@ -130158,6 +130158,13 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
             }
           }
         ]
