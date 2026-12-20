@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T23:47:59.730Z",
+    "lastRunAt": "2026-12-20T23:11:09.736Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMi0wMVQxNjoyMzowNlrOvu2KcA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2556,6 +2556,20 @@
     },
     "388": {
       "number": 388,
+      "user": {
+        "login": "KevinVandy",
+        "type": "User"
+      }
+    },
+    "389": {
+      "number": 389,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "390": {
+      "number": 390,
       "user": {
         "login": "KevinVandy",
         "type": "User"
@@ -13036,8 +13050,8 @@
     },
     "387": {
       "number": 387,
-      "updatedAt": "2026-12-19T15:06:56Z",
-      "merged": false,
+      "updatedAt": "2026-12-20T04:42:57Z",
+      "merged": true,
       "author": {
         "login": "maladr0it",
         "__typename": "User"
@@ -13293,6 +13307,50 @@
               "__typename": "Bot"
             }
           },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "389": {
+      "number": 389,
+      "updatedAt": "2026-12-20T04:54:08Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "390": {
+      "number": 390,
+      "updatedAt": "2026-12-20T23:10:52Z",
+      "merged": false,
+      "author": {
+        "login": "KevinVandy",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
           {
             "state": "COMMENTED",
             "author": {

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T23:47:55.314Z",
+    "lastRunAt": "2026-12-20T23:11:05.756Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNy0xMVQwMToyODo1MlrOGqrGVA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -64607,6 +64607,9 @@
       "user": {
         "login": "Satya522",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "12829": {
@@ -64883,6 +64886,13 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "12871": {
+      "number": 12871,
+      "user": {
+        "login": "Yusang-park",
+        "type": "User"
       }
     }
   },
@@ -219332,7 +219342,7 @@
     },
     "12704": {
       "number": 12704,
-      "updatedAt": "2026-12-19T02:31:36Z",
+      "updatedAt": "2026-12-19T23:58:48Z",
       "merged": false,
       "author": {
         "login": "draarivpatel-ui",
@@ -222096,7 +222106,7 @@
     },
     "12828": {
       "number": 12828,
-      "updatedAt": "2026-12-12T18:07:26Z",
+      "updatedAt": "2026-12-20T03:11:00Z",
       "merged": false,
       "author": {
         "login": "Satya522",
@@ -222106,7 +222116,7 @@
         "totalCount": 1
       },
       "reactions": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reviews": {
         "nodes": [
@@ -222559,7 +222569,7 @@
     },
     "12853": {
       "number": 12853,
-      "updatedAt": "2026-12-17T01:01:33Z",
+      "updatedAt": "2026-12-20T13:44:56Z",
       "merged": false,
       "author": {
         "login": "sukvvon",
@@ -223148,7 +223158,7 @@
     },
     "12866": {
       "number": 12866,
-      "updatedAt": "2026-12-17T13:27:33Z",
+      "updatedAt": "2026-12-20T16:38:55Z",
       "merged": false,
       "author": {
         "login": "CJstate",
@@ -223210,6 +223220,13 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "haderrenteria13",
+              "__typename": "User"
+            }
           }
         ]
       }
@@ -223263,6 +223280,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "12871": {
+      "number": 12871,
+      "updatedAt": "2026-12-20T13:54:20Z",
+      "merged": false,
+      "author": {
+        "login": "Yusang-park",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
