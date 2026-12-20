@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T01:34:06.943Z",
+    "lastRunAt": "2026-12-20T03:57:32.706Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNS0wNVQwODoxODozM1rOJZLi4w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -20558,6 +20558,41 @@
       "number": 3010,
       "user": {
         "login": "Mattbusel",
+        "type": "User"
+      }
+    },
+    "3011": {
+      "number": 3011,
+      "user": {
+        "login": "gilangabdian",
+        "type": "User"
+      }
+    },
+    "3012": {
+      "number": 3012,
+      "user": {
+        "login": "mubarizmuradov",
+        "type": "User"
+      }
+    },
+    "3013": {
+      "number": 3013,
+      "user": {
+        "login": "kochetkov-ma",
+        "type": "User"
+      }
+    },
+    "3014": {
+      "number": 3014,
+      "user": {
+        "login": "gilangabdian",
+        "type": "User"
+      }
+    },
+    "3015": {
+      "number": 3015,
+      "user": {
+        "login": "gilangabdian",
         "type": "User"
       }
     }
@@ -47764,7 +47799,7 @@
     },
     "2968": {
       "number": 2968,
-      "updatedAt": "2026-12-15T04:55:12Z",
+      "updatedAt": "2026-12-19T22:28:47Z",
       "merged": true,
       "author": {
         "login": "antfu",
@@ -48322,7 +48357,7 @@
     },
     "3008": {
       "number": 3008,
-      "updatedAt": "2026-12-18T12:07:56Z",
+      "updatedAt": "2026-12-19T20:47:30Z",
       "merged": false,
       "author": {
         "login": "emanuelenardi",
@@ -48342,6 +48377,13 @@
               "login": "copilot-pull-request-reviewer",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "bardrop",
+              "__typename": "User"
+            }
           }
         ]
       }
@@ -48356,6 +48398,68 @@
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3012": {
+      "number": 3012,
+      "updatedAt": "2026-12-19T14:57:26Z",
+      "merged": false,
+      "author": {
+        "login": "mubarizmuradov",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3013": {
+      "number": 3013,
+      "updatedAt": "2026-12-19T16:20:48Z",
+      "merged": false,
+      "author": {
+        "login": "kochetkov-ma",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3015": {
+      "number": 3015,
+      "updatedAt": "2026-12-20T03:39:01Z",
+      "merged": false,
+      "author": {
+        "login": "gilangabdian",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0

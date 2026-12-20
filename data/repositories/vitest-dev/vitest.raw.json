@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T06:55:32.111Z",
+    "lastRunAt": "2026-12-20T04:00:12.157Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMi0wNFQxMzowNjowN1rOL2O6CQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -81604,6 +81604,13 @@
       "number": 12345,
       "user": {
         "login": "sheremet-va",
+        "type": "User"
+      }
+    },
+    "12346": {
+      "number": 12346,
+      "user": {
+        "login": "AriPerkkio",
         "type": "User"
       }
     }
@@ -269833,6 +269840,24 @@
       "merged": false,
       "author": {
         "login": "sheremet-va",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "12346": {
+      "number": 12346,
+      "updatedAt": "2026-12-19T12:08:35Z",
+      "merged": false,
+      "author": {
+        "login": "AriPerkkio",
         "__typename": "User"
       },
       "closingIssuesReferences": {

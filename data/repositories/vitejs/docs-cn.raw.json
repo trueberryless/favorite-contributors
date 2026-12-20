@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T06:54:43.844Z",
+    "lastRunAt": "2026-12-20T03:59:08.263Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wMi0wNVQyMzozNzoxNlrOIeFqJw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -46990,8 +46990,8 @@
     },
     "1774": {
       "number": 1774,
-      "updatedAt": "2026-12-17T14:14:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-19T10:43:00Z",
+      "merged": true,
       "author": {
         "login": "yaopengguan4-lab",
         "__typename": "User"
@@ -47003,7 +47003,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "thinkasany",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
