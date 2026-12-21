@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T15:38:24.806Z",
+    "lastRunAt": "2026-12-21T19:45:53.075Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wNS0xMVQxODozODoyMlrOBCfYWA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5901,6 +5901,20 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "807": {
+      "number": 807,
+      "user": {
+        "login": "lwasser",
+        "type": "User"
+      }
+    },
+    "808": {
+      "number": 808,
+      "user": {
+        "login": "VincentBorgers",
+        "type": "User"
       }
     }
   },
@@ -22236,7 +22250,7 @@
     },
     "802": {
       "number": 802,
-      "updatedAt": "2026-12-20T00:21:10Z",
+      "updatedAt": "2026-12-21T03:03:45Z",
       "merged": false,
       "author": {
         "login": "BalderSKY",
@@ -22313,6 +22327,50 @@
       "author": {
         "login": "renovate",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "807": {
+      "number": 807,
+      "updatedAt": "2026-12-21T03:10:56Z",
+      "merged": false,
+      "author": {
+        "login": "lwasser",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "lwasser",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "808": {
+      "number": 808,
+      "updatedAt": "2026-12-21T18:25:05Z",
+      "merged": false,
+      "author": {
+        "login": "VincentBorgers",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0

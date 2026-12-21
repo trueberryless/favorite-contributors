@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T10:00:19.025Z",
+    "lastRunAt": "2026-12-21T19:42:23.548Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0wOFQyMzo0NDo0M1rOSZHnmg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5191,6 +5191,27 @@
       "number": 667,
       "user": {
         "login": "Blaxk-C137",
+        "type": "User"
+      }
+    },
+    "668": {
+      "number": 668,
+      "user": {
+        "login": "Blaxk-C137",
+        "type": "User"
+      }
+    },
+    "669": {
+      "number": 669,
+      "user": {
+        "login": "imharjot",
+        "type": "User"
+      }
+    },
+    "670": {
+      "number": 670,
+      "user": {
+        "login": "inj-src",
         "type": "User"
       }
     }
@@ -17720,7 +17741,7 @@
     },
     "639": {
       "number": 639,
-      "updatedAt": "2026-12-18T17:47:25Z",
+      "updatedAt": "2026-12-21T16:49:39Z",
       "merged": false,
       "author": {
         "login": "bombshell-bot",
@@ -18146,8 +18167,8 @@
     },
     "662": {
       "number": 662,
-      "updatedAt": "2026-12-14T12:49:43Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T16:47:19Z",
+      "merged": true,
       "author": {
         "login": "43081j",
         "__typename": "User"
@@ -18159,7 +18180,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "663": {
@@ -18208,8 +18237,8 @@
     },
     "665": {
       "number": 665,
-      "updatedAt": "2026-12-18T22:24:14Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T09:47:53Z",
+      "merged": true,
       "author": {
         "login": "clean99",
         "__typename": "User"
@@ -18221,13 +18250,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "43081j",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "666": {
       "number": 666,
-      "updatedAt": "2026-12-19T15:12:15Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T10:13:08Z",
+      "merged": true,
       "author": {
         "login": "inj-src",
         "__typename": "User"
@@ -18244,10 +18281,72 @@
     },
     "667": {
       "number": 667,
-      "updatedAt": "2026-12-20T07:38:21Z",
+      "updatedAt": "2026-12-21T19:31:53Z",
       "merged": false,
       "author": {
         "login": "Blaxk-C137",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "668": {
+      "number": 668,
+      "updatedAt": "2026-12-20T22:09:49Z",
+      "merged": false,
+      "author": {
+        "login": "Blaxk-C137",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "669": {
+      "number": 669,
+      "updatedAt": "2026-12-21T16:45:04Z",
+      "merged": true,
+      "author": {
+        "login": "imharjot",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dreyfus92",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "670": {
+      "number": 670,
+      "updatedAt": "2026-12-21T16:43:54Z",
+      "merged": false,
+      "author": {
+        "login": "inj-src",
         "__typename": "User"
       },
       "closingIssuesReferences": {

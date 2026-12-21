@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T15:37:43.829Z",
+    "lastRunAt": "2026-12-21T19:45:13.307Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wOS0wMlQyMDo1NDozOVrOpl321A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -9209,8 +9209,8 @@
     },
     "406": {
       "number": 406,
-      "updatedAt": "2026-12-12T08:42:42Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T15:22:05Z",
+      "merged": true,
       "author": {
         "login": "jrandolf",
         "__typename": "User"
@@ -9228,6 +9228,13 @@
             "author": {
               "login": "sampo-s-bot",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "goulvenclech",
+              "__typename": "User"
             }
           }
         ]
@@ -9268,8 +9275,8 @@
     },
     "408": {
       "number": 408,
-      "updatedAt": "2026-12-13T19:41:21Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T15:16:26Z",
+      "merged": true,
       "author": {
         "login": "rafaeelaudibert",
         "__typename": "User"
@@ -9288,14 +9295,21 @@
               "login": "sampo-s-bot",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "goulvenclech",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "409": {
       "number": 409,
-      "updatedAt": "2026-12-14T12:21:36Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T16:28:37Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -9307,7 +9321,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "goulvenclech",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
