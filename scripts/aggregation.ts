@@ -358,10 +358,7 @@ const main = async (): Promise<void> => {
         );
 
         try {
-          const res = await fetchGraphQLBatchSafe(
-            rawData.syncState.prBackfillCursor,
-            PR_PAGE_SIZE,
-          );
+          const res = await fetchGraphQLBatchSafe(rawData.syncState.prBackfillCursor, PR_PAGE_SIZE);
           const prs = res.repository.pullRequests;
 
           for (const node of prs.nodes) {
