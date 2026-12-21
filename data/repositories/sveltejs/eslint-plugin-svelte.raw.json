@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T03:58:21.394Z",
+    "lastRunAt": "2026-12-21T09:33:00.069Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNC0zMFQwNjo1Njo0MVrOJU1oVA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -12797,6 +12797,20 @@
       "number": 1761,
       "user": {
         "login": "baseballyama",
+        "type": "User"
+      }
+    },
+    "1762": {
+      "number": 1762,
+      "user": {
+        "login": "baseballyama",
+        "type": "User"
+      }
+    },
+    "1763": {
+      "number": 1763,
+      "user": {
+        "login": "srosthai",
         "type": "User"
       }
     }
@@ -42901,6 +42915,32 @@
       "merged": false,
       "author": {
         "login": "baseballyama",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1763": {
+      "number": 1763,
+      "updatedAt": "2026-12-20T11:54:43Z",
+      "merged": false,
+      "author": {
+        "login": "srosthai",
         "__typename": "User"
       },
       "closingIssuesReferences": {

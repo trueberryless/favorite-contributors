@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T09:58:31.092Z",
+    "lastRunAt": "2026-12-21T09:35:34.736Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wNC0xMVQyMDowNDowMFrOA-_kxQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10995,6 +10995,9 @@
       "user": {
         "login": "Tkkg1994",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "1702": {
@@ -11008,6 +11011,48 @@
       "number": 1703,
       "user": {
         "login": "MaxonT",
+        "type": "User"
+      }
+    },
+    "1704": {
+      "number": 1704,
+      "user": {
+        "login": "Tkkg1994",
+        "type": "User"
+      }
+    },
+    "1705": {
+      "number": 1705,
+      "user": {
+        "login": "Tkkg1994",
+        "type": "User"
+      }
+    },
+    "1706": {
+      "number": 1706,
+      "user": {
+        "login": "Tkkg1994",
+        "type": "User"
+      }
+    },
+    "1707": {
+      "number": 1707,
+      "user": {
+        "login": "Tkkg1994",
+        "type": "User"
+      }
+    },
+    "1708": {
+      "number": 1708,
+      "user": {
+        "login": "Tkkg1994",
+        "type": "User"
+      }
+    },
+    "1709": {
+      "number": 1709,
+      "user": {
+        "login": "Tkkg1994",
         "type": "User"
       }
     }
@@ -27511,7 +27556,7 @@
     },
     "1265": {
       "number": 1265,
-      "updatedAt": "2024-03-10T23:16:06Z",
+      "updatedAt": "2026-12-20T14:20:43Z",
       "merged": false,
       "author": {
         "login": "posva",
@@ -27998,7 +28043,7 @@
     },
     "1325": {
       "number": 1325,
-      "updatedAt": "2023-03-30T20:42:29Z",
+      "updatedAt": "2026-12-20T14:20:43Z",
       "merged": false,
       "author": {
         "login": "bogdanciuca",
@@ -28785,7 +28830,7 @@
     },
     "1521": {
       "number": 1521,
-      "updatedAt": "2026-12-16T13:04:28Z",
+      "updatedAt": "2026-12-20T14:20:43Z",
       "merged": false,
       "author": {
         "login": "JRaams",
@@ -28968,7 +29013,7 @@
     },
     "1564": {
       "number": 1564,
-      "updatedAt": "2025-05-20T03:21:21Z",
+      "updatedAt": "2026-12-20T14:20:44Z",
       "merged": false,
       "author": {
         "login": "alexandresanchograca",
@@ -29607,7 +29652,7 @@
     },
     "1645": {
       "number": 1645,
-      "updatedAt": "2026-12-16T10:14:46Z",
+      "updatedAt": "2026-12-20T14:20:43Z",
       "merged": false,
       "author": {
         "login": "aronsuarez",
@@ -31632,14 +31677,140 @@
     },
     "1703": {
       "number": 1703,
-      "updatedAt": "2026-12-20T04:34:00Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T08:28:29Z",
+      "merged": true,
       "author": {
         "login": "MaxonT",
         "__typename": "User"
       },
       "closingIssuesReferences": {
-        "totalCount": 1
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1704": {
+      "number": 1704,
+      "updatedAt": "2026-12-20T11:45:04Z",
+      "merged": true,
+      "author": {
+        "login": "Tkkg1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1705": {
+      "number": 1705,
+      "updatedAt": "2026-12-20T13:10:05Z",
+      "merged": true,
+      "author": {
+        "login": "Tkkg1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Tkkg1994",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Tkkg1994",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Tkkg1994",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1706": {
+      "number": 1706,
+      "updatedAt": "2026-12-20T13:45:11Z",
+      "merged": true,
+      "author": {
+        "login": "Tkkg1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0
@@ -31654,6 +31825,89 @@
             }
           }
         ]
+      }
+    },
+    "1707": {
+      "number": 1707,
+      "updatedAt": "2026-12-21T09:11:17Z",
+      "merged": true,
+      "author": {
+        "login": "Tkkg1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Tkkg1994",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Tkkg1994",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1708": {
+      "number": 1708,
+      "updatedAt": "2026-12-21T09:11:15Z",
+      "merged": true,
+      "author": {
+        "login": "Tkkg1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1709": {
+      "number": 1709,
+      "updatedAt": "2026-12-21T09:17:44Z",
+      "merged": true,
+      "author": {
+        "login": "Tkkg1994",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T03:58:19.397Z",
+    "lastRunAt": "2026-12-21T09:32:58.048Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wMy0xNVQyMjowMzo1OFrOFyz7vQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -24743,6 +24743,83 @@
       "number": 3321,
       "user": {
         "login": "DarthGigi",
+        "type": "User"
+      }
+    },
+    "3322": {
+      "number": 3322,
+      "user": {
+        "login": "SkepticMystic",
+        "type": "User"
+      }
+    },
+    "3323": {
+      "number": 3323,
+      "user": {
+        "login": "DreamFaang78",
+        "type": "User"
+      }
+    },
+    "3324": {
+      "number": 3324,
+      "user": {
+        "login": "Hoffs",
+        "type": "User"
+      }
+    },
+    "3325": {
+      "number": 3325,
+      "user": {
+        "login": "dummdidumm",
+        "type": "User"
+      }
+    },
+    "3326": {
+      "number": 3326,
+      "user": {
+        "login": "jasonlyu123",
+        "type": "User"
+      }
+    },
+    "3327": {
+      "number": 3327,
+      "user": {
+        "login": "jasonlyu123",
+        "type": "User"
+      }
+    },
+    "3328": {
+      "number": 3328,
+      "user": {
+        "login": "BenocxX",
+        "type": "User"
+      }
+    },
+    "3329": {
+      "number": 3329,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "3330": {
+      "number": 3330,
+      "user": {
+        "login": "Twiink",
+        "type": "User"
+      }
+    },
+    "3331": {
+      "number": 3331,
+      "user": {
+        "login": "Twiink",
+        "type": "User"
+      }
+    },
+    "3333": {
+      "number": 3333,
+      "user": {
+        "login": "Twiink",
         "type": "User"
       }
     }
@@ -59756,8 +59833,8 @@
     },
     "3301": {
       "number": 3301,
-      "updatedAt": "2026-12-18T03:35:25Z",
-      "merged": false,
+      "updatedAt": "2026-12-21T03:02:03Z",
+      "merged": true,
       "author": {
         "login": "jasonlyu123",
         "__typename": "User"
@@ -59774,7 +59851,7 @@
     },
     "3304": {
       "number": 3304,
-      "updatedAt": "2026-12-18T10:33:26Z",
+      "updatedAt": "2026-12-21T07:52:11Z",
       "merged": false,
       "author": {
         "login": "that-richan",
@@ -59787,7 +59864,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "3305": {
@@ -59995,7 +60087,7 @@
     },
     "3316": {
       "number": 3316,
-      "updatedAt": "2026-12-19T16:42:47Z",
+      "updatedAt": "2026-12-21T03:01:09Z",
       "merged": false,
       "author": {
         "login": "RealThanhNguyxn",
@@ -60008,12 +60100,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "jasonlyu123",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "3318": {
       "number": 3318,
-      "updatedAt": "2026-12-20T02:17:14Z",
+      "updatedAt": "2026-12-20T15:12:17Z",
       "merged": false,
       "author": {
         "login": "Boulea7",
@@ -60057,11 +60157,189 @@
     },
     "3320": {
       "number": 3320,
-      "updatedAt": "2026-12-19T23:49:01Z",
+      "updatedAt": "2026-12-21T03:02:27Z",
       "merged": false,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3322": {
+      "number": 3322,
+      "updatedAt": "2026-12-20T06:29:19Z",
+      "merged": false,
+      "author": {
+        "login": "SkepticMystic",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3323": {
+      "number": 3323,
+      "updatedAt": "2026-12-20T13:53:54Z",
+      "merged": false,
+      "author": {
+        "login": "DreamFaang78",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3325": {
+      "number": 3325,
+      "updatedAt": "2026-12-20T23:33:19Z",
+      "merged": false,
+      "author": {
+        "login": "dummdidumm",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3326": {
+      "number": 3326,
+      "updatedAt": "2026-12-21T02:47:03Z",
+      "merged": false,
+      "author": {
+        "login": "jasonlyu123",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3327": {
+      "number": 3327,
+      "updatedAt": "2026-12-21T05:43:24Z",
+      "merged": false,
+      "author": {
+        "login": "jasonlyu123",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3329": {
+      "number": 3329,
+      "updatedAt": "2026-12-21T04:30:18Z",
+      "merged": false,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3330": {
+      "number": 3330,
+      "updatedAt": "2026-12-21T06:01:38Z",
+      "merged": false,
+      "author": {
+        "login": "Twiink",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3331": {
+      "number": 3331,
+      "updatedAt": "2026-12-21T06:39:59Z",
+      "merged": false,
+      "author": {
+        "login": "Twiink",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3333": {
+      "number": 3333,
+      "updatedAt": "2026-12-21T08:41:18Z",
+      "merged": false,
+      "author": {
+        "login": "Twiink",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0

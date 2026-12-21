@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T03:58:23.319Z",
+    "lastRunAt": "2026-12-21T09:33:02.080Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNi0xMFQxODowNzozNlrOcf8RgA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17689,6 +17689,13 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "2477": {
+      "number": 2477,
+      "user": {
+        "login": "naonao7k7k-cloud",
+        "type": "User"
       }
     }
   },
@@ -62621,7 +62628,7 @@
     },
     "2376": {
       "number": 2376,
-      "updatedAt": "2026-12-12T22:53:50Z",
+      "updatedAt": "2026-12-20T07:04:27Z",
       "merged": false,
       "author": {
         "login": "flipcyde101",
@@ -64798,7 +64805,7 @@
     },
     "2475": {
       "number": 2475,
-      "updatedAt": "2026-12-20T01:16:31Z",
+      "updatedAt": "2026-12-20T18:28:14Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -64816,11 +64823,44 @@
     },
     "2476": {
       "number": 2476,
-      "updatedAt": "2026-12-20T02:46:38Z",
+      "updatedAt": "2026-12-20T19:31:40Z",
       "merged": false,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2477": {
+      "number": 2477,
+      "updatedAt": "2026-12-20T13:53:17Z",
+      "merged": false,
+      "author": {
+        "login": "naonao7k7k-cloud",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0

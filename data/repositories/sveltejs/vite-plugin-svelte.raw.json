@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T03:58:20.538Z",
+    "lastRunAt": "2026-12-21T09:32:59.541Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wMy0xOVQyMzoyNjowM1rOI5EfKQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10570,6 +10570,34 @@
       "user": {
         "login": "Rich-Harris",
         "type": "User"
+      }
+    },
+    "1476": {
+      "number": 1476,
+      "user": {
+        "login": "baseballyama",
+        "type": "User"
+      }
+    },
+    "1477": {
+      "number": 1477,
+      "user": {
+        "login": "srosthai",
+        "type": "User"
+      }
+    },
+    "1478": {
+      "number": 1478,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "1479": {
+      "number": 1479,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -38968,7 +38996,7 @@
     },
     "1375": {
       "number": 1375,
-      "updatedAt": "2026-12-18T21:17:23Z",
+      "updatedAt": "2026-12-21T01:54:54Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -39696,7 +39724,7 @@
     },
     "1403": {
       "number": 1403,
-      "updatedAt": "2026-12-20T00:27:58Z",
+      "updatedAt": "2026-12-20T10:56:42Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -41192,6 +41220,143 @@
             }
           }
         ]
+      }
+    },
+    "1476": {
+      "number": 1476,
+      "updatedAt": "2026-12-20T08:36:34Z",
+      "merged": false,
+      "author": {
+        "login": "baseballyama",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "baseballyama",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "baseballyama",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "baseballyama",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "baseballyama",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1477": {
+      "number": 1477,
+      "updatedAt": "2026-12-20T11:53:53Z",
+      "merged": false,
+      "author": {
+        "login": "srosthai",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1478": {
+      "number": 1478,
+      "updatedAt": "2026-12-21T01:53:45Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1479": {
+      "number": 1479,
+      "updatedAt": "2026-12-21T01:54:18Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T03:58:23.520Z",
+    "lastRunAt": "2026-12-21T09:33:02.595Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xNVQyMTo0MToxNlrOeINC8g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11687,6 +11687,62 @@
       "user": {
         "login": "dummdidumm",
         "type": "User"
+      }
+    },
+    "1603": {
+      "number": 1603,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "1604": {
+      "number": 1604,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "1605": {
+      "number": 1605,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "1606": {
+      "number": 1606,
+      "user": {
+        "login": "sacrosanctic",
+        "type": "User"
+      }
+    },
+    "1607": {
+      "number": 1607,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "1608": {
+      "number": 1608,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
+      }
+    },
+    "1609": {
+      "number": 1609,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "1610": {
+      "number": 1610,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -44590,7 +44646,7 @@
     },
     "1560": {
       "number": 1560,
-      "updatedAt": "2026-12-17T11:12:19Z",
+      "updatedAt": "2026-12-20T14:18:09Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -44630,6 +44686,13 @@
             "author": {
               "login": "teemingc",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
             }
           }
         ]
@@ -45414,8 +45477,8 @@
     },
     "1594": {
       "number": 1594,
-      "updatedAt": "2026-12-18T15:49:00Z",
-      "merged": false,
+      "updatedAt": "2026-12-20T19:30:25Z",
+      "merged": true,
       "author": {
         "login": "Rich-Harris",
         "__typename": "User"
@@ -45433,6 +45496,27 @@
             "author": {
               "login": "dummdidumm",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
             }
           }
         ]
@@ -45466,7 +45550,7 @@
     },
     "1597": {
       "number": 1597,
-      "updatedAt": "2026-12-20T02:44:04Z",
+      "updatedAt": "2026-12-20T22:19:44Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -45479,12 +45563,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1598": {
       "number": 1598,
-      "updatedAt": "2026-12-18T15:28:18Z",
+      "updatedAt": "2026-12-20T21:47:50Z",
       "merged": false,
       "author": {
         "login": "sveltebot-app",
@@ -45502,8 +45594,8 @@
     },
     "1599": {
       "number": 1599,
-      "updatedAt": "2026-12-20T03:05:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-20T08:24:59Z",
+      "merged": true,
       "author": {
         "login": "dummdidumm",
         "__typename": "User"
@@ -45582,7 +45674,7 @@
     },
     "1601": {
       "number": 1601,
-      "updatedAt": "2026-12-20T00:38:08Z",
+      "updatedAt": "2026-12-20T23:05:26Z",
       "merged": false,
       "author": {
         "login": "dummdidumm",
@@ -45602,13 +45694,20 @@
               "login": "sveltebot-app",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
           }
         ]
       }
     },
     "1602": {
       "number": 1602,
-      "updatedAt": "2026-12-20T00:17:11Z",
+      "updatedAt": "2026-12-20T23:28:59Z",
       "merged": false,
       "author": {
         "login": "dummdidumm",
@@ -45627,6 +45726,193 @@
             "author": {
               "login": "sveltebot-app",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1603": {
+      "number": 1603,
+      "updatedAt": "2026-12-20T22:30:46Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1604": {
+      "number": 1604,
+      "updatedAt": "2026-12-20T21:27:06Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1605": {
+      "number": 1605,
+      "updatedAt": "2026-12-20T17:43:23Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1607": {
+      "number": 1607,
+      "updatedAt": "2026-12-21T05:15:53Z",
+      "merged": false,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1608": {
+      "number": 1608,
+      "updatedAt": "2026-12-20T22:19:01Z",
+      "merged": true,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1609": {
+      "number": 1609,
+      "updatedAt": "2026-12-20T22:56:52Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1610": {
+      "number": 1610,
+      "updatedAt": "2026-12-20T23:24:43Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dummdidumm",
+              "__typename": "User"
             }
           }
         ]

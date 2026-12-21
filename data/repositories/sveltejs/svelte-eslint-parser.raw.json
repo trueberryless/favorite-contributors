@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-20T03:58:21.311Z",
+    "lastRunAt": "2026-12-21T09:32:59.813Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNC0yN1QwMToxNTozMFrOJSC2xg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8049,6 +8049,13 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "1146": {
+      "number": 1146,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
       }
     }
   },
@@ -28510,7 +28517,7 @@
     },
     "1110": {
       "number": 1110,
-      "updatedAt": "2026-12-20T00:25:20Z",
+      "updatedAt": "2026-12-21T03:09:08Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -29233,6 +29240,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1146": {
+      "number": 1146,
+      "updatedAt": "2026-12-21T03:08:33Z",
+      "merged": true,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "baseballyama",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
