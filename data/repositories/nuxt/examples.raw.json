@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T23:51:09.303Z",
+    "lastRunAt": "2026-12-21T02:31:39.061Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0xMC0yMFQxNjowMToxMVrOQIZpcA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1993,6 +1993,13 @@
     },
     "279": {
       "number": 279,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "280": {
+      "number": 280,
       "user": {
         "login": "dependabot[bot]",
         "type": "Bot"
@@ -7314,7 +7321,7 @@
     },
     "253": {
       "number": 253,
-      "updatedAt": "2026-12-18T22:19:50Z",
+      "updatedAt": "2026-12-20T14:27:42Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -7837,7 +7844,7 @@
     },
     "273": {
       "number": 273,
-      "updatedAt": "2026-12-18T22:19:26Z",
+      "updatedAt": "2026-12-20T14:27:18Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -7881,7 +7888,7 @@
     },
     "275": {
       "number": 275,
-      "updatedAt": "2026-12-18T22:18:35Z",
+      "updatedAt": "2026-12-20T14:26:20Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -7899,7 +7906,7 @@
     },
     "276": {
       "number": 276,
-      "updatedAt": "2026-12-02T11:14:58Z",
+      "updatedAt": "2026-12-20T14:29:34Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -7917,7 +7924,7 @@
     },
     "277": {
       "number": 277,
-      "updatedAt": "2026-12-06T04:28:50Z",
+      "updatedAt": "2026-12-20T14:29:19Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -7935,7 +7942,7 @@
     },
     "278": {
       "number": 278,
-      "updatedAt": "2026-12-08T11:17:58Z",
+      "updatedAt": "2026-12-20T14:29:41Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -7953,7 +7960,33 @@
     },
     "279": {
       "number": 279,
-      "updatedAt": "2026-12-10T04:24:05Z",
+      "updatedAt": "2026-12-20T14:24:24Z",
+      "merged": true,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "280": {
+      "number": 280,
+      "updatedAt": "2026-12-20T14:28:13Z",
       "merged": false,
       "author": {
         "login": "dependabot",

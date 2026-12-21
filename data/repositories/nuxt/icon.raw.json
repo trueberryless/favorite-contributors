@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-19T23:51:08.990Z",
+    "lastRunAt": "2026-12-21T02:31:38.901Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wOS0wNlQxMDo1MToxMFrOPmaFBg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4665,6 +4665,13 @@
       "user": {
         "login": "danielroe",
         "type": "User"
+      }
+    },
+    "606": {
+      "number": 606,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -11607,11 +11614,37 @@
     },
     "605": {
       "number": 605,
-      "updatedAt": "2026-12-19T23:16:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-20T08:43:35Z",
+      "merged": true,
       "author": {
         "login": "danielroe",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "atinux",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "606": {
+      "number": 606,
+      "updatedAt": "2026-12-20T08:43:53Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0
