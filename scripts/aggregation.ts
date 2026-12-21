@@ -241,7 +241,9 @@ const main = async (): Promise<void> => {
         } catch (error: any) {
           if (error.status && error.status >= 500) {
             if (currentSize === 1) {
-              throw new Error(`Unrecoverable 500 error at cursor ${cursor} even with pageSize 1.`);
+              throw new Error(`Unrecoverable 500 error at cursor ${cursor} even with pageSize 1.`, {
+                cause: error,
+              });
             }
             currentSize = Math.floor(currentSize / 2);
             dashboard.updateWorker(
@@ -305,7 +307,7 @@ const main = async (): Promise<void> => {
           pc.blue(`Phase 1 Done. Caught ${newPrsFound} PR updates.`),
           colorize,
         );
-      } catch (error) {
+      } catch {
         dashboard.updateWorker(
           workerIndex,
           repoName,
@@ -331,7 +333,7 @@ const main = async (): Promise<void> => {
         })) as IssueItem[];
         for (const issue of allIssues) rawData.issues[issue.number] = toIssueItem(issue);
         rawData.syncState.issuesBackfillComplete = true;
-      } catch (error) {
+      } catch {
         dashboard.updateWorker(
           workerIndex,
           repoName,
@@ -373,7 +375,7 @@ const main = async (): Promise<void> => {
             rawData.syncState.prBackfillComplete = true;
           }
           backfillBatchCount++;
-        } catch (error) {
+        } catch {
           dashboard.updateWorker(
             workerIndex,
             repoName,
