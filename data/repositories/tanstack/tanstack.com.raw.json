@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T16:32:27.165Z",
+    "lastRunAt": "2026-12-23T21:31:33.217Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMi0wM1QwMzoyNDo0OFrOIJWaww==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -12003,6 +12003,13 @@
       "number": 1672,
       "user": {
         "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "1673": {
+      "number": 1673,
+      "user": {
+        "login": "schiller-manuel",
         "type": "User"
       }
     }
@@ -45588,6 +45595,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1673": {
+      "number": 1673,
+      "updatedAt": "2026-12-23T20:00:59Z",
+      "merged": true,
+      "author": {
+        "login": "schiller-manuel",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "tannerlinsley",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

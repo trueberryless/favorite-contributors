@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T16:32:32.341Z",
+    "lastRunAt": "2026-12-23T21:31:39.213Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNy0yNlQxNjoxNzozNVrO9pQaTg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -494,6 +494,13 @@
     },
     "76": {
       "number": 76,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "77": {
+      "number": 77,
       "user": {
         "login": "tannerlinsley",
         "type": "User"
@@ -1837,7 +1844,7 @@
     },
     "72": {
       "number": 72,
-      "updatedAt": "2026-12-22T01:12:59Z",
+      "updatedAt": "2026-12-23T04:35:28Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -1873,8 +1880,8 @@
     },
     "76": {
       "number": 76,
-      "updatedAt": "2026-12-22T07:55:32Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T03:14:33Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -1893,8 +1900,47 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "tannerlinsley",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "tannerlinsley",
+              "__typename": "User"
+            }
           }
         ]
+      }
+    },
+    "77": {
+      "number": 77,
+      "updatedAt": "2026-12-23T04:34:43Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

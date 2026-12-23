@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T08:45:26.418Z",
+    "lastRunAt": "2026-12-23T21:27:59.885Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNy0wOFQxMzoyODo1N1rOdI6dEg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -6947,6 +6947,55 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "968": {
+      "number": 968,
+      "user": {
+        "login": "fengmk2",
+        "type": "User"
+      }
+    },
+    "969": {
+      "number": 969,
+      "user": {
+        "login": "fengmk2",
+        "type": "User"
+      }
+    },
+    "970": {
+      "number": 970,
+      "user": {
+        "login": "hyfdev",
+        "type": "User"
+      }
+    },
+    "971": {
+      "number": 971,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "972": {
+      "number": 972,
+      "user": {
+        "login": "fengmk2",
+        "type": "User"
+      }
+    },
+    "973": {
+      "number": 973,
+      "user": {
+        "login": "fengmk2",
+        "type": "User"
+      }
+    },
+    "974": {
+      "number": 974,
+      "user": {
+        "login": "fengmk2",
+        "type": "User"
       }
     }
   },
@@ -25380,11 +25429,160 @@
     },
     "967": {
       "number": 967,
-      "updatedAt": "2026-12-22T03:37:37Z",
-      "merged": false,
+      "updatedAt": "2026-12-22T13:10:52Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "fengmk2",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "968": {
+      "number": 968,
+      "updatedAt": "2026-12-23T02:26:24Z",
+      "merged": true,
+      "author": {
+        "login": "fengmk2",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "969": {
+      "number": 969,
+      "updatedAt": "2026-12-23T06:06:29Z",
+      "merged": true,
+      "author": {
+        "login": "fengmk2",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "970": {
+      "number": 970,
+      "updatedAt": "2026-12-23T07:42:05Z",
+      "merged": true,
+      "author": {
+        "login": "hyfdev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "fengmk2",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "971": {
+      "number": 971,
+      "updatedAt": "2026-12-23T01:39:02Z",
+      "merged": true,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "972": {
+      "number": 972,
+      "updatedAt": "2026-12-23T05:27:44Z",
+      "merged": false,
+      "author": {
+        "login": "fengmk2",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "973": {
+      "number": 973,
+      "updatedAt": "2026-12-23T08:57:32Z",
+      "merged": true,
+      "author": {
+        "login": "fengmk2",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "974": {
+      "number": 974,
+      "updatedAt": "2026-12-23T16:37:24Z",
+      "merged": false,
+      "author": {
+        "login": "fengmk2",
+        "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0
