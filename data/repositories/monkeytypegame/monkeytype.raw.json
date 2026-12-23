@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T08:44:37.354Z",
+    "lastRunAt": "2026-12-23T16:25:45.299Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0xNlQxMDowMDo1MFrOGPbq3Q==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -52954,6 +52954,13 @@
       "number": 8707,
       "user": {
         "login": "WhyBusyy",
+        "type": "User"
+      }
+    },
+    "8708": {
+      "number": 8708,
+      "user": {
+        "login": "dev11062004",
         "type": "User"
       }
     }
@@ -186011,7 +186018,7 @@
     },
     "8431": {
       "number": 8431,
-      "updatedAt": "2026-09-29T15:32:27Z",
+      "updatedAt": "2026-12-22T15:05:46Z",
       "merged": false,
       "author": {
         "login": "TharunBabu-05",
@@ -186037,7 +186044,7 @@
     },
     "8432": {
       "number": 8432,
-      "updatedAt": "2026-09-29T16:24:33Z",
+      "updatedAt": "2026-12-22T15:09:35Z",
       "merged": false,
       "author": {
         "login": "TharunBabu-05",
@@ -186081,7 +186088,7 @@
     },
     "8434": {
       "number": 8434,
-      "updatedAt": "2026-09-29T17:20:34Z",
+      "updatedAt": "2026-12-22T11:47:42Z",
       "merged": false,
       "author": {
         "login": "TharunBabu-05",
@@ -191404,6 +191411,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "8708": {
+      "number": 8708,
+      "updatedAt": "2026-12-22T12:10:04Z",
+      "merged": false,
+      "author": {
+        "login": "dev11062004",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T08:43:55.218Z",
+    "lastRunAt": "2026-12-23T16:24:45.713Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0xMC0wM1QxOToxNDowMlrPAAAAARnfajM=",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -269,6 +269,13 @@
       "number": 41,
       "user": {
         "login": "khoinguyenpham04",
+        "type": "User"
+      }
+    },
+    "42": {
+      "number": 42,
+      "user": {
+        "login": "noah-pham",
         "type": "User"
       }
     }
@@ -905,6 +912,24 @@
       "merged": true,
       "author": {
         "login": "khoinguyenpham04",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "42": {
+      "number": 42,
+      "updatedAt": "2026-12-23T13:13:02Z",
+      "merged": false,
+      "author": {
+        "login": "noah-pham",
         "__typename": "User"
       },
       "closingIssuesReferences": {
