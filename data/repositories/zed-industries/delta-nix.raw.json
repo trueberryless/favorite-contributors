@@ -1,0 +1,102 @@
+{
+  "syncState": {
+    "lastRunAt": "2026-12-22T16:33:24.674Z",
+    "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wOS0yOFQxNTozNzowMVrPAAAAARYbfjU=",
+    "prBackfillComplete": true,
+    "issuesBackfillComplete": true
+  },
+  "issues": {
+    "1": {
+      "number": 1,
+      "user": {
+        "login": "ConradIrwin",
+        "type": "User"
+      }
+    },
+    "2": {
+      "number": 2,
+      "user": {
+        "login": "maxbrunsfeld",
+        "type": "User"
+      }
+    },
+    "3": {
+      "number": 3,
+      "user": {
+        "login": "pelikanade",
+        "type": "User"
+      }
+    },
+    "4": {
+      "number": 4,
+      "user": {
+        "login": "lostpolaris",
+        "type": "User"
+      }
+    }
+  },
+  "prs": {
+    "1": {
+      "number": 1,
+      "updatedAt": "2026-09-28T15:37:01Z",
+      "merged": true,
+      "author": {
+        "login": "ConradIrwin",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "kubkon",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2": {
+      "number": 2,
+      "updatedAt": "2026-09-29T18:46:46Z",
+      "merged": true,
+      "author": {
+        "login": "maxbrunsfeld",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4": {
+      "number": 4,
+      "updatedAt": "2026-11-17T17:18:41Z",
+      "merged": false,
+      "author": {
+        "login": "lostpolaris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    }
+  }
+}
