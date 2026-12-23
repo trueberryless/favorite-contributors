@@ -2,19 +2,29 @@
   "name": "favorite-contributors",
   "version": "0.0.1",
   "private": true,
+  "homepage": "https://favorite-contributors.netlify.app/",
+  "bugs": {
+    "url": "https://github.com/trueberryless/favorite-contributors/issues"
+  },
+  "license": "MIT",
+  "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trueberryless/favorite-contributors.git"
+  },
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro",
-    "lint": "vp lint",
-    "format": "vp fmt",
-    "check": "vp check",
-    "preparation": "node --env-file-if-exists=.env scripts/preparation.ts",
     "aggregation": "node --env-file-if-exists=.env scripts/aggregation.ts",
+    "astro": "astro",
+    "build": "astro build",
+    "check": "vp check",
     "contributions": "node --env-file-if-exists=.env scripts/contributions.ts",
-    "exclusions": "node --env-file-if-exists=.env scripts/exclusions.ts"
+    "dev": "astro dev",
+    "exclusions": "node --env-file-if-exists=.env scripts/exclusions.ts",
+    "format": "vp fmt",
+    "lint": "vp lint",
+    "preparation": "node --env-file-if-exists=.env scripts/preparation.ts",
+    "preview": "astro preview"
   },
   "dependencies": {
     "@octokit/core": "^7.0.7",
