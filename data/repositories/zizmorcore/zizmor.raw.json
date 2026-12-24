@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T02:01:34.306Z",
+    "lastRunAt": "2026-12-24T15:51:49.526Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0yMlQwMTozMzo1MFrOeRATbA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -19604,6 +19604,36 @@
       "user": {
         "login": "woodruffw",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "2669": {
+      "number": 2669,
+      "user": {
+        "login": "woodruffw",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "2670": {
+      "number": 2670,
+      "user": {
+        "login": "woodruffw",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 2
+      }
+    },
+    "2671": {
+      "number": 2671,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
       },
       "reactions": {
         "total_count": 1
@@ -60522,7 +60552,7 @@
     },
     "2574": {
       "number": 2574,
-      "updatedAt": "2026-12-19T06:12:32Z",
+      "updatedAt": "2026-12-23T06:41:59Z",
       "merged": false,
       "author": {
         "login": "woodruffw",
@@ -60583,7 +60613,7 @@
     },
     "2575": {
       "number": 2575,
-      "updatedAt": "2026-12-19T06:04:24Z",
+      "updatedAt": "2026-12-24T05:56:43Z",
       "merged": false,
       "author": {
         "login": "woodruffw",
@@ -60596,12 +60626,27 @@
         "totalCount": 1
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "woodruffw",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "woodruffw",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2576": {
       "number": 2576,
-      "updatedAt": "2026-12-19T15:31:37Z",
+      "updatedAt": "2026-12-24T06:11:32Z",
       "merged": false,
       "author": {
         "login": "woodruffw",
@@ -62057,7 +62102,7 @@
     },
     "2660": {
       "number": 2660,
-      "updatedAt": "2026-12-21T13:01:22Z",
+      "updatedAt": "2026-12-23T08:51:06Z",
       "merged": false,
       "author": {
         "login": "shaanmajid",
@@ -62070,7 +62115,29 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "woodruffw",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "woodruffw",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "shaanmajid",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2661": {
@@ -62101,7 +62168,7 @@
     },
     "2662": {
       "number": 2662,
-      "updatedAt": "2026-12-21T13:34:14Z",
+      "updatedAt": "2026-12-23T06:18:49Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -62137,8 +62204,8 @@
     },
     "2664": {
       "number": 2664,
-      "updatedAt": "2026-12-21T13:40:29Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T04:51:56Z",
+      "merged": true,
       "author": {
         "login": "radys-s",
         "__typename": "User"
@@ -62155,8 +62222,8 @@
     },
     "2665": {
       "number": 2665,
-      "updatedAt": "2026-12-21T18:46:59Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T04:43:43Z",
+      "merged": true,
       "author": {
         "login": "funnelfiasco",
         "__typename": "User"
@@ -62168,13 +62235,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "woodruffw",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2667": {
       "number": 2667,
-      "updatedAt": "2026-12-22T01:29:05Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T05:08:56Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -62196,6 +62271,60 @@
       "author": {
         "login": "woodruffw",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2669": {
+      "number": 2669,
+      "updatedAt": "2026-12-23T05:07:38Z",
+      "merged": true,
+      "author": {
+        "login": "woodruffw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2670": {
+      "number": 2670,
+      "updatedAt": "2026-12-23T06:16:11Z",
+      "merged": true,
+      "author": {
+        "login": "woodruffw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 2
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2671": {
+      "number": 2671,
+      "updatedAt": "2026-12-23T06:19:41Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0

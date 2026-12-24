@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T08:40:23.861Z",
+    "lastRunAt": "2026-12-24T15:54:20.247Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wMy0xNlQxODowODo1NlrOI2m33A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -139361,6 +139361,62 @@
       "user": {
         "login": "williamcameron",
         "type": "User"
+      }
+    },
+    "19157": {
+      "number": 19157,
+      "user": {
+        "login": "Elecash",
+        "type": "User"
+      }
+    },
+    "19158": {
+      "number": 19158,
+      "user": {
+        "login": "lukeed",
+        "type": "User"
+      }
+    },
+    "19159": {
+      "number": 19159,
+      "user": {
+        "login": "romainhedouin",
+        "type": "User"
+      }
+    },
+    "19160": {
+      "number": 19160,
+      "user": {
+        "login": "jahands",
+        "type": "User"
+      }
+    },
+    "19161": {
+      "number": 19161,
+      "user": {
+        "login": "Mustlane",
+        "type": "User"
+      }
+    },
+    "19162": {
+      "number": 19162,
+      "user": {
+        "login": "astrobot-houston",
+        "type": "User"
+      }
+    },
+    "19163": {
+      "number": 19163,
+      "user": {
+        "login": "nhathaway",
+        "type": "User"
+      }
+    },
+    "19164": {
+      "number": 19164,
+      "user": {
+        "login": "astro-factory[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -536373,7 +536429,7 @@
     },
     "18490": {
       "number": 18490,
-      "updatedAt": "2026-11-25T22:24:08Z",
+      "updatedAt": "2026-12-23T11:04:52Z",
       "merged": false,
       "author": {
         "login": "neilime",
@@ -546695,7 +546751,7 @@
     },
     "19022": {
       "number": 19022,
-      "updatedAt": "2026-12-16T16:11:29Z",
+      "updatedAt": "2026-12-24T14:46:25Z",
       "merged": false,
       "author": {
         "login": "florian-lefebvre",
@@ -546720,6 +546776,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "florian-lefebvre",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "delucis",
               "__typename": "User"
             }
           },
@@ -548443,8 +548506,8 @@
     },
     "19099": {
       "number": 19099,
-      "updatedAt": "2026-12-22T04:35:15Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T10:31:45Z",
+      "merged": true,
       "author": {
         "login": "hrishikesh-k",
         "__typename": "User"
@@ -548457,13 +548520,6 @@
       },
       "reviews": {
         "nodes": [
-          {
-            "state": "COMMENTED",
-            "author": {
-              "login": "ridloabelian",
-              "__typename": "User"
-            }
-          },
           {
             "state": "APPROVED",
             "author": {
@@ -548494,7 +548550,7 @@
     },
     "19101": {
       "number": 19101,
-      "updatedAt": "2026-12-22T19:02:50Z",
+      "updatedAt": "2026-12-24T12:08:13Z",
       "merged": false,
       "author": {
         "login": "remcohaszing",
@@ -548507,7 +548563,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "matthewp",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "19103": {
@@ -549500,6 +549564,112 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "19157": {
+      "number": 19157,
+      "updatedAt": "2026-12-23T11:53:08Z",
+      "merged": false,
+      "author": {
+        "login": "Elecash",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "19158": {
+      "number": 19158,
+      "updatedAt": "2026-12-23T15:16:57Z",
+      "merged": false,
+      "author": {
+        "login": "lukeed",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "19159": {
+      "number": 19159,
+      "updatedAt": "2026-12-23T18:13:08Z",
+      "merged": false,
+      "author": {
+        "login": "romainhedouin",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "19162": {
+      "number": 19162,
+      "updatedAt": "2026-12-24T10:37:26Z",
+      "merged": false,
+      "author": {
+        "login": "astrobot-houston",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "github-actions",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "19164": {
+      "number": 19164,
+      "updatedAt": "2026-12-24T13:26:46Z",
+      "merged": false,
+      "author": {
+        "login": "astro-factory",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "astro-factory-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

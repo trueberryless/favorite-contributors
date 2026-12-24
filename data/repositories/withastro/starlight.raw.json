@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T08:40:27.625Z",
+    "lastRunAt": "2026-12-24T15:54:23.447Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMy0yOVQwOToyNjo0N1rOTSTdTA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -29554,6 +29554,48 @@
       "number": 4532,
       "user": {
         "login": "Zahid09987",
+        "type": "User"
+      }
+    },
+    "4533": {
+      "number": 4533,
+      "user": {
+        "login": "krys-agentivity",
+        "type": "User"
+      }
+    },
+    "4534": {
+      "number": 4534,
+      "user": {
+        "login": "MrBananKaka123",
+        "type": "User"
+      }
+    },
+    "4535": {
+      "number": 4535,
+      "user": {
+        "login": "DaniilPak",
+        "type": "User"
+      }
+    },
+    "4536": {
+      "number": 4536,
+      "user": {
+        "login": "DaniilPak",
+        "type": "User"
+      }
+    },
+    "4537": {
+      "number": 4537,
+      "user": {
+        "login": "DaniilPak",
+        "type": "User"
+      }
+    },
+    "4538": {
+      "number": 4538,
+      "user": {
+        "login": "DaniilPak",
         "type": "User"
       }
     }
@@ -143390,7 +143432,7 @@
     },
     "4502": {
       "number": 4502,
-      "updatedAt": "2026-12-23T04:13:51Z",
+      "updatedAt": "2026-12-24T10:53:56Z",
       "merged": false,
       "author": {
         "login": "florian-lefebvre",
@@ -143415,6 +143457,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "ahugais",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "delucis",
               "__typename": "User"
             }
           }
@@ -143622,7 +143671,7 @@
     },
     "4512": {
       "number": 4512,
-      "updatedAt": "2026-12-21T14:26:10Z",
+      "updatedAt": "2026-12-24T02:43:09Z",
       "merged": true,
       "author": {
         "login": "fadhilmauludi",
@@ -144043,8 +144092,8 @@
     },
     "4527": {
       "number": 4527,
-      "updatedAt": "2026-12-22T21:32:54Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T09:57:10Z",
+      "merged": true,
       "author": {
         "login": "fazal-bhinder",
         "__typename": "User"
@@ -144066,6 +144115,13 @@
           },
           {
             "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "HiDeoo",
               "__typename": "User"
@@ -144112,7 +144168,7 @@
     },
     "4530": {
       "number": 4530,
-      "updatedAt": "2026-12-22T14:19:13Z",
+      "updatedAt": "2026-12-24T09:58:50Z",
       "merged": false,
       "author": {
         "login": "astrobot-houston",
@@ -144130,10 +144186,95 @@
     },
     "4531": {
       "number": 4531,
-      "updatedAt": "2026-12-23T01:15:42Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T09:31:49Z",
+      "merged": true,
       "author": {
         "login": "scrummitch",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4532": {
+      "number": 4532,
+      "updatedAt": "2026-12-24T08:41:53Z",
+      "merged": true,
+      "author": {
+        "login": "Zahid09987",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4533": {
+      "number": 4533,
+      "updatedAt": "2026-12-24T08:57:14Z",
+      "merged": true,
+      "author": {
+        "login": "krys-agentivity",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HiDeoo",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4534": {
+      "number": 4534,
+      "updatedAt": "2026-12-24T08:50:28Z",
+      "merged": false,
+      "author": {
+        "login": "MrBananKaka123",
         "__typename": "User"
       },
       "closingIssuesReferences": {
@@ -144146,12 +144287,30 @@
         "nodes": []
       }
     },
-    "4532": {
-      "number": 4532,
-      "updatedAt": "2026-12-23T04:07:18Z",
+    "4535": {
+      "number": 4535,
+      "updatedAt": "2026-12-24T12:14:12Z",
       "merged": false,
       "author": {
-        "login": "Zahid09987",
+        "login": "DaniilPak",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4536": {
+      "number": 4536,
+      "updatedAt": "2026-12-24T12:14:44Z",
+      "merged": false,
+      "author": {
+        "login": "DaniilPak",
         "__typename": "User"
       },
       "closingIssuesReferences": {
