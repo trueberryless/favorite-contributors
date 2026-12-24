@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T08:42:34.673Z",
+    "lastRunAt": "2026-12-24T21:06:09.650Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNS0wM1QwMTozOTozMVrOEGfL8w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17072,6 +17072,20 @@
       "number": 2450,
       "user": {
         "login": "gameroman",
+        "type": "User"
+      }
+    },
+    "2451": {
+      "number": 2451,
+      "user": {
+        "login": "moltar",
+        "type": "User"
+      }
+    },
+    "2452": {
+      "number": 2452,
+      "user": {
+        "login": "abdullahtools90-hub",
         "type": "User"
       }
     }
@@ -62880,7 +62894,7 @@
     },
     "2450": {
       "number": 2450,
-      "updatedAt": "2026-12-23T07:18:24Z",
+      "updatedAt": "2026-12-23T16:53:40Z",
       "merged": false,
       "author": {
         "login": "gameroman",
@@ -62900,8 +62914,54 @@
               "login": "trueberryless",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "gameroman",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "trueberryless",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "trueberryless",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "gameroman",
+              "__typename": "User"
+            }
           }
         ]
+      }
+    },
+    "2452": {
+      "number": 2452,
+      "updatedAt": "2026-12-24T20:57:18Z",
+      "merged": false,
+      "author": {
+        "login": "abdullahtools90-hub",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }
