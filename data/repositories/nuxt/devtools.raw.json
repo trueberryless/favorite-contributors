@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T21:50:53.953Z",
+    "lastRunAt": "2026-12-24T01:48:09.145Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNy0xNFQyMToxODo0NVrOOVF6Qg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8997,6 +8997,13 @@
       "number": 1199,
       "user": {
         "login": "danielroe",
+        "type": "User"
+      }
+    },
+    "1200": {
+      "number": 1200,
+      "user": {
+        "login": "dielenol",
         "type": "User"
       }
     }
@@ -25297,14 +25304,47 @@
     },
     "1199": {
       "number": 1199,
-      "updatedAt": "2026-12-22T10:00:07Z",
-      "merged": false,
+      "updatedAt": "2026-12-22T22:17:10Z",
+      "merged": true,
       "author": {
         "login": "danielroe",
         "__typename": "User"
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1200": {
+      "number": 1200,
+      "updatedAt": "2026-12-23T05:38:18Z",
+      "merged": false,
+      "author": {
+        "login": "dielenol",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0
