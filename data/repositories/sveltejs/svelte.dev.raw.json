@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T21:53:29.833Z",
+    "lastRunAt": "2026-12-24T08:25:21.869Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNi0xMFQxODowNzozNlrOcf8RgA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17755,6 +17755,76 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "2487": {
+      "number": 2487,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2488": {
+      "number": 2488,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2489": {
+      "number": 2489,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "2490": {
+      "number": 2490,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2491": {
+      "number": 2491,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "2492": {
+      "number": 2492,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2493": {
+      "number": 2493,
+      "user": {
+        "login": "romespancer",
+        "type": "User"
+      }
+    },
+    "2494": {
+      "number": 2494,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2495": {
+      "number": 2495,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
+      }
+    },
+    "2496": {
+      "number": 2496,
+      "user": {
+        "login": "teemingc",
+        "type": "User"
       }
     }
   },
@@ -59246,7 +59316,7 @@
     },
     "2223": {
       "number": 2223,
-      "updatedAt": "2026-12-22T18:33:17Z",
+      "updatedAt": "2026-12-23T07:12:34Z",
       "merged": false,
       "author": {
         "login": "jycouet",
@@ -59306,6 +59376,13 @@
             "state": "COMMENTED",
             "author": {
               "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
               "__typename": "User"
             }
           }
@@ -60380,8 +60457,8 @@
     },
     "2273": {
       "number": 2273,
-      "updatedAt": "2026-12-21T13:56:48Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T01:32:34Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -60393,7 +60470,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "2274": {
@@ -61617,20 +61702,28 @@
     },
     "2328": {
       "number": 2328,
-      "updatedAt": "2026-10-30T17:00:07Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T01:51:43Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
       },
       "closingIssuesReferences": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "2329": {
@@ -61661,8 +61754,8 @@
     },
     "2330": {
       "number": 2330,
-      "updatedAt": "2026-11-17T14:37:05Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T08:14:40Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -61674,7 +61767,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "2331": {
@@ -61835,8 +61943,8 @@
     },
     "2337": {
       "number": 2337,
-      "updatedAt": "2026-12-11T18:22:04Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T13:58:21Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -61848,7 +61956,29 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "2338": {
@@ -62738,7 +62868,7 @@
     },
     "2378": {
       "number": 2378,
-      "updatedAt": "2026-11-29T13:09:26Z",
+      "updatedAt": "2026-12-23T13:36:59Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -62981,8 +63111,8 @@
     },
     "2389": {
       "number": 2389,
-      "updatedAt": "2026-12-21T13:56:40Z",
-      "merged": false,
+      "updatedAt": "2026-12-23T08:19:31Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -62994,7 +63124,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "2390": {
@@ -65037,7 +65182,7 @@
     },
     "2482": {
       "number": 2482,
-      "updatedAt": "2026-12-21T18:19:57Z",
+      "updatedAt": "2026-12-22T22:22:35Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -65151,6 +65296,272 @@
             "state": "APPROVED",
             "author": {
               "login": "Ocean-OS",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2487": {
+      "number": 2487,
+      "updatedAt": "2026-12-22T22:22:07Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2488": {
+      "number": 2488,
+      "updatedAt": "2026-12-22T22:24:26Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2489": {
+      "number": 2489,
+      "updatedAt": "2026-12-23T01:57:15Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2490": {
+      "number": 2490,
+      "updatedAt": "2026-12-23T17:31:08Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2491": {
+      "number": 2491,
+      "updatedAt": "2026-12-23T07:52:23Z",
+      "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2493": {
+      "number": 2493,
+      "updatedAt": "2026-12-23T14:06:46Z",
+      "merged": true,
+      "author": {
+        "login": "romespancer",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2494": {
+      "number": 2494,
+      "updatedAt": "2026-12-23T14:28:07Z",
+      "merged": true,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2495": {
+      "number": 2495,
+      "updatedAt": "2026-12-23T14:30:58Z",
+      "merged": true,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2496": {
+      "number": 2496,
+      "updatedAt": "2026-12-23T20:10:12Z",
+      "merged": false,
+      "author": {
+        "login": "teemingc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "7nik",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
               "__typename": "User"
             }
           }

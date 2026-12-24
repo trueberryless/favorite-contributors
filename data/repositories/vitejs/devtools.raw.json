@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T21:54:17.194Z",
+    "lastRunAt": "2026-12-24T08:26:10.491Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wNC0xMFQwODo0Njo1MVrOkg6sAw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5061,6 +5061,27 @@
     },
     "673": {
       "number": 673,
+      "user": {
+        "login": "webfansplz",
+        "type": "User"
+      }
+    },
+    "674": {
+      "number": 674,
+      "user": {
+        "login": "webfansplz",
+        "type": "User"
+      }
+    },
+    "675": {
+      "number": 675,
+      "user": {
+        "login": "webfansplz",
+        "type": "User"
+      }
+    },
+    "676": {
+      "number": 676,
       "user": {
         "login": "webfansplz",
         "type": "User"
@@ -17169,6 +17190,84 @@
       "number": 673,
       "updatedAt": "2026-12-22T09:52:20Z",
       "merged": true,
+      "author": {
+        "login": "webfansplz",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "674": {
+      "number": 674,
+      "updatedAt": "2026-12-24T02:59:46Z",
+      "merged": false,
+      "author": {
+        "login": "webfansplz",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "675": {
+      "number": 675,
+      "updatedAt": "2026-12-24T04:39:55Z",
+      "merged": false,
+      "author": {
+        "login": "webfansplz",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "676": {
+      "number": 676,
+      "updatedAt": "2026-12-24T04:50:41Z",
+      "merged": false,
       "author": {
         "login": "webfansplz",
         "__typename": "User"

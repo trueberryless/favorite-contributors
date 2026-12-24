@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T02:00:29.082Z",
+    "lastRunAt": "2026-12-24T08:27:50.642Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNS0xMS0wNVQwMjoxMTowMlrOAvd8fQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8238,6 +8238,13 @@
     },
     "1262": {
       "number": 1262,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "1263": {
+      "number": 1263,
       "user": {
         "login": "dependabot[bot]",
         "type": "Bot"
@@ -30829,6 +30836,24 @@
       "number": 1262,
       "updatedAt": "2026-10-21T10:20:00Z",
       "merged": true,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1263": {
+      "number": 1263,
+      "updatedAt": "2026-12-24T08:21:27Z",
+      "merged": false,
       "author": {
         "login": "dependabot",
         "__typename": "Bot"

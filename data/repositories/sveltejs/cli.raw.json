@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-22T21:53:29.932Z",
+    "lastRunAt": "2026-12-24T08:25:21.970Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xNVQyMTo0MToxNlrOeINC8g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11859,6 +11859,13 @@
     },
     "1627": {
       "number": 1627,
+      "user": {
+        "login": "sveltebot-app[bot]",
+        "type": "Bot"
+      }
+    },
+    "1628": {
+      "number": 1628,
       "user": {
         "login": "sveltebot-app[bot]",
         "type": "Bot"
@@ -44917,7 +44924,7 @@
     },
     "1564": {
       "number": 1564,
-      "updatedAt": "2026-12-17T17:46:46Z",
+      "updatedAt": "2026-12-23T22:41:28Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -44930,7 +44937,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "1565": {
@@ -46305,7 +46327,7 @@
     },
     "1625": {
       "number": 1625,
-      "updatedAt": "2026-12-22T12:06:26Z",
+      "updatedAt": "2026-12-23T22:26:31Z",
       "merged": false,
       "author": {
         "login": "sveltebot-app",
@@ -46343,6 +46365,24 @@
       "number": 1627,
       "updatedAt": "2026-12-22T14:33:14Z",
       "merged": true,
+      "author": {
+        "login": "sveltebot-app",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1628": {
+      "number": 1628,
+      "updatedAt": "2026-12-23T22:23:49Z",
+      "merged": false,
       "author": {
         "login": "sveltebot-app",
         "__typename": "Bot"
