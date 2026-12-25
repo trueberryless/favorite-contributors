@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T08:28:06.305Z",
+    "lastRunAt": "2026-12-25T21:30:32.554Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMS0yMFQwNTowNzoxNVrOFHNjDQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -14392,6 +14392,34 @@
       "number": 3265,
       "user": {
         "login": "Abitamim",
+        "type": "User"
+      }
+    },
+    "3266": {
+      "number": 3266,
+      "user": {
+        "login": "posva",
+        "type": "User"
+      }
+    },
+    "3267": {
+      "number": 3267,
+      "user": {
+        "login": "posva",
+        "type": "User"
+      }
+    },
+    "3268": {
+      "number": 3268,
+      "user": {
+        "login": "Aruill",
+        "type": "User"
+      }
+    },
+    "3269": {
+      "number": 3269,
+      "user": {
+        "login": "DaniilPak",
         "type": "User"
       }
     }
@@ -41076,8 +41104,8 @@
     },
     "3262": {
       "number": 3262,
-      "updatedAt": "2026-12-19T17:36:24Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T16:33:36Z",
+      "merged": true,
       "author": {
         "login": "tannn86",
         "__typename": "User"
@@ -41089,12 +41117,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "posva",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "3263": {
       "number": 3263,
-      "updatedAt": "2026-12-19T17:35:59Z",
+      "updatedAt": "2026-12-24T16:04:38Z",
       "merged": false,
       "author": {
         "login": "tannn86",
@@ -41163,6 +41199,78 @@
       "merged": false,
       "author": {
         "login": "Abitamim",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3266": {
+      "number": 3266,
+      "updatedAt": "2026-12-24T16:41:18Z",
+      "merged": true,
+      "author": {
+        "login": "posva",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3267": {
+      "number": 3267,
+      "updatedAt": "2026-12-24T16:58:27Z",
+      "merged": true,
+      "author": {
+        "login": "posva",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3268": {
+      "number": 3268,
+      "updatedAt": "2026-12-24T18:29:38Z",
+      "merged": false,
+      "author": {
+        "login": "Aruill",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3269": {
+      "number": 3269,
+      "updatedAt": "2026-12-24T19:16:47Z",
+      "merged": false,
+      "author": {
+        "login": "DaniilPak",
         "__typename": "User"
       },
       "closingIssuesReferences": {

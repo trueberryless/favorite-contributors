@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T08:27:54.896Z",
+    "lastRunAt": "2026-12-25T21:30:21.751Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wMS0xOFQxMzo1OTo0NVrOBhOrtA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -25371,6 +25371,34 @@
       "number": 3340,
       "user": {
         "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3341": {
+      "number": 3341,
+      "user": {
+        "login": "DaniilPak",
+        "type": "User"
+      }
+    },
+    "3342": {
+      "number": 3342,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3343": {
+      "number": 3343,
+      "user": {
+        "login": "ValentinYoushkevich",
+        "type": "User"
+      }
+    },
+    "3344": {
+      "number": 3344,
+      "user": {
+        "login": "seifeddineamireche",
         "type": "User"
       }
     }
@@ -83236,8 +83264,8 @@
     },
     "3337": {
       "number": 3337,
-      "updatedAt": "2026-12-24T04:43:06Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T08:39:31Z",
+      "merged": true,
       "author": {
         "login": "ValentinYoushkevich",
         "__typename": "User"
@@ -83249,7 +83277,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "3338": {
@@ -83290,7 +83326,7 @@
     },
     "3340": {
       "number": 3340,
-      "updatedAt": "2026-12-24T07:15:40Z",
+      "updatedAt": "2026-12-24T08:42:31Z",
       "merged": false,
       "author": {
         "login": "ValentinYoushkevich",
@@ -83298,6 +83334,86 @@
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "FloEdelmann",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3341": {
+      "number": 3341,
+      "updatedAt": "2026-12-24T21:46:54Z",
+      "merged": false,
+      "author": {
+        "login": "DaniilPak",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3342": {
+      "number": 3342,
+      "updatedAt": "2026-12-25T04:40:59Z",
+      "merged": false,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3343": {
+      "number": 3343,
+      "updatedAt": "2026-12-25T05:41:15Z",
+      "merged": false,
+      "author": {
+        "login": "ValentinYoushkevich",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3344": {
+      "number": 3344,
+      "updatedAt": "2026-12-25T09:58:29Z",
+      "merged": false,
+      "author": {
+        "login": "seifeddineamireche",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0

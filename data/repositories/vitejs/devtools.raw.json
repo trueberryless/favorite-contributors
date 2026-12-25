@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T08:26:10.491Z",
+    "lastRunAt": "2026-12-25T21:28:32.323Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wNC0xMFQwODo0Njo1MVrOkg6sAw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5082,6 +5082,13 @@
     },
     "676": {
       "number": 676,
+      "user": {
+        "login": "webfansplz",
+        "type": "User"
+      }
+    },
+    "677": {
+      "number": 677,
       "user": {
         "login": "webfansplz",
         "type": "User"
@@ -17214,8 +17221,8 @@
     },
     "674": {
       "number": 674,
-      "updatedAt": "2026-12-24T02:59:46Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T01:38:10Z",
+      "merged": true,
       "author": {
         "login": "webfansplz",
         "__typename": "User"
@@ -17267,6 +17274,32 @@
     "676": {
       "number": 676,
       "updatedAt": "2026-12-24T04:50:41Z",
+      "merged": false,
+      "author": {
+        "login": "webfansplz",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "677": {
+      "number": 677,
+      "updatedAt": "2026-12-25T10:23:49Z",
       "merged": false,
       "author": {
         "login": "webfansplz",
