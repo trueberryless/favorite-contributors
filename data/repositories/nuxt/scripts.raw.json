@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T01:48:11.881Z",
+    "lastRunAt": "2026-12-25T16:19:06.495Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wMy0xNFQxMzo0NToyN1rON_gp8A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8379,6 +8379,41 @@
         "login": "BalderSKY",
         "type": "User"
       }
+    },
+    "1054": {
+      "number": 1054,
+      "user": {
+        "login": "harlan-zw",
+        "type": "User"
+      }
+    },
+    "1055": {
+      "number": 1055,
+      "user": {
+        "login": "harlan-zw",
+        "type": "User"
+      }
+    },
+    "1056": {
+      "number": 1056,
+      "user": {
+        "login": "harlan-zw",
+        "type": "User"
+      }
+    },
+    "1057": {
+      "number": 1057,
+      "user": {
+        "login": "harlan-zw",
+        "type": "User"
+      }
+    },
+    "1058": {
+      "number": 1058,
+      "user": {
+        "login": "harlan-zw",
+        "type": "User"
+      }
     }
   },
   "prs": {
@@ -13814,7 +13849,7 @@
     },
     "450": {
       "number": 450,
-      "updatedAt": "2026-12-18T13:32:15Z",
+      "updatedAt": "2026-12-24T07:30:55Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -23615,7 +23650,7 @@
     },
     "952": {
       "number": 952,
-      "updatedAt": "2026-12-20T07:41:37Z",
+      "updatedAt": "2026-12-25T12:10:24Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -24010,7 +24045,7 @@
     },
     "969": {
       "number": 969,
-      "updatedAt": "2026-12-18T13:32:08Z",
+      "updatedAt": "2026-12-24T07:30:54Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -24090,7 +24125,7 @@
     },
     "975": {
       "number": 975,
-      "updatedAt": "2026-12-19T07:56:45Z",
+      "updatedAt": "2026-12-24T07:30:49Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -25002,7 +25037,7 @@
     },
     "1009": {
       "number": 1009,
-      "updatedAt": "2026-12-19T15:56:53Z",
+      "updatedAt": "2026-12-24T07:30:52Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -26055,6 +26090,150 @@
             "state": "COMMENTED",
             "author": {
               "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1054": {
+      "number": 1054,
+      "updatedAt": "2026-12-24T07:29:09Z",
+      "merged": true,
+      "author": {
+        "login": "harlan-zw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1055": {
+      "number": 1055,
+      "updatedAt": "2026-12-24T09:28:39Z",
+      "merged": true,
+      "author": {
+        "login": "harlan-zw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1056": {
+      "number": 1056,
+      "updatedAt": "2026-12-24T10:02:28Z",
+      "merged": true,
+      "author": {
+        "login": "harlan-zw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1057": {
+      "number": 1057,
+      "updatedAt": "2026-12-24T10:34:06Z",
+      "merged": true,
+      "author": {
+        "login": "harlan-zw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1058": {
+      "number": 1058,
+      "updatedAt": "2026-12-25T12:12:23Z",
+      "merged": false,
+      "author": {
+        "login": "harlan-zw",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
               "__typename": "Bot"
             }
           }

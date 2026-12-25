@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T01:48:14.535Z",
+    "lastRunAt": "2026-12-25T16:19:08.944Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOS0xOFQxMDo1MDoxNVrOWonZIw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2696,6 +2696,13 @@
       "user": {
         "login": "DamianGlowala",
         "type": "User"
+      }
+    },
+    "378": {
+      "number": 378,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -11741,6 +11748,24 @@
             }
           }
         ]
+      }
+    },
+    "378": {
+      "number": 378,
+      "updatedAt": "2026-12-25T00:45:34Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

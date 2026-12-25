@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T01:49:08.874Z",
+    "lastRunAt": "2026-12-25T16:19:49.286Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wNy0wNlQyMDo0MjowOFrOB7QF9A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -31096,7 +31096,7 @@
     },
     "1004": {
       "number": 1004,
-      "updatedAt": "2026-12-11T13:20:23Z",
+      "updatedAt": "2026-12-25T14:36:25Z",
       "merged": false,
       "author": {
         "login": "naman-sharma12345",
@@ -31111,7 +31111,7 @@
       "reviews": {
         "nodes": [
           {
-            "state": "APPROVED",
+            "state": "DISMISSED",
             "author": {
               "login": "greptile-apps",
               "__typename": "Bot"
@@ -31119,6 +31119,20 @@
           },
           {
             "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"

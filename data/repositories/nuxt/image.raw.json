@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T01:48:07.204Z",
+    "lastRunAt": "2026-12-25T16:19:01.842Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wOS0zMFQxMzozMjo0NVrOHYjpvA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -18126,6 +18126,13 @@
       "user": {
         "login": "danielroe",
         "type": "User"
+      }
+    },
+    "2421": {
+      "number": 2421,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -56072,6 +56079,24 @@
             }
           }
         ]
+      }
+    },
+    "2421": {
+      "number": 2421,
+      "updatedAt": "2026-12-25T00:49:02Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

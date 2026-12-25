@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T01:48:06.791Z",
+    "lastRunAt": "2026-12-25T16:19:01.130Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wOC0yNlQxNDo1OToxNVrOHEAoWA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13153,6 +13153,13 @@
       "number": 1790,
       "user": {
         "login": "KayleeWilliams",
+        "type": "User"
+      }
+    },
+    "1791": {
+      "number": 1791,
+      "user": {
+        "login": "Shooteger",
         "type": "User"
       }
     }
@@ -37578,7 +37585,7 @@
     },
     "1589": {
       "number": 1589,
-      "updatedAt": "2026-10-21T09:48:38Z",
+      "updatedAt": "2026-12-24T14:52:13Z",
       "merged": false,
       "author": {
         "login": "Polkilof",
@@ -37604,6 +37611,13 @@
             "author": {
               "login": "Polkilof",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
             }
           },
           {
@@ -41297,7 +41311,7 @@
     },
     "1759": {
       "number": 1759,
-      "updatedAt": "2026-11-27T08:32:33Z",
+      "updatedAt": "2026-12-25T02:50:25Z",
       "merged": false,
       "author": {
         "login": "maritonx",
@@ -41962,6 +41976,46 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1791": {
+      "number": 1791,
+      "updatedAt": "2026-12-24T17:05:27Z",
+      "merged": false,
+      "author": {
+        "login": "Shooteger",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Shooteger",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
