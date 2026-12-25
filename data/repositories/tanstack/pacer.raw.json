@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T21:31:35.567Z",
+    "lastRunAt": "2026-12-25T08:42:44.016Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wMy0xMVQxNzoyMDo1M1rOjiypRg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1852,6 +1852,9 @@
       "user": {
         "login": "KevinVandy",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "279": {
@@ -2180,6 +2183,20 @@
       "number": 325,
       "user": {
         "login": "Sanjays2402",
+        "type": "User"
+      }
+    },
+    "326": {
+      "number": 326,
+      "user": {
+        "login": "sylvia-barick",
+        "type": "User"
+      }
+    },
+    "327": {
+      "number": 327,
+      "user": {
+        "login": "sukvvon",
         "type": "User"
       }
     }
@@ -7108,7 +7125,7 @@
     },
     "271": {
       "number": 271,
-      "updatedAt": "2026-12-14T21:10:23Z",
+      "updatedAt": "2026-12-25T00:02:33Z",
       "merged": false,
       "author": {
         "login": "KevinVandy",
@@ -7122,6 +7139,13 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
@@ -7203,7 +7227,7 @@
     },
     "275": {
       "number": 275,
-      "updatedAt": "2026-09-30T20:12:59Z",
+      "updatedAt": "2026-12-24T23:58:08Z",
       "merged": false,
       "author": {
         "login": "KevinVandy",
@@ -7257,7 +7281,7 @@
     },
     "278": {
       "number": 278,
-      "updatedAt": "2026-09-30T20:27:00Z",
+      "updatedAt": "2026-12-24T23:43:39Z",
       "merged": false,
       "author": {
         "login": "KevinVandy",
@@ -7267,7 +7291,7 @@
         "totalCount": 0
       },
       "reactions": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reviews": {
         "nodes": []
@@ -7489,7 +7513,7 @@
     },
     "291": {
       "number": 291,
-      "updatedAt": "2026-10-14T23:27:56Z",
+      "updatedAt": "2026-12-25T00:15:13Z",
       "merged": false,
       "author": {
         "login": "KevinVandy",
@@ -7502,7 +7526,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "292": {
@@ -7763,7 +7795,7 @@
     },
     "304": {
       "number": 304,
-      "updatedAt": "2026-10-25T03:25:13Z",
+      "updatedAt": "2026-12-25T00:01:33Z",
       "merged": false,
       "author": {
         "login": "sukvvon",
@@ -7777,6 +7809,13 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
@@ -7807,7 +7846,7 @@
     },
     "306": {
       "number": 306,
-      "updatedAt": "2026-10-28T18:37:31Z",
+      "updatedAt": "2026-12-24T23:39:49Z",
       "merged": false,
       "author": {
         "login": "ryansolid",
@@ -7872,7 +7911,7 @@
     },
     "308": {
       "number": 308,
-      "updatedAt": "2026-11-12T13:43:25Z",
+      "updatedAt": "2026-12-24T23:58:35Z",
       "merged": false,
       "author": {
         "login": "schiller-manuel",
@@ -7885,7 +7924,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "309": {
@@ -7916,7 +7963,7 @@
     },
     "310": {
       "number": 310,
-      "updatedAt": "2026-11-24T00:27:29Z",
+      "updatedAt": "2026-12-25T08:01:49Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -8046,7 +8093,7 @@
     },
     "317": {
       "number": 317,
-      "updatedAt": "2026-12-03T14:30:43Z",
+      "updatedAt": "2026-12-25T07:23:24Z",
       "merged": false,
       "author": {
         "login": "harry-whorlow",
@@ -8104,8 +8151,8 @@
     },
     "319": {
       "number": 319,
-      "updatedAt": "2026-12-10T10:07:12Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T07:13:23Z",
+      "merged": true,
       "author": {
         "login": "gwansikk",
         "__typename": "User"
@@ -8124,14 +8171,21 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sukvvon",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "320": {
       "number": 320,
-      "updatedAt": "2026-12-21T06:48:35Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T08:01:03Z",
+      "merged": true,
       "author": {
         "login": "gwansikk",
         "__typename": "User"
@@ -8143,7 +8197,22 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sukvvon",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "gwansikk",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "322": {
@@ -8214,6 +8283,106 @@
             }
           }
         ]
+      }
+    },
+    "326": {
+      "number": 326,
+      "updatedAt": "2026-12-24T23:03:59Z",
+      "merged": false,
+      "author": {
+        "login": "sylvia-barick",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sylvia-barick",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sylvia-barick",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sylvia-barick",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sylvia-barick",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "327": {
+      "number": 327,
+      "updatedAt": "2026-12-25T08:10:40Z",
+      "merged": false,
+      "author": {
+        "login": "sukvvon",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

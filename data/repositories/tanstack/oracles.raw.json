@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T21:31:39.716Z",
+    "lastRunAt": "2026-12-25T08:42:48.459Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0xMS0wOVQxNjo0NDo0NVrPAAAAATbF2AE=",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -3469,6 +3469,41 @@
     },
     "499": {
       "number": 499,
+      "user": {
+        "login": "KyleAMathews",
+        "type": "User"
+      }
+    },
+    "500": {
+      "number": 500,
+      "user": {
+        "login": "KyleAMathews",
+        "type": "User"
+      }
+    },
+    "501": {
+      "number": 501,
+      "user": {
+        "login": "KyleAMathews",
+        "type": "User"
+      }
+    },
+    "502": {
+      "number": 502,
+      "user": {
+        "login": "fveracoechea",
+        "type": "User"
+      }
+    },
+    "503": {
+      "number": 503,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "504": {
+      "number": 504,
       "user": {
         "login": "KyleAMathews",
         "type": "User"
@@ -9762,8 +9797,8 @@
     },
     "486": {
       "number": 486,
-      "updatedAt": "2026-12-23T21:23:02Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T14:32:28Z",
+      "merged": true,
       "author": {
         "login": "KyleAMathews",
         "__typename": "User"
@@ -9997,8 +10032,73 @@
     },
     "495": {
       "number": 495,
-      "updatedAt": "2026-12-23T20:55:31Z",
-      "merged": false,
+      "updatedAt": "2026-12-24T21:41:17Z",
+      "merged": true,
+      "author": {
+        "login": "KyleAMathews",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "496": {
+      "number": 496,
+      "updatedAt": "2026-12-24T04:54:15Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "499": {
+      "number": 499,
+      "updatedAt": "2026-12-24T04:36:54Z",
+      "merged": true,
       "author": {
         "login": "KyleAMathews",
         "__typename": "User"
@@ -10035,9 +10135,27 @@
         ]
       }
     },
-    "496": {
-      "number": 496,
-      "updatedAt": "2026-12-23T19:11:43Z",
+    "500": {
+      "number": 500,
+      "updatedAt": "2026-12-24T15:03:22Z",
+      "merged": true,
+      "author": {
+        "login": "KyleAMathews",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "503": {
+      "number": 503,
+      "updatedAt": "2026-12-24T21:41:26Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -10053,10 +10171,10 @@
         "nodes": []
       }
     },
-    "499": {
-      "number": 499,
-      "updatedAt": "2026-12-23T21:21:02Z",
-      "merged": false,
+    "504": {
+      "number": 504,
+      "updatedAt": "2026-12-24T20:38:35Z",
+      "merged": true,
       "author": {
         "login": "KyleAMathews",
         "__typename": "User"
@@ -10069,6 +10187,34 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
