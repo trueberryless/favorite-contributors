@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-23T16:25:45.299Z",
+    "lastRunAt": "2026-12-25T01:36:05.302Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wNS0xNlQxMDowMDo1MFrOGPbq3Q==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -52961,6 +52961,13 @@
       "number": 8708,
       "user": {
         "login": "dev11062004",
+        "type": "User"
+      }
+    },
+    "8709": {
+      "number": 8709,
+      "user": {
+        "login": "Dishmemah",
         "type": "User"
       }
     }
@@ -190134,7 +190141,7 @@
     },
     "8633": {
       "number": 8633,
-      "updatedAt": "2026-12-17T02:03:32Z",
+      "updatedAt": "2026-12-24T02:02:24Z",
       "merged": false,
       "author": {
         "login": "gdcrisp",
@@ -190467,7 +190474,7 @@
     },
     "8652": {
       "number": 8652,
-      "updatedAt": "2026-12-12T01:58:56Z",
+      "updatedAt": "2026-12-25T01:20:51Z",
       "merged": false,
       "author": {
         "login": "donmaruko",
@@ -191335,7 +191342,7 @@
     },
     "8704": {
       "number": 8704,
-      "updatedAt": "2026-12-19T09:30:28Z",
+      "updatedAt": "2026-12-24T00:08:50Z",
       "merged": false,
       "author": {
         "login": "ZeeEmn",
@@ -191379,7 +191386,7 @@
     },
     "8706": {
       "number": 8706,
-      "updatedAt": "2026-12-20T22:19:05Z",
+      "updatedAt": "2026-12-24T03:54:34Z",
       "merged": false,
       "author": {
         "login": "marcossantosperesvw",
@@ -191392,12 +191399,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "TharunBabu-05",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "8707": {
       "number": 8707,
-      "updatedAt": "2026-12-22T02:26:15Z",
+      "updatedAt": "2026-12-24T03:54:45Z",
       "merged": false,
       "author": {
         "login": "WhyBusyy",
@@ -191410,12 +191425,20 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "TharunBabu-05",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "8708": {
       "number": 8708,
-      "updatedAt": "2026-12-22T12:10:04Z",
+      "updatedAt": "2026-12-24T03:54:32Z",
       "merged": false,
       "author": {
         "login": "dev11062004",
@@ -191435,8 +191458,33 @@
               "login": "copilot-pull-request-reviewer",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "TharunBabu-05",
+              "__typename": "User"
+            }
           }
         ]
+      }
+    },
+    "8709": {
+      "number": 8709,
+      "updatedAt": "2026-12-24T03:42:00Z",
+      "merged": false,
+      "author": {
+        "login": "Dishmemah",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }
