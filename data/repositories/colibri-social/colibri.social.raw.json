@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T21:08:36.420Z",
+    "lastRunAt": "2026-12-26T08:18:09.014Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMy0wNVQxNzoxMjoxMVrOxyzgsA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1645,6 +1645,13 @@
       "number": 234,
       "user": {
         "login": "esteraxiom",
+        "type": "User"
+      }
+    },
+    "235": {
+      "number": 235,
+      "user": {
+        "login": "Demigirlboss0",
         "type": "User"
       }
     }
@@ -4688,8 +4695,8 @@
     },
     "221": {
       "number": 221,
-      "updatedAt": "2026-12-24T21:02:51Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T22:30:20Z",
+      "merged": true,
       "author": {
         "login": "colibri-release-bot",
         "__typename": "Bot"
@@ -4946,8 +4953,8 @@
     },
     "234": {
       "number": 234,
-      "updatedAt": "2026-12-24T12:00:09Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T17:21:36Z",
+      "merged": true,
       "author": {
         "login": "esteraxiom",
         "__typename": "User"
@@ -4959,7 +4966,48 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "235": {
+      "number": 235,
+      "updatedAt": "2026-12-25T22:01:36Z",
+      "merged": true,
+      "author": {
+        "login": "Demigirlboss0",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "louisescher",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

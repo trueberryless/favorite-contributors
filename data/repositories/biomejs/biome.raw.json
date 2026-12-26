@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T21:07:54.517Z",
+    "lastRunAt": "2026-12-26T08:17:20.052Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOC0xNFQwODoxMDo0N1rOV9opLA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -92069,6 +92069,65 @@
       "number": 13852,
       "user": {
         "login": "exedealer",
+        "type": "User"
+      }
+    },
+    "13853": {
+      "number": 13853,
+      "user": {
+        "login": "bonchevskyi",
+        "type": "User"
+      }
+    },
+    "13854": {
+      "number": 13854,
+      "user": {
+        "login": "otnc",
+        "type": "User"
+      }
+    },
+    "13855": {
+      "number": 13855,
+      "user": {
+        "login": "Teja-ManiKumar",
+        "type": "User"
+      }
+    },
+    "13856": {
+      "number": 13856,
+      "user": {
+        "login": "siketyan",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "13857": {
+      "number": 13857,
+      "user": {
+        "login": "dyc3",
+        "type": "User"
+      }
+    },
+    "13859": {
+      "number": 13859,
+      "user": {
+        "login": "dyc3",
+        "type": "User"
+      }
+    },
+    "13860": {
+      "number": 13860,
+      "user": {
+        "login": "Hexay",
+        "type": "User"
+      }
+    },
+    "13861": {
+      "number": 13861,
+      "user": {
+        "login": "lm1sz",
         "type": "User"
       }
     }
@@ -390851,7 +390910,7 @@
     },
     "13378": {
       "number": 13378,
-      "updatedAt": "2026-12-24T03:54:54Z",
+      "updatedAt": "2026-12-26T03:09:09Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -396132,7 +396191,7 @@
     },
     "13664": {
       "number": 13664,
-      "updatedAt": "2026-12-24T21:01:03Z",
+      "updatedAt": "2026-12-25T20:18:24Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -400324,7 +400383,7 @@
     },
     "13831": {
       "number": 13831,
-      "updatedAt": "2026-12-23T15:03:42Z",
+      "updatedAt": "2026-12-26T07:21:56Z",
       "merged": false,
       "author": {
         "login": "Kizuna42",
@@ -400658,8 +400717,8 @@
     },
     "13845": {
       "number": 13845,
-      "updatedAt": "2026-12-23T21:17:59Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T09:50:55Z",
+      "merged": true,
       "author": {
         "login": "ematipico",
         "__typename": "User"
@@ -400719,14 +400778,14 @@
     },
     "13846": {
       "number": 13846,
-      "updatedAt": "2026-12-24T14:45:56Z",
+      "updatedAt": "2026-12-26T02:45:35Z",
       "merged": false,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
       },
       "closingIssuesReferences": {
-        "totalCount": 0
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0
@@ -400806,6 +400865,243 @@
             "state": "APPROVED",
             "author": {
               "login": "ematipico",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "13853": {
+      "number": 13853,
+      "updatedAt": "2026-12-24T22:05:51Z",
+      "merged": false,
+      "author": {
+        "login": "bonchevskyi",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "13855": {
+      "number": 13855,
+      "updatedAt": "2026-12-25T10:20:54Z",
+      "merged": false,
+      "author": {
+        "login": "Teja-ManiKumar",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "13856": {
+      "number": 13856,
+      "updatedAt": "2026-12-25T17:07:11Z",
+      "merged": false,
+      "author": {
+        "login": "siketyan",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "13857": {
+      "number": 13857,
+      "updatedAt": "2026-12-25T20:15:47Z",
+      "merged": true,
+      "author": {
+        "login": "dyc3",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dyc3",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "13859": {
+      "number": 13859,
+      "updatedAt": "2026-12-25T16:22:27Z",
+      "merged": false,
+      "author": {
+        "login": "dyc3",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "13860": {
+      "number": 13860,
+      "updatedAt": "2026-12-25T23:16:37Z",
+      "merged": true,
+      "author": {
+        "login": "Hexay",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dyc3",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "13861": {
+      "number": 13861,
+      "updatedAt": "2026-12-26T02:46:53Z",
+      "merged": true,
+      "author": {
+        "login": "lm1sz",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "dyc3",
               "__typename": "User"
             }
           }
