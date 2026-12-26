@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-24T15:54:22.329Z",
+    "lastRunAt": "2026-12-26T01:34:30.585Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wMS0xMFQxODoyODoxMFrOMLT_KA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -21659,6 +21659,20 @@
       "user": {
         "login": "delucis",
         "type": "User"
+      }
+    },
+    "2959": {
+      "number": 2959,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "2960": {
+      "number": 2960,
+      "user": {
+        "login": "renovate[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -93998,7 +94012,33 @@
     },
     "2957": {
       "number": 2957,
-      "updatedAt": "2026-12-24T11:35:14Z",
+      "updatedAt": "2026-12-25T18:17:09Z",
+      "merged": false,
+      "author": {
+        "login": "delucis",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sarah11918",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2958": {
+      "number": 2958,
+      "updatedAt": "2026-12-25T09:54:42Z",
       "merged": false,
       "author": {
         "login": "delucis",
@@ -94014,13 +94054,31 @@
         "nodes": []
       }
     },
-    "2958": {
-      "number": 2958,
-      "updatedAt": "2026-12-24T14:46:12Z",
+    "2959": {
+      "number": 2959,
+      "updatedAt": "2026-12-25T00:47:52Z",
       "merged": false,
       "author": {
-        "login": "delucis",
-        "__typename": "User"
+        "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2960": {
+      "number": 2960,
+      "updatedAt": "2026-12-25T00:48:21Z",
+      "merged": false,
+      "author": {
+        "login": "renovate",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0
