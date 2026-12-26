@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T16:19:51.793Z",
+    "lastRunAt": "2026-12-26T23:26:43.014Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNS0xMVQxNjo0NTozOVrO2k91Kg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -332,7 +332,7 @@
         "type": "User"
       },
       "reactions": {
-        "total_count": 4
+        "total_count": 6
       }
     },
     "39": {
@@ -1010,6 +1010,16 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "122": {
+      "number": 122,
+      "user": {
+        "login": "Shahryartariq",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     }
   },
@@ -4853,6 +4863,39 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "122": {
+      "number": 122,
+      "updatedAt": "2026-12-26T11:41:24Z",
+      "merged": false,
+      "author": {
+        "login": "Shahryartariq",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

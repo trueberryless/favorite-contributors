@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T16:20:39.067Z",
+    "lastRunAt": "2026-12-26T23:27:36.642Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wNS0wNVQwODoxODozM1rOJZLi4w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -20904,6 +20904,20 @@
       "number": 3059,
       "user": {
         "login": "gilangabdian",
+        "type": "User"
+      }
+    },
+    "3060": {
+      "number": 3060,
+      "user": {
+        "login": "onlineopti",
+        "type": "User"
+      }
+    },
+    "3061": {
+      "number": 3061,
+      "user": {
+        "login": "wycoding",
         "type": "User"
       }
     }
@@ -48182,7 +48196,7 @@
     },
     "2973": {
       "number": 2973,
-      "updatedAt": "2026-12-21T04:18:35Z",
+      "updatedAt": "2026-12-25T18:24:53Z",
       "merged": false,
       "author": {
         "login": "antfu",
@@ -48195,7 +48209,43 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "wufei-png",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "antfu",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2974": {
@@ -49460,6 +49510,42 @@
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3060": {
+      "number": 3060,
+      "updatedAt": "2026-12-26T12:05:47Z",
+      "merged": false,
+      "author": {
+        "login": "onlineopti",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3061": {
+      "number": 3061,
+      "updatedAt": "2026-12-26T14:51:53Z",
+      "merged": false,
+      "author": {
+        "login": "wycoding",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0
