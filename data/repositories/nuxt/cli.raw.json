@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T16:19:07.259Z",
+    "lastRunAt": "2026-12-26T19:38:36.002Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0xNVQxMzowNDoyOFrOSggPtw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13442,6 +13442,16 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "1754": {
+      "number": 1754,
+      "user": {
+        "login": "dargmuesli",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     }
   },
@@ -47547,7 +47557,7 @@
     },
     "1740": {
       "number": 1740,
-      "updatedAt": "2026-12-25T04:58:46Z",
+      "updatedAt": "2026-12-26T16:26:09Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -47772,6 +47782,53 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1754": {
+      "number": 1754,
+      "updatedAt": "2026-12-26T19:26:25Z",
+      "merged": false,
+      "author": {
+        "login": "dargmuesli",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dargmuesli",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dargmuesli",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "dargmuesli",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

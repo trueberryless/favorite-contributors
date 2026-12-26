@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T08:42:39.841Z",
+    "lastRunAt": "2026-12-26T19:34:59.467Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wMS0wOVQxODo1ODo1M1rOBdmpmA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -34168,6 +34168,34 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "6742": {
+      "number": 6742,
+      "user": {
+        "login": "thesimranjeet",
+        "type": "User"
+      }
+    },
+    "6743": {
+      "number": 6743,
+      "user": {
+        "login": "thesimranjeet",
+        "type": "User"
+      }
+    },
+    "6744": {
+      "number": 6744,
+      "user": {
+        "login": "estevecastells",
+        "type": "User"
+      }
+    },
+    "6745": {
+      "number": 6745,
+      "user": {
+        "login": "pop15106",
+        "type": "User"
       }
     }
   },
@@ -76168,7 +76196,7 @@
     },
     "6682": {
       "number": 6682,
-      "updatedAt": "2026-12-24T22:03:34Z",
+      "updatedAt": "2026-12-25T12:49:59Z",
       "merged": false,
       "author": {
         "login": "JimKnoxx",
@@ -76678,7 +76706,7 @@
     },
     "6700": {
       "number": 6700,
-      "updatedAt": "2026-12-18T20:02:52Z",
+      "updatedAt": "2026-12-26T07:27:30Z",
       "merged": false,
       "author": {
         "login": "Alind1007",
@@ -77429,7 +77457,7 @@
     },
     "6724": {
       "number": 6724,
-      "updatedAt": "2026-12-23T00:00:03Z",
+      "updatedAt": "2026-12-25T18:54:30Z",
       "merged": false,
       "author": {
         "login": "arnavsharma93",
@@ -77442,7 +77470,29 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "arnavsharma93",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "6726": {
@@ -77473,7 +77523,7 @@
     },
     "6727": {
       "number": 6727,
-      "updatedAt": "2026-12-23T23:23:43Z",
+      "updatedAt": "2026-12-25T09:38:59Z",
       "merged": false,
       "author": {
         "login": "greglum",
@@ -77816,6 +77866,76 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "6743": {
+      "number": 6743,
+      "updatedAt": "2026-12-25T15:04:04Z",
+      "merged": false,
+      "author": {
+        "login": "thesimranjeet",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "6744": {
+      "number": 6744,
+      "updatedAt": "2026-12-25T13:30:30Z",
+      "merged": false,
+      "author": {
+        "login": "estevecastells",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "6745": {
+      "number": 6745,
+      "updatedAt": "2026-12-26T11:52:56Z",
+      "merged": false,
+      "author": {
+        "login": "pop15106",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

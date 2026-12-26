@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T08:42:42.176Z",
+    "lastRunAt": "2026-12-26T19:35:02.004Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wOC0zMVQyMTozNzo0OFrOWUfnYQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2995,6 +2995,13 @@
       },
       "reactions": {
         "total_count": 1
+      }
+    },
+    "438": {
+      "number": 438,
+      "user": {
+        "login": "rafixbo",
+        "type": "User"
       }
     }
   },
@@ -11672,6 +11679,60 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "438": {
+      "number": 438,
+      "updatedAt": "2026-12-26T07:57:43Z",
+      "merged": false,
+      "author": {
+        "login": "rafixbo",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

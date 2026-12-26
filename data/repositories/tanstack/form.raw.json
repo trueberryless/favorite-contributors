@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T08:42:39.841Z",
+    "lastRunAt": "2026-12-26T19:34:59.470Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0xMi0xOVQwMTo1NjoxMFrOBd7kfg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -16359,6 +16359,27 @@
       "number": 2572,
       "user": {
         "login": "rukeshkhatri",
+        "type": "User"
+      }
+    },
+    "2573": {
+      "number": 2573,
+      "user": {
+        "login": "LeCarbonator",
+        "type": "User"
+      }
+    },
+    "2574": {
+      "number": 2574,
+      "user": {
+        "login": "mbogdanov",
+        "type": "User"
+      }
+    },
+    "2575": {
+      "number": 2575,
+      "user": {
+        "login": "MindOfqc",
         "type": "User"
       }
     }
@@ -47853,7 +47874,7 @@
     },
     "2469": {
       "number": 2469,
-      "updatedAt": "2026-12-08T22:35:37Z",
+      "updatedAt": "2026-12-26T00:21:58Z",
       "merged": false,
       "author": {
         "login": "henricop",
@@ -49152,7 +49173,7 @@
     },
     "2515": {
       "number": 2515,
-      "updatedAt": "2026-12-23T13:53:33Z",
+      "updatedAt": "2026-12-25T11:55:54Z",
       "merged": false,
       "author": {
         "login": "dfedoryshchev",
@@ -49822,7 +49843,7 @@
     },
     "2539": {
       "number": 2539,
-      "updatedAt": "2026-12-18T20:50:23Z",
+      "updatedAt": "2026-12-26T07:26:02Z",
       "merged": false,
       "author": {
         "login": "Alind1007",
@@ -50228,8 +50249,8 @@
     },
     "2547": {
       "number": 2547,
-      "updatedAt": "2026-12-24T13:24:56Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T15:24:29Z",
+      "merged": true,
       "author": {
         "login": "peaklabs-dev",
         "__typename": "User"
@@ -50381,7 +50402,7 @@
     },
     "2551": {
       "number": 2551,
-      "updatedAt": "2026-12-24T12:00:33Z",
+      "updatedAt": "2026-12-25T13:02:49Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -50920,7 +50941,7 @@
     },
     "2571": {
       "number": 2571,
-      "updatedAt": "2026-12-24T14:48:10Z",
+      "updatedAt": "2026-12-25T14:27:04Z",
       "merged": false,
       "author": {
         "login": "mbogdanov",
@@ -50952,6 +50973,76 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "2573": {
+      "number": 2573,
+      "updatedAt": "2026-12-25T12:59:48Z",
+      "merged": true,
+      "author": {
+        "login": "LeCarbonator",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2574": {
+      "number": 2574,
+      "updatedAt": "2026-12-26T02:27:40Z",
+      "merged": false,
+      "author": {
+        "login": "mbogdanov",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2575": {
+      "number": 2575,
+      "updatedAt": "2026-12-26T16:07:59Z",
+      "merged": false,
+      "author": {
+        "login": "MindOfqc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }

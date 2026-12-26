@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T16:18:59.701Z",
+    "lastRunAt": "2026-12-26T19:38:28.898Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wOC0yNlQxNjo0NzoxM1rOEoT8zA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13247,6 +13247,58 @@
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
+      }
+    },
+    "1919": {
+      "number": 1919,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1920": {
+      "number": 1920,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "1921": {
+      "number": 1921,
+      "user": {
+        "login": "ExEr7um",
+        "type": "User"
+      }
+    },
+    "1922": {
+      "number": 1922,
+      "user": {
+        "login": "ExEr7um",
+        "type": "User"
+      }
+    },
+    "1923": {
+      "number": 1923,
+      "user": {
+        "login": "yamachi4416",
+        "type": "User"
+      }
+    },
+    "1924": {
+      "number": 1924,
+      "user": {
+        "login": "yamachi4416",
+        "type": "User"
+      }
+    },
+    "1925": {
+      "number": 1925,
+      "user": {
+        "login": "yamachi4416",
+        "type": "User"
       }
     }
   },
@@ -43886,8 +43938,8 @@
     },
     "1911": {
       "number": 1911,
-      "updatedAt": "2026-12-25T00:45:07Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T17:20:35Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -43899,13 +43951,21 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1913": {
       "number": 1913,
-      "updatedAt": "2026-12-13T06:48:59Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T23:37:07Z",
+      "merged": true,
       "author": {
         "login": "yamachi4416",
         "__typename": "User"
@@ -43937,6 +43997,13 @@
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
             }
           }
         ]
@@ -43996,8 +44063,8 @@
     },
     "1917": {
       "number": 1917,
-      "updatedAt": "2026-12-23T16:48:54Z",
-      "merged": false,
+      "updatedAt": "2026-12-25T23:37:01Z",
+      "merged": true,
       "author": {
         "login": "yamachi4416",
         "__typename": "User"
@@ -44093,13 +44160,20 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "1918": {
       "number": 1918,
-      "updatedAt": "2026-12-22T09:40:02Z",
+      "updatedAt": "2026-12-25T17:04:49Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -44113,6 +44187,173 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1919": {
+      "number": 1919,
+      "updatedAt": "2026-12-25T22:45:32Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "yamachi4416",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1920": {
+      "number": 1920,
+      "updatedAt": "2026-12-25T22:45:46Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1922": {
+      "number": 1922,
+      "updatedAt": "2026-12-25T22:27:51Z",
+      "merged": false,
+      "author": {
+        "login": "ExEr7um",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ExEr7um",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1923": {
+      "number": 1923,
+      "updatedAt": "2026-12-26T02:46:41Z",
+      "merged": false,
+      "author": {
+        "login": "yamachi4416",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1924": {
+      "number": 1924,
+      "updatedAt": "2026-12-26T02:48:39Z",
+      "merged": false,
+      "author": {
+        "login": "yamachi4416",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1925": {
+      "number": 1925,
+      "updatedAt": "2026-12-26T07:33:51Z",
+      "merged": false,
+      "author": {
+        "login": "yamachi4416",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yamachi4416",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
