@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-26T01:33:29.442Z",
+    "lastRunAt": "2026-12-27T02:48:24.146Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0xMC0zMVQwMDozODowOVrOQdgQRQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -627,6 +627,13 @@
       "number": 87,
       "user": {
         "login": "renovate[bot]",
+        "type": "Bot"
+      }
+    },
+    "88": {
+      "number": 88,
+      "user": {
+        "login": "github-actions[bot]",
         "type": "Bot"
       }
     }
@@ -2059,6 +2066,24 @@
       "merged": false,
       "author": {
         "login": "renovate",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "88": {
+      "number": 88,
+      "updatedAt": "2026-12-26T04:51:14Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
         "__typename": "Bot"
       },
       "closingIssuesReferences": {

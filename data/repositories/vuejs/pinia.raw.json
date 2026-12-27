@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-25T21:30:32.554Z",
+    "lastRunAt": "2026-12-27T02:45:33.896Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMS0yMFQwNTowNzoxNVrOFHNjDQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -14420,6 +14420,13 @@
       "number": 3269,
       "user": {
         "login": "DaniilPak",
+        "type": "User"
+      }
+    },
+    "3270": {
+      "number": 3270,
+      "user": {
+        "login": "wycoding",
         "type": "User"
       }
     }
@@ -39701,7 +39708,7 @@
     },
     "3202": {
       "number": 3202,
-      "updatedAt": "2026-11-08T16:26:51Z",
+      "updatedAt": "2026-12-27T00:23:43Z",
       "merged": false,
       "author": {
         "login": "mkantautas",
@@ -41148,7 +41155,7 @@
     },
     "3264": {
       "number": 3264,
-      "updatedAt": "2026-12-22T15:00:20Z",
+      "updatedAt": "2026-12-26T22:26:12Z",
       "merged": false,
       "author": {
         "login": "mbaizhakyp",
@@ -41249,7 +41256,7 @@
     },
     "3268": {
       "number": 3268,
-      "updatedAt": "2026-12-24T18:29:38Z",
+      "updatedAt": "2026-12-26T20:18:26Z",
       "merged": false,
       "author": {
         "login": "Aruill",
@@ -41267,8 +41274,8 @@
     },
     "3269": {
       "number": 3269,
-      "updatedAt": "2026-12-24T19:16:47Z",
-      "merged": false,
+      "updatedAt": "2026-12-26T20:05:10Z",
+      "merged": true,
       "author": {
         "login": "DaniilPak",
         "__typename": "User"
@@ -41280,7 +41287,48 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "posva",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3270": {
+      "number": 3270,
+      "updatedAt": "2026-12-26T20:01:37Z",
+      "merged": true,
+      "author": {
+        "login": "wycoding",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "posva",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
