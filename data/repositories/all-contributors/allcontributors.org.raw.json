@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-26T01:36:11.379Z",
+    "lastRunAt": "2026-12-27T09:55:47.110Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wMi0yOFQxNTo0NDo1NlrOA6KG0Q==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -8686,6 +8686,13 @@
       "user": {
         "login": "renovate[bot]",
         "type": "Bot"
+      }
+    },
+    "1362": {
+      "number": 1362,
+      "user": {
+        "login": "lwasser",
+        "type": "User"
       }
     }
   },
@@ -32014,6 +32021,39 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1362": {
+      "number": 1362,
+      "updatedAt": "2026-12-27T00:01:23Z",
+      "merged": false,
+      "author": {
+        "login": "lwasser",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "lwasser",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "lwasser",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
