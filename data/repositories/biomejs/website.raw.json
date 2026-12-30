@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-29T02:51:05.604Z",
+    "lastRunAt": "2026-12-30T21:12:44.783Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNC0wOFQxOTozOToyMlrObAzomw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -34243,6 +34243,58 @@
       "number": 4884,
       "user": {
         "login": "noritaka1166",
+        "type": "User"
+      }
+    },
+    "4885": {
+      "number": 4885,
+      "user": {
+        "login": "noritaka1166",
+        "type": "User"
+      }
+    },
+    "4886": {
+      "number": 4886,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "4887": {
+      "number": 4887,
+      "user": {
+        "login": "injust",
+        "type": "User"
+      }
+    },
+    "4888": {
+      "number": 4888,
+      "user": {
+        "login": "ematipico",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "4889": {
+      "number": 4889,
+      "user": {
+        "login": "yanthomasdev",
+        "type": "User"
+      }
+    },
+    "4890": {
+      "number": 4890,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "4891": {
+      "number": 4891,
+      "user": {
+        "login": "dyc3",
         "type": "User"
       }
     }
@@ -130998,8 +131050,8 @@
     },
     "4862": {
       "number": 4862,
-      "updatedAt": "2026-12-23T06:51:22Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T07:35:05Z",
+      "merged": true,
       "author": {
         "login": "yanthomasdev",
         "__typename": "User"
@@ -131025,14 +131077,28 @@
               "login": "ematipico",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yanthomasdev",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yanthomasdev",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "4863": {
       "number": 4863,
-      "updatedAt": "2026-12-18T21:42:25Z",
-      "merged": false,
+      "updatedAt": "2026-12-29T09:36:27Z",
+      "merged": true,
       "author": {
         "login": "yanthomasdev",
         "__typename": "User"
@@ -131388,8 +131454,8 @@
     },
     "4880": {
       "number": 4880,
-      "updatedAt": "2026-12-28T00:19:06Z",
-      "merged": false,
+      "updatedAt": "2026-12-29T15:55:49Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -131406,8 +131472,8 @@
     },
     "4881": {
       "number": 4881,
-      "updatedAt": "2026-12-28T00:21:14Z",
-      "merged": false,
+      "updatedAt": "2026-12-29T15:56:00Z",
+      "merged": true,
       "author": {
         "login": "renovate",
         "__typename": "Bot"
@@ -131424,7 +131490,7 @@
     },
     "4882": {
       "number": 4882,
-      "updatedAt": "2026-12-28T06:13:24Z",
+      "updatedAt": "2026-12-30T11:59:35Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -131442,7 +131508,7 @@
     },
     "4883": {
       "number": 4883,
-      "updatedAt": "2026-12-28T06:13:21Z",
+      "updatedAt": "2026-12-29T15:59:07Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -131460,8 +131526,8 @@
     },
     "4884": {
       "number": 4884,
-      "updatedAt": "2026-12-28T15:38:23Z",
-      "merged": false,
+      "updatedAt": "2026-12-29T16:24:47Z",
+      "merged": true,
       "author": {
         "login": "noritaka1166",
         "__typename": "User"
@@ -131474,6 +131540,146 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "4885": {
+      "number": 4885,
+      "updatedAt": "2026-12-29T13:06:37Z",
+      "merged": true,
+      "author": {
+        "login": "noritaka1166",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4886": {
+      "number": 4886,
+      "updatedAt": "2026-12-29T06:12:57Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4888": {
+      "number": 4888,
+      "updatedAt": "2026-12-29T16:02:25Z",
+      "merged": false,
+      "author": {
+        "login": "ematipico",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "4889": {
+      "number": 4889,
+      "updatedAt": "2026-12-30T12:03:02Z",
+      "merged": true,
+      "author": {
+        "login": "yanthomasdev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "4890": {
+      "number": 4890,
+      "updatedAt": "2026-12-30T00:16:48Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "4891": {
+      "number": 4891,
+      "updatedAt": "2026-12-30T14:09:55Z",
+      "merged": true,
+      "author": {
+        "login": "dyc3",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "ematipico",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }
