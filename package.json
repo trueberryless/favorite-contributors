@@ -1,0 +1,48 @@
+{
+  "name": "favorite-contributors",
+  "version": "0.0.1",
+  "private": true,
+  "homepage": "https://favorite-contributors.netlify.app/",
+  "bugs": {
+    "url": "https://github.com/trueberryless/favorite-contributors/issues"
+  },
+  "license": "MIT",
+  "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trueberryless/favorite-contributors.git"
+  },
+  "type": "module",
+  "scripts": {
+    "aggregation": "node --env-file-if-exists=.env scripts/aggregation.ts",
+    "astro": "astro",
+    "build": "astro build",
+    "check": "vp check",
+    "contributions": "node --env-file-if-exists=.env scripts/contributions.ts",
+    "dev": "astro dev",
+    "exclusions": "node --env-file-if-exists=.env scripts/exclusions.ts",
+    "format": "vp fmt",
+    "lint": "vp lint",
+    "preparation": "node --env-file-if-exists=.env scripts/preparation.ts",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@octokit/core": "^7.0.7",
+    "@octokit/plugin-paginate-graphql": "^6.0.0",
+    "@octokit/plugin-paginate-rest": "^15.0.0",
+    "@octokit/plugin-retry": "^8.1.1",
+    "astro": "^7.2.2",
+    "octokit": "^5.0.5",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@voidzero-dev/vite-plus-core": "0.2.9",
+    "typescript": "^7.0.2",
+    "vite-plus": "0.2.9"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "packageManager": "pnpm@12.30.1"
+}
