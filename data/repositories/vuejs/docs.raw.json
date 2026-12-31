@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T07:01:43.456Z",
+    "lastRunAt": "2026-12-31T17:10:23.614Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wMS0zMVQwNDo0OTo1N1rOFfl_PQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -24527,6 +24527,27 @@
       "number": 3537,
       "user": {
         "login": "Bynlk",
+        "type": "User"
+      }
+    },
+    "3538": {
+      "number": 3538,
+      "user": {
+        "login": "JETSlN",
+        "type": "User"
+      }
+    },
+    "3539": {
+      "number": 3539,
+      "user": {
+        "login": "poyrazavsever",
+        "type": "User"
+      }
+    },
+    "3540": {
+      "number": 3540,
+      "user": {
+        "login": "poyrazavsever",
         "type": "User"
       }
     }
@@ -86966,7 +86987,7 @@
     },
     "3485": {
       "number": 3485,
-      "updatedAt": "2026-11-16T15:49:16Z",
+      "updatedAt": "2026-12-31T15:46:52Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -87662,8 +87683,8 @@
     },
     "3524": {
       "number": 3524,
-      "updatedAt": "2026-12-21T19:23:11Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T15:45:52Z",
+      "merged": true,
       "author": {
         "login": "dependabot",
         "__typename": "Bot"
@@ -87824,7 +87845,7 @@
     },
     "3533": {
       "number": 3533,
-      "updatedAt": "2026-12-29T11:51:28Z",
+      "updatedAt": "2026-12-31T15:49:24Z",
       "merged": false,
       "author": {
         "login": "CHMU8",
@@ -87837,7 +87858,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ShashankS1011",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "3534": {
@@ -87878,8 +87907,8 @@
     },
     "3536": {
       "number": 3536,
-      "updatedAt": "2026-12-29T19:11:11Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T15:41:49Z",
+      "merged": true,
       "author": {
         "login": "bdprk",
         "__typename": "User"
@@ -87896,7 +87925,7 @@
     },
     "3537": {
       "number": 3537,
-      "updatedAt": "2026-12-29T20:33:15Z",
+      "updatedAt": "2026-12-31T17:02:27Z",
       "merged": false,
       "author": {
         "login": "Bynlk",
@@ -87904,6 +87933,90 @@
       },
       "closingIssuesReferences": {
         "totalCount": 2
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "ShashankS1011",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3538": {
+      "number": 3538,
+      "updatedAt": "2026-12-31T15:40:16Z",
+      "merged": true,
+      "author": {
+        "login": "JETSlN",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3539": {
+      "number": 3539,
+      "updatedAt": "2026-12-31T15:37:56Z",
+      "merged": false,
+      "author": {
+        "login": "poyrazavsever",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "brc-dd",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "brc-dd",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "brc-dd",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3540": {
+      "number": 3540,
+      "updatedAt": "2026-12-31T15:27:22Z",
+      "merged": true,
+      "author": {
+        "login": "poyrazavsever",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0

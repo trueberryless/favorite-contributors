@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:14:30.089Z",
+    "lastRunAt": "2026-12-31T17:07:49.231Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0wMy0xOVQyMzoyNjowM1rOI5EfKQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -10667,6 +10667,13 @@
       "number": 1489,
       "user": {
         "login": "tonycoder-hub",
+        "type": "User"
+      }
+    },
+    "1490": {
+      "number": 1490,
+      "user": {
+        "login": "rubas",
         "type": "User"
       }
     }
@@ -41583,6 +41590,39 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "1490": {
+      "number": 1490,
+      "updatedAt": "2026-12-30T10:06:17Z",
+      "merged": false,
+      "author": {
+        "login": "rubas",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "rubas",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

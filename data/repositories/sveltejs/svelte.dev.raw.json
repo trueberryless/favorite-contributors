@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:14:33.329Z",
+    "lastRunAt": "2026-12-31T17:07:52.698Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNi0xMFQxODowNzozNlrOcf8RgA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17881,6 +17881,13 @@
       "user": {
         "login": "Maestrowww",
         "type": "User"
+      }
+    },
+    "2505": {
+      "number": 2505,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -62665,7 +62672,7 @@
     },
     "2367": {
       "number": 2367,
-      "updatedAt": "2026-12-21T13:54:04Z",
+      "updatedAt": "2026-12-30T17:43:58Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -62678,13 +62685,35 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2368": {
       "number": 2368,
-      "updatedAt": "2026-12-21T13:53:56Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T23:09:06Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -62696,7 +62725,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2369": {
@@ -64524,8 +64561,8 @@
     },
     "2452": {
       "number": 2452,
-      "updatedAt": "2026-12-21T13:50:09Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T23:07:28Z",
+      "merged": true,
       "author": {
         "login": "teemingc",
         "__typename": "User"
@@ -64537,7 +64574,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2453": {
@@ -65430,7 +65475,7 @@
     },
     "2490": {
       "number": 2490,
-      "updatedAt": "2026-12-29T22:52:44Z",
+      "updatedAt": "2026-12-31T11:01:51Z",
       "merged": false,
       "author": {
         "login": "github-actions",
@@ -65544,7 +65589,7 @@
     },
     "2496": {
       "number": 2496,
-      "updatedAt": "2026-12-23T20:10:12Z",
+      "updatedAt": "2026-12-31T10:55:35Z",
       "merged": false,
       "author": {
         "login": "teemingc",
@@ -65620,14 +65665,49 @@
               "login": "teemingc",
               "__typename": "User"
             }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
           }
         ]
       }
     },
     "2497": {
       "number": 2497,
-      "updatedAt": "2026-12-29T23:26:26Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T09:46:15Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -65639,7 +65719,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2499": {
@@ -65670,7 +65758,7 @@
     },
     "2500": {
       "number": 2500,
-      "updatedAt": "2026-12-29T09:43:30Z",
+      "updatedAt": "2026-12-31T09:41:43Z",
       "merged": false,
       "author": {
         "login": "DreaminDani",
@@ -65760,6 +65848,62 @@
               "login": "teemingc",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
           }
         ]
       }
@@ -65818,7 +65962,7 @@
     },
     "2504": {
       "number": 2504,
-      "updatedAt": "2026-12-29T22:39:38Z",
+      "updatedAt": "2026-12-30T03:52:04Z",
       "merged": false,
       "author": {
         "login": "Maestrowww",
@@ -65834,6 +65978,32 @@
         "nodes": [
           {
             "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2505": {
+      "number": 2505,
+      "updatedAt": "2026-12-31T09:51:12Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
             "author": {
               "login": "sveltebot-app",
               "__typename": "Bot"

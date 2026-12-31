@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:14:33.351Z",
+    "lastRunAt": "2026-12-31T17:07:53.002Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0xNVQyMTo0MToxNlrOeINC8g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -11910,6 +11910,20 @@
       "number": 1634,
       "user": {
         "login": "DzemilM",
+        "type": "User"
+      }
+    },
+    "1635": {
+      "number": 1635,
+      "user": {
+        "login": "h-gunasekara",
+        "type": "User"
+      }
+    },
+    "1636": {
+      "number": 1636,
+      "user": {
+        "login": "teemingc",
         "type": "User"
       }
     }
@@ -46223,8 +46237,8 @@
     },
     "1614": {
       "number": 1614,
-      "updatedAt": "2026-12-29T08:43:07Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T09:43:01Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -46236,7 +46250,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "teemingc",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1615": {
@@ -46567,7 +46589,7 @@
     },
     "1632": {
       "number": 1632,
-      "updatedAt": "2026-12-29T19:01:23Z",
+      "updatedAt": "2026-12-30T04:01:29Z",
       "merged": false,
       "author": {
         "login": "sacrosanctic",
@@ -46600,10 +46622,69 @@
     },
     "1634": {
       "number": 1634,
-      "updatedAt": "2026-12-29T21:31:09Z",
+      "updatedAt": "2026-12-30T18:45:41Z",
       "merged": false,
       "author": {
         "login": "DzemilM",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1635": {
+      "number": 1635,
+      "updatedAt": "2026-12-30T14:24:55Z",
+      "merged": false,
+      "author": {
+        "login": "h-gunasekara",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sacrosanctic",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1636": {
+      "number": 1636,
+      "updatedAt": "2026-12-31T09:27:14Z",
+      "merged": true,
+      "author": {
+        "login": "teemingc",
         "__typename": "User"
       },
       "closingIssuesReferences": {

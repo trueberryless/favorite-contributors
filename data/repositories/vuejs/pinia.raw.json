@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T07:01:43.391Z",
+    "lastRunAt": "2026-12-31T17:10:23.286Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0xMS0yMFQwNTowNzoxNVrOFHNjDQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -14469,6 +14469,20 @@
       "number": 3276,
       "user": {
         "login": "wycoding",
+        "type": "User"
+      }
+    },
+    "3277": {
+      "number": 3277,
+      "user": {
+        "login": "ynaamane",
+        "type": "User"
+      }
+    },
+    "3278": {
+      "number": 3278,
+      "user": {
+        "login": "orxanmammadov",
         "type": "User"
       }
     }
@@ -41508,6 +41522,50 @@
             "author": {
               "login": "posva",
               "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3277": {
+      "number": 3277,
+      "updatedAt": "2026-12-30T07:15:48Z",
+      "merged": false,
+      "author": {
+        "login": "ynaamane",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3278": {
+      "number": 3278,
+      "updatedAt": "2026-12-30T22:22:12Z",
+      "merged": false,
+      "author": {
+        "login": "orxanmammadov",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
             }
           }
         ]

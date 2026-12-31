@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T07:00:36.094Z",
+    "lastRunAt": "2026-12-31T17:09:21.685Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNC0xOVQwNDo0Mjo0NVrONl6pkw==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -13231,8 +13231,8 @@
     },
     "854": {
       "number": 854,
-      "updatedAt": "2026-12-28T17:29:23Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T12:37:22Z",
+      "merged": true,
       "author": {
         "login": "monlex13",
         "__typename": "User"
@@ -13244,7 +13244,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sheremet-va",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T07:00:36.094Z",
+    "lastRunAt": "2026-12-31T17:09:21.685Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wNC0wMlQxOTo0NjoxMVrOMIduEg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7578,6 +7578,41 @@
       "number": 1026,
       "user": {
         "login": "haydenbleasel",
+        "type": "User"
+      }
+    },
+    "1027": {
+      "number": 1027,
+      "user": {
+        "login": "ChinmayShringi",
+        "type": "User"
+      }
+    },
+    "1028": {
+      "number": 1028,
+      "user": {
+        "login": "lagom777",
+        "type": "User"
+      }
+    },
+    "1029": {
+      "number": 1029,
+      "user": {
+        "login": "koding88",
+        "type": "User"
+      }
+    },
+    "1030": {
+      "number": 1030,
+      "user": {
+        "login": "himavanthkar",
+        "type": "User"
+      }
+    },
+    "1031": {
+      "number": 1031,
+      "user": {
+        "login": "himavanthkar",
         "type": "User"
       }
     }
@@ -21992,7 +22027,7 @@
     },
     "1010": {
       "number": 1010,
-      "updatedAt": "2026-12-24T08:48:14Z",
+      "updatedAt": "2026-12-30T12:41:23Z",
       "merged": false,
       "author": {
         "login": "Kelpy2004",
@@ -22216,10 +22251,108 @@
     },
     "1023": {
       "number": 1023,
-      "updatedAt": "2026-12-29T09:12:34Z",
+      "updatedAt": "2026-12-30T19:40:59Z",
       "merged": false,
       "author": {
         "login": "EZA2405",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1027": {
+      "number": 1027,
+      "updatedAt": "2026-12-30T10:15:59Z",
+      "merged": false,
+      "author": {
+        "login": "ChinmayShringi",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1028": {
+      "number": 1028,
+      "updatedAt": "2026-12-30T10:16:26Z",
+      "merged": false,
+      "author": {
+        "login": "lagom777",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1029": {
+      "number": 1029,
+      "updatedAt": "2026-12-30T14:32:32Z",
+      "merged": false,
+      "author": {
+        "login": "koding88",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1030": {
+      "number": 1030,
+      "updatedAt": "2026-12-31T04:11:34Z",
+      "merged": false,
+      "author": {
+        "login": "himavanthkar",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1031": {
+      "number": 1031,
+      "updatedAt": "2026-12-31T05:04:26Z",
+      "merged": false,
+      "author": {
+        "login": "himavanthkar",
         "__typename": "User"
       },
       "closingIssuesReferences": {

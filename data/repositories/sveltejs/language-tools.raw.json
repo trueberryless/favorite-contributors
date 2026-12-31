@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:14:29.153Z",
+    "lastRunAt": "2026-12-31T17:07:48.357Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wMy0xNVQyMjowMzo1OFrOFyz7vQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -21653,7 +21653,7 @@
         "type": "User"
       },
       "reactions": {
-        "total_count": 9
+        "total_count": 10
       }
     },
     "2895": {
@@ -25180,6 +25180,20 @@
       "number": 3384,
       "user": {
         "login": "benz16107",
+        "type": "User"
+      }
+    },
+    "3385": {
+      "number": 3385,
+      "user": {
+        "login": "AmanSreejesh",
+        "type": "User"
+      }
+    },
+    "3386": {
+      "number": 3386,
+      "user": {
+        "login": "tot19",
         "type": "User"
       }
     }
@@ -61666,6 +61680,58 @@
             "author": {
               "login": "benz16107",
               "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3385": {
+      "number": 3385,
+      "updatedAt": "2026-12-31T07:37:45Z",
+      "merged": false,
+      "author": {
+        "login": "AmanSreejesh",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 2
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3386": {
+      "number": 3386,
+      "updatedAt": "2026-12-30T23:39:14Z",
+      "merged": false,
+      "author": {
+        "login": "tot19",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
             }
           }
         ]
