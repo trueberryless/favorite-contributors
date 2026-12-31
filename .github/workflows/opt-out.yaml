@@ -23,11 +23,19 @@ jobs:
 
       - name: Add username hash to exclusion list
         env:
+          EXCLUSION_SECRET: ${{ secrets.EXCLUSION_SECRET }}
           USERNAME: ${{ github.event.issue.user.login }}
         run: |
+          if [ -z "$EXCLUSION_SECRET" ]; then
+            echo "::error::The EXCLUSION_SECRET repository secret is not set."
+            exit 1
+          fi
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          hash=$(printf '%s' "${USERNAME,,}" | sha256sum | cut -d ' ' -f 1)
+          hash=$(node -e 'const { createHmac } = require("node:crypto")
+          const hmac = createHmac("sha256", process.env.EXCLUSION_SECRET)
+          process.stdout.write(hmac.update(process.env.USERNAME.toLowerCase()).digest("hex"))')
 
           for attempt in 1 2 3 4 5; do
             git fetch --depth 1 origin main

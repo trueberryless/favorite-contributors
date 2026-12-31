@@ -1,4 +1,4 @@
-import { createHash } from "node:crypto";
+import { createHmac } from "node:crypto";
 import { readFile, writeFile, readdir, unlink } from "node:fs/promises";
 import { resolve, join } from "node:path";
 import pc from "picocolors";
@@ -18,15 +18,15 @@ const writeJson = async <T>(filePath: string, data: T): Promise<void> => {
   await writeFile(filePath, `${JSON.stringify(data, null, 2)}\n`, "utf-8");
 };
 
-const hashUsername = (username: string): string =>
-  createHash("sha256").update(username.toLowerCase()).digest("hex");
+const hashUsername = (username: string, secret: string): string =>
+  createHmac("sha256", secret).update(username.toLowerCase()).digest("hex");
 
-const createExclusionCheck = (hashes: Set<string>) => {
+const createExclusionCheck = (hashes: Set<string>, secret: string) => {
   const cache = new Map<string, boolean>();
   return (username: string): boolean => {
     let isExcluded = cache.get(username);
     if (isExcluded === undefined) {
-      isExcluded = hashes.has(hashUsername(username));
+      isExcluded = hashes.has(hashUsername(username, secret));
       cache.set(username, isExcluded);
     }
     return isExcluded;
@@ -71,7 +71,11 @@ const main = async (): Promise<void> => {
     return;
   }
 
-  const isExcluded = createExclusionCheck(hashes);
+  // Failing here stops the pipeline before it commits data of excluded users.
+  const secret = process.env.EXCLUSION_SECRET;
+  if (!secret) throw new Error("`EXCLUSION_SECRET` is not set, so excluded users cannot be found.");
+
+  const isExcluded = createExclusionCheck(hashes, secret);
   let updatedFiles = 0;
 
   const updateJson = async <T>(filePath: string, update: (data: T) => boolean): Promise<void> => {

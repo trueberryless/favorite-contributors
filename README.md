@@ -22,7 +22,7 @@ All data is collected from public repositories through the GitHub API: merged pu
 
 If you don't want your GitHub account to appear in this project, [open an opt-out request](https://github.com/trueberryless/favorite-contributors/issues/new?template=opt-out.yml). Requests can only be made for the account that opens the issue.
 
-A workflow then adds a SHA-256 hash of your lowercased username to [`data/excluded-users.json`](./data/excluded-users.json), so your username itself is never listed. The next data sync removes your profile and stats, anonymizes your activity in the cached raw data, and keeps your account out of all future syncs. Other contributors keep the review credit they earned on your pull requests.
+A workflow then adds a keyed hash (HMAC-SHA-256 with a private key) of your lowercased username to [`data/excluded-users.json`](./data/excluded-users.json), so your username itself is never listed. The next data sync removes your profile and stats, anonymizes your activity in the cached raw data, and keeps your account out of all future syncs. Other contributors keep the review credit they earned on your pull requests.
 
 ### History
 

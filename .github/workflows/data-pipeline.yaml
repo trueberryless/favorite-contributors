@@ -101,6 +101,8 @@ jobs:
 
       - name: Apply Exclusions
         run: vp run exclusions
+        env:
+          EXCLUSION_SECRET: ${{ secrets.EXCLUSION_SECRET }}
 
       - name: Run Contributions Aggregation
         run: vp run contributions
