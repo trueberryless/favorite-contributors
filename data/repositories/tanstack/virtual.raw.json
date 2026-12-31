@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-29T18:35:42.358Z",
+    "lastRunAt": "2026-12-31T01:54:27.848Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMC0wOS0xNFQyMjo0NToyN1rOHQP4rg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -9507,6 +9507,90 @@
       "number": 1517,
       "user": {
         "login": "Vkladg",
+        "type": "User"
+      }
+    },
+    "1519": {
+      "number": 1519,
+      "user": {
+        "login": "MohitDesabathina",
+        "type": "User"
+      }
+    },
+    "1520": {
+      "number": 1520,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "1521": {
+      "number": 1521,
+      "user": {
+        "login": "Vkladg",
+        "type": "User"
+      }
+    },
+    "1522": {
+      "number": 1522,
+      "user": {
+        "login": "MindOfqc",
+        "type": "User"
+      }
+    },
+    "1523": {
+      "number": 1523,
+      "user": {
+        "login": "piecyk",
+        "type": "User"
+      }
+    },
+    "1524": {
+      "number": 1524,
+      "user": {
+        "login": "PohTeyToe",
+        "type": "User"
+      }
+    },
+    "1525": {
+      "number": 1525,
+      "user": {
+        "login": "Vkladg",
+        "type": "User"
+      }
+    },
+    "1526": {
+      "number": 1526,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "1527": {
+      "number": 1527,
+      "user": {
+        "login": "PohTeyToe",
+        "type": "User"
+      }
+    },
+    "1528": {
+      "number": 1528,
+      "user": {
+        "login": "greglum",
+        "type": "User"
+      }
+    },
+    "1529": {
+      "number": 1529,
+      "user": {
+        "login": "greglum",
+        "type": "User"
+      }
+    },
+    "1530": {
+      "number": 1530,
+      "user": {
+        "login": "greglum",
         "type": "User"
       }
     }
@@ -30129,8 +30213,8 @@
     },
     "1499": {
       "number": 1499,
-      "updatedAt": "2026-12-23T14:25:31Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T12:13:58Z",
+      "merged": true,
       "author": {
         "login": "ZadhidPowell",
         "__typename": "User"
@@ -30147,6 +30231,13 @@
             "state": "APPROVED",
             "author": {
               "login": "piecyk",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "LeCarbonator",
               "__typename": "User"
             }
           }
@@ -30298,8 +30389,8 @@
     },
     "1503": {
       "number": 1503,
-      "updatedAt": "2026-12-23T02:24:35Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T12:11:31Z",
+      "merged": true,
       "author": {
         "login": "greglum",
         "__typename": "User"
@@ -30311,7 +30402,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1504": {
@@ -30393,8 +30492,8 @@
     },
     "1508": {
       "number": 1508,
-      "updatedAt": "2026-12-28T00:18:38Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T18:56:30Z",
+      "merged": true,
       "author": {
         "login": "greglum",
         "__typename": "User"
@@ -30406,7 +30505,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "1509": {
@@ -30437,7 +30544,7 @@
     },
     "1510": {
       "number": 1510,
-      "updatedAt": "2026-12-28T14:51:16Z",
+      "updatedAt": "2026-12-30T12:04:49Z",
       "merged": false,
       "author": {
         "login": "PohTeyToe",
@@ -30489,7 +30596,7 @@
     },
     "1513": {
       "number": 1513,
-      "updatedAt": "2026-12-28T20:28:54Z",
+      "updatedAt": "2026-12-30T18:52:18Z",
       "merged": false,
       "author": {
         "login": "BlazeGlitchz2",
@@ -30516,13 +30623,41 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "1514": {
       "number": 1514,
-      "updatedAt": "2026-12-29T16:12:49Z",
+      "updatedAt": "2026-12-30T23:51:15Z",
       "merged": false,
       "author": {
         "login": "yorhagengyue",
@@ -30549,14 +30684,28 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
           }
         ]
       }
     },
     "1515": {
       "number": 1515,
-      "updatedAt": "2026-12-29T04:09:44Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T18:50:50Z",
+      "merged": true,
       "author": {
         "login": "greglum",
         "__typename": "User"
@@ -30575,13 +30724,368 @@
               "login": "coderabbitai",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
           }
         ]
       }
     },
     "1516": {
       "number": 1516,
-      "updatedAt": "2026-12-29T04:30:55Z",
+      "updatedAt": "2026-12-30T21:33:30Z",
+      "merged": false,
+      "author": {
+        "login": "greglum",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1517": {
+      "number": 1517,
+      "updatedAt": "2026-12-30T06:18:36Z",
+      "merged": true,
+      "author": {
+        "login": "Vkladg",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1519": {
+      "number": 1519,
+      "updatedAt": "2026-12-30T06:11:36Z",
+      "merged": true,
+      "author": {
+        "login": "MohitDesabathina",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1520": {
+      "number": 1520,
+      "updatedAt": "2026-12-30T12:33:56Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1521": {
+      "number": 1521,
+      "updatedAt": "2026-12-30T18:53:48Z",
+      "merged": false,
+      "author": {
+        "login": "Vkladg",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Vkladg",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1522": {
+      "number": 1522,
+      "updatedAt": "2026-12-30T15:00:14Z",
+      "merged": false,
+      "author": {
+        "login": "MindOfqc",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "MindOfqc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "MindOfqc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "MindOfqc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "MindOfqc",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "MindOfqc",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1524": {
+      "number": 1524,
+      "updatedAt": "2026-12-30T18:55:21Z",
+      "merged": true,
+      "author": {
+        "login": "PohTeyToe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "1525": {
+      "number": 1525,
+      "updatedAt": "2026-12-30T21:55:41Z",
+      "merged": false,
+      "author": {
+        "login": "Vkladg",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "piecyk",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1526": {
+      "number": 1526,
+      "updatedAt": "2026-12-30T19:01:29Z",
+      "merged": false,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1527": {
+      "number": 1527,
+      "updatedAt": "2026-12-30T19:02:52Z",
+      "merged": false,
+      "author": {
+        "login": "PohTeyToe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1528": {
+      "number": 1528,
+      "updatedAt": "2026-12-30T19:53:32Z",
       "merged": false,
       "author": {
         "login": "greglum",
@@ -30597,12 +31101,30 @@
         "nodes": []
       }
     },
-    "1517": {
-      "number": 1517,
-      "updatedAt": "2026-12-29T12:57:18Z",
+    "1529": {
+      "number": 1529,
+      "updatedAt": "2026-12-30T22:41:42Z",
       "merged": false,
       "author": {
-        "login": "Vkladg",
+        "login": "greglum",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1530": {
+      "number": 1530,
+      "updatedAt": "2026-12-30T21:44:54Z",
+      "merged": false,
+      "author": {
+        "login": "greglum",
         "__typename": "User"
       },
       "closingIssuesReferences": {

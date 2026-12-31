@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-29T10:33:22.785Z",
+    "lastRunAt": "2026-12-31T01:51:42.724Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0xMi0wMVQwNzo0MDoxNlrPAAAAAUyrE9k=",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -3061,6 +3061,16 @@
       "user": {
         "login": "Boshen",
         "type": "User"
+      }
+    },
+    "438": {
+      "number": 438,
+      "user": {
+        "login": "Boshen",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     }
   },
@@ -12681,7 +12691,7 @@
     },
     "437": {
       "number": 437,
-      "updatedAt": "2026-12-29T01:51:22Z",
+      "updatedAt": "2026-12-30T15:01:25Z",
       "merged": true,
       "author": {
         "login": "Boshen",
@@ -12743,8 +12753,40 @@
               "login": "chatgpt-codex-connector",
               "__typename": "Bot"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Boshen",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "Boshen",
+              "__typename": "User"
+            }
           }
         ]
+      }
+    },
+    "438": {
+      "number": 438,
+      "updatedAt": "2026-12-30T15:04:28Z",
+      "merged": true,
+      "author": {
+        "login": "Boshen",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

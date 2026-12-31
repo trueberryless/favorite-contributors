@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-29T18:35:46.851Z",
+    "lastRunAt": "2026-12-31T01:54:32.069Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNC0yMVQwMDo1NDoxOFrO1CVDJQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1433,6 +1433,9 @@
       "user": {
         "login": "cr101",
         "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
       }
     },
     "197": {
@@ -1809,6 +1812,79 @@
     },
     "248": {
       "number": 248,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "249": {
+      "number": 249,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "250": {
+      "number": 250,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "251": {
+      "number": 251,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "252": {
+      "number": 252,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "253": {
+      "number": 253,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "254": {
+      "number": 254,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "255": {
+      "number": 255,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "256": {
+      "number": 256,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "257": {
+      "number": 257,
+      "user": {
+        "login": "tannerlinsley",
+        "type": "User"
+      }
+    },
+    "258": {
+      "number": 258,
       "user": {
         "login": "tannerlinsley",
         "type": "User"
@@ -3797,7 +3873,7 @@
     },
     "110": {
       "number": 110,
-      "updatedAt": "2026-11-04T01:51:35Z",
+      "updatedAt": "2026-12-31T01:29:07Z",
       "merged": false,
       "author": {
         "login": "BleedingDev",
@@ -3811,6 +3887,13 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
           {
             "state": "COMMENTED",
             "author": {
@@ -5234,8 +5317,8 @@
     },
     "213": {
       "number": 213,
-      "updatedAt": "2026-12-25T22:36:32Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T05:08:02Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -5787,8 +5870,8 @@
     },
     "234": {
       "number": 234,
-      "updatedAt": "2026-12-26T13:57:24Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T10:08:22Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -5857,8 +5940,8 @@
     },
     "237": {
       "number": 237,
-      "updatedAt": "2026-12-27T05:59:13Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T18:08:25Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -5883,6 +5966,20 @@
             "author": {
               "login": "tannerlinsley",
               "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
             }
           },
           {
@@ -5959,8 +6056,8 @@
     },
     "241": {
       "number": 241,
-      "updatedAt": "2026-12-27T19:17:12Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T14:08:21Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -5995,8 +6092,8 @@
     },
     "243": {
       "number": 243,
-      "updatedAt": "2026-12-28T05:10:10Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T06:16:38Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -6008,7 +6105,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     },
     "244": {
@@ -6075,8 +6180,8 @@
     },
     "247": {
       "number": 247,
-      "updatedAt": "2026-12-28T17:08:04Z",
-      "merged": false,
+      "updatedAt": "2026-12-30T09:08:15Z",
+      "merged": true,
       "author": {
         "login": "tannerlinsley",
         "__typename": "User"
@@ -6116,6 +6221,239 @@
     "248": {
       "number": 248,
       "updatedAt": "2026-12-28T23:13:41Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "249": {
+      "number": 249,
+      "updatedAt": "2026-12-30T08:26:56Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "250": {
+      "number": 250,
+      "updatedAt": "2026-12-30T08:07:47Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "251": {
+      "number": 251,
+      "updatedAt": "2026-12-30T12:14:36Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "252": {
+      "number": 252,
+      "updatedAt": "2026-12-30T16:18:11Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "253": {
+      "number": 253,
+      "updatedAt": "2026-12-30T21:08:54Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "254": {
+      "number": 254,
+      "updatedAt": "2026-12-30T20:08:10Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "255": {
+      "number": 255,
+      "updatedAt": "2026-12-31T01:09:57Z",
+      "merged": true,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "tannerlinsley",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "256": {
+      "number": 256,
+      "updatedAt": "2026-12-31T00:14:32Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "257": {
+      "number": 257,
+      "updatedAt": "2026-12-31T01:30:22Z",
+      "merged": false,
+      "author": {
+        "login": "tannerlinsley",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "258": {
+      "number": 258,
+      "updatedAt": "2026-12-31T01:27:46Z",
       "merged": false,
       "author": {
         "login": "tannerlinsley",
