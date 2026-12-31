@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T07:03:44.313Z",
+    "lastRunAt": "2026-12-31T22:48:19.379Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0wMi0wMlQxMDoyMToxNlrOh2213w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1183,6 +1183,13 @@
       "number": 169,
       "user": {
         "login": "rauschma",
+        "type": "User"
+      }
+    },
+    "170": {
+      "number": 170,
+      "user": {
+        "login": "MumuTW",
         "type": "User"
       }
     }
@@ -4328,6 +4335,32 @@
             "state": "APPROVED",
             "author": {
               "login": "AmirSa12",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "170": {
+      "number": 170,
+      "updatedAt": "2026-12-31T19:19:23Z",
+      "merged": false,
+      "author": {
+        "login": "MumuTW",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "gameroman",
               "__typename": "User"
             }
           }
