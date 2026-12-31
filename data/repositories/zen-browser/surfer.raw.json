@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-29T18:37:32.823Z",
+    "lastRunAt": "2026-12-31T09:01:33.453Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wOC0yOFQxMzo0MzoxOVrOeV5G9w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -435,6 +435,20 @@
       "number": 61,
       "user": {
         "login": "andrewlevada",
+        "type": "User"
+      }
+    },
+    "62": {
+      "number": 62,
+      "user": {
+        "login": "sashoism",
+        "type": "User"
+      }
+    },
+    "63": {
+      "number": 63,
+      "user": {
+        "login": "sashoism",
         "type": "User"
       }
     }
@@ -1362,6 +1376,24 @@
       },
       "closingIssuesReferences": {
         "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "63": {
+      "number": 63,
+      "updatedAt": "2026-12-31T02:18:18Z",
+      "merged": false,
+      "author": {
+        "login": "sashoism",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
       },
       "reactions": {
         "totalCount": 0

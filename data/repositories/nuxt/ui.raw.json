@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:11:27.118Z",
+    "lastRunAt": "2026-12-31T09:03:04.957Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMS0xOFQxMzoxNTo0NlrOLraJ-A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -58478,6 +58478,41 @@
       "number": 7717,
       "user": {
         "login": "leninworld",
+        "type": "User"
+      }
+    },
+    "7718": {
+      "number": 7718,
+      "user": {
+        "login": "IvanShift",
+        "type": "User"
+      }
+    },
+    "7719": {
+      "number": 7719,
+      "user": {
+        "login": "hacknug",
+        "type": "User"
+      }
+    },
+    "7720": {
+      "number": 7720,
+      "user": {
+        "login": "yanmcs",
+        "type": "User"
+      }
+    },
+    "7721": {
+      "number": 7721,
+      "user": {
+        "login": "hacknug",
+        "type": "User"
+      }
+    },
+    "7722": {
+      "number": 7722,
+      "user": {
+        "login": "miguilimzero",
         "type": "User"
       }
     }
@@ -171396,7 +171431,7 @@
     },
     "7683": {
       "number": 7683,
-      "updatedAt": "2026-12-22T15:10:19Z",
+      "updatedAt": "2026-12-30T16:11:10Z",
       "merged": false,
       "author": {
         "login": "benjamincanac",
@@ -172525,7 +172560,7 @@
     },
     "7711": {
       "number": 7711,
-      "updatedAt": "2026-12-28T07:45:49Z",
+      "updatedAt": "2026-12-30T12:24:26Z",
       "merged": false,
       "author": {
         "login": "61021",
@@ -172539,6 +172574,20 @@
       },
       "reviews": {
         "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "61021",
+              "__typename": "User"
+            }
+          },
           {
             "state": "CHANGES_REQUESTED",
             "author": {
@@ -172685,6 +172734,172 @@
           },
           {
             "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "7718": {
+      "number": 7718,
+      "updatedAt": "2026-12-31T00:49:48Z",
+      "merged": false,
+      "author": {
+        "login": "IvanShift",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "7720": {
+      "number": 7720,
+      "updatedAt": "2026-12-31T08:27:40Z",
+      "merged": false,
+      "author": {
+        "login": "yanmcs",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yanmcs",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yanmcs",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "yanmcs",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "7721": {
+      "number": 7721,
+      "updatedAt": "2026-12-31T01:25:50Z",
+      "merged": false,
+      "author": {
+        "login": "hacknug",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "hacknug",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "hacknug",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "CHANGES_REQUESTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "7722": {
+      "number": 7722,
+      "updatedAt": "2026-12-31T02:04:48Z",
+      "merged": false,
+      "author": {
+        "login": "miguilimzero",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "CHANGES_REQUESTED",
             "author": {
               "login": "coderabbitai",
               "__typename": "Bot"

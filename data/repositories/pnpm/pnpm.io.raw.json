@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:12:23.880Z",
+    "lastRunAt": "2026-12-31T09:03:47.812Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wNy0wNlQyMDo0MjowOFrOB7QF9A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7560,6 +7560,16 @@
     },
     "1012": {
       "number": 1012,
+      "user": {
+        "login": "zkochan",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "1013": {
+      "number": 1013,
       "user": {
         "login": "zkochan",
         "type": "User"
@@ -31396,6 +31406,39 @@
       "number": 1012,
       "updatedAt": "2026-12-28T17:35:48Z",
       "merged": false,
+      "author": {
+        "login": "zkochan",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "greptile-apps",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1013": {
+      "number": 1013,
+      "updatedAt": "2026-12-31T00:15:38Z",
+      "merged": true,
       "author": {
         "login": "zkochan",
         "__typename": "User"

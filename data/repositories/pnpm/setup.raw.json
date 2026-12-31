@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T00:12:27.171Z",
+    "lastRunAt": "2026-12-31T09:03:50.167Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wNS0xMVQxNjo0NTozOVrO2k91Kg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1024,6 +1024,13 @@
     },
     "123": {
       "number": 123,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "124": {
+      "number": 124,
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
@@ -4406,7 +4413,7 @@
     },
     "104": {
       "number": 104,
-      "updatedAt": "2026-12-29T20:56:57Z",
+      "updatedAt": "2026-12-30T23:46:37Z",
       "merged": true,
       "author": {
         "login": "zkochan",
@@ -4914,7 +4921,25 @@
     },
     "123": {
       "number": 123,
-      "updatedAt": "2026-12-28T12:54:27Z",
+      "updatedAt": "2026-12-30T20:18:39Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "124": {
+      "number": 124,
+      "updatedAt": "2026-12-30T12:32:44Z",
       "merged": false,
       "author": {
         "login": "github-actions",
