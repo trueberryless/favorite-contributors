@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T21:13:53.582Z",
+    "lastRunAt": "2027-01-01T12:15:01.431Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNS0xMi0yOFQwMjozMTo1OVrOukEg7w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -9198,6 +9198,13 @@
       "user": {
         "login": "yangshun",
         "type": "User"
+      }
+    },
+    "1310": {
+      "number": 1310,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -35378,6 +35385,24 @@
       "author": {
         "login": "yangshun",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1310": {
+      "number": 1310,
+      "updatedAt": "2026-12-31T07:34:47Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0

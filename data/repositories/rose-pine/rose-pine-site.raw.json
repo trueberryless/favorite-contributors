@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T01:52:16.698Z",
+    "lastRunAt": "2027-01-01T12:17:43.900Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wMS0yMVQxOTozMDozN1rOMWa8kA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -1852,6 +1852,13 @@
       "number": 257,
       "user": {
         "login": "moisesmorillo",
+        "type": "User"
+      }
+    },
+    "258": {
+      "number": 258,
+      "user": {
+        "login": "Augus1217",
         "type": "User"
       }
     }
@@ -5509,6 +5516,32 @@
       },
       "reviews": {
         "nodes": []
+      }
+    },
+    "258": {
+      "number": 258,
+      "updatedAt": "2027-01-01T06:17:12Z",
+      "merged": false,
+      "author": {
+        "login": "Augus1217",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "copilot-pull-request-reviewer",
+              "__typename": "Bot"
+            }
+          }
+        ]
       }
     }
   }
