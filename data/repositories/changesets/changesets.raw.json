@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-30T15:02:13.378Z",
+    "lastRunAt": "2027-01-01T03:35:41.372Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNS0wM1QwMTozOTozMVrOEGfL8w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17150,6 +17150,27 @@
       "user": {
         "login": "shaurya703",
         "type": "User"
+      }
+    },
+    "2462": {
+      "number": 2462,
+      "user": {
+        "login": "Ph0enix19",
+        "type": "User"
+      }
+    },
+    "2463": {
+      "number": 2463,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "2464": {
+      "number": 2464,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
       }
     }
   },
@@ -55057,7 +55078,7 @@
     },
     "2120": {
       "number": 2120,
-      "updatedAt": "2026-06-26T07:08:38Z",
+      "updatedAt": "2026-12-31T21:43:27Z",
       "merged": false,
       "author": {
         "login": "Andarist",
@@ -62178,8 +62199,8 @@
     },
     "2412": {
       "number": 2412,
-      "updatedAt": "2026-12-15T12:15:27Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T11:11:39Z",
+      "merged": true,
       "author": {
         "login": "beeequeue",
         "__typename": "User"
@@ -62208,6 +62229,13 @@
           },
           {
             "state": "COMMENTED",
+            "author": {
+              "login": "Andarist",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "Andarist",
               "__typename": "User"
@@ -62572,7 +62600,7 @@
     },
     "2433": {
       "number": 2433,
-      "updatedAt": "2026-12-09T21:11:57Z",
+      "updatedAt": "2027-01-01T00:16:32Z",
       "merged": false,
       "author": {
         "login": "beeequeue",
@@ -62740,7 +62768,7 @@
     },
     "2439": {
       "number": 2439,
-      "updatedAt": "2026-12-27T15:54:19Z",
+      "updatedAt": "2026-12-31T11:15:26Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -62794,7 +62822,7 @@
     },
     "2442": {
       "number": 2442,
-      "updatedAt": "2026-12-21T09:51:32Z",
+      "updatedAt": "2026-12-31T11:15:19Z",
       "merged": false,
       "author": {
         "login": "changesets-org-version-bot",
@@ -62939,7 +62967,7 @@
     },
     "2449": {
       "number": 2449,
-      "updatedAt": "2026-12-27T15:56:23Z",
+      "updatedAt": "2026-12-31T11:14:10Z",
       "merged": false,
       "author": {
         "login": "dependabot",
@@ -63176,6 +63204,60 @@
       "author": {
         "login": "shaurya703",
         "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2462": {
+      "number": 2462,
+      "updatedAt": "2026-12-31T03:05:53Z",
+      "merged": false,
+      "author": {
+        "login": "Ph0enix19",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2463": {
+      "number": 2463,
+      "updatedAt": "2026-12-31T11:13:05Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "2464": {
+      "number": 2464,
+      "updatedAt": "2026-12-31T11:16:14Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
       },
       "closingIssuesReferences": {
         "totalCount": 0
