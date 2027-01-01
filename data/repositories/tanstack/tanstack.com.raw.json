@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T01:54:27.911Z",
+    "lastRunAt": "2027-01-01T20:18:15.059Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMS0xMi0wM1QwMzoyNDo0OFrOIJWaww==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -12428,6 +12428,13 @@
     },
     "1733": {
       "number": 1733,
+      "user": {
+        "login": "sentry[bot]",
+        "type": "Bot"
+      }
+    },
+    "1734": {
+      "number": 1734,
       "user": {
         "login": "sentry[bot]",
         "type": "Bot"
@@ -47962,6 +47969,24 @@
     "1733": {
       "number": 1733,
       "updatedAt": "2026-12-26T23:16:17Z",
+      "merged": false,
+      "author": {
+        "login": "sentry",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "1734": {
+      "number": 1734,
+      "updatedAt": "2026-12-31T11:24:17Z",
       "merged": false,
       "author": {
         "login": "sentry",

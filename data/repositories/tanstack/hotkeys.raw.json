@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T01:54:31.454Z",
+    "lastRunAt": "2027-01-01T20:18:18.911Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNi0wMi0wMVQxNjoyMzowNlrOvu2KcA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -2621,6 +2621,13 @@
       "number": 397,
       "user": {
         "login": "greglum",
+        "type": "User"
+      }
+    },
+    "398": {
+      "number": 398,
+      "user": {
+        "login": "ibala-dev",
         "type": "User"
       }
     }
@@ -13514,6 +13521,24 @@
             }
           }
         ]
+      }
+    },
+    "398": {
+      "number": 398,
+      "updatedAt": "2026-12-31T06:36:30Z",
+      "merged": false,
+      "author": {
+        "login": "ibala-dev",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

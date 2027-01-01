@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T01:53:40.437Z",
+    "lastRunAt": "2027-01-01T20:17:19.481Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNi0wMi0xNVQyMDo1NjoxOVrOA4qP4g==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -84321,6 +84321,41 @@
       },
       "reactions": {
         "total_count": 1
+      }
+    },
+    "10541": {
+      "number": 10541,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10542": {
+      "number": 10542,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10543": {
+      "number": 10543,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10544": {
+      "number": 10544,
+      "user": {
+        "login": "fregante",
+        "type": "User"
+      }
+    },
+    "10545": {
+      "number": 10545,
+      "user": {
+        "login": "fregante",
+        "type": "User"
       }
     }
   },
@@ -273568,8 +273603,8 @@
     },
     "10532": {
       "number": 10532,
-      "updatedAt": "2026-12-30T09:30:23Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T07:53:00Z",
+      "merged": true,
       "author": {
         "login": "fregante",
         "__typename": "User"
@@ -273736,6 +273771,104 @@
         "nodes": [
           {
             "state": "APPROVED",
+            "author": {
+              "login": "fregante",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "10541": {
+      "number": 10541,
+      "updatedAt": "2026-12-31T06:26:16Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10542": {
+      "number": 10542,
+      "updatedAt": "2026-12-31T07:25:34Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10543": {
+      "number": 10543,
+      "updatedAt": "2027-01-01T06:20:59Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10544": {
+      "number": 10544,
+      "updatedAt": "2027-01-01T06:57:28Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "10545": {
+      "number": 10545,
+      "updatedAt": "2027-01-01T08:26:38Z",
+      "merged": true,
+      "author": {
+        "login": "fregante",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
             "author": {
               "login": "fregante",
               "__typename": "User"

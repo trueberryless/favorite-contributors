@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T01:54:25.862Z",
+    "lastRunAt": "2027-01-01T20:18:12.504Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxNy0wMS0wOVQxODo1ODo1M1rOBdmpmA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -34291,6 +34291,20 @@
       "number": 6760,
       "user": {
         "login": "EduardoLopes",
+        "type": "User"
+      }
+    },
+    "6762": {
+      "number": 6762,
+      "user": {
+        "login": "n3k4a-Edu",
+        "type": "User"
+      }
+    },
+    "6763": {
+      "number": 6763,
+      "user": {
+        "login": "baimocn",
         "type": "User"
       }
     }
@@ -76810,7 +76824,7 @@
     },
     "6700": {
       "number": 6700,
-      "updatedAt": "2026-12-26T07:27:30Z",
+      "updatedAt": "2026-12-31T19:21:17Z",
       "merged": false,
       "author": {
         "login": "Alind1007",
@@ -78356,6 +78370,57 @@
       },
       "closingIssuesReferences": {
         "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "6762": {
+      "number": 6762,
+      "updatedAt": "2026-12-31T10:56:14Z",
+      "merged": false,
+      "author": {
+        "login": "n3k4a-Edu",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "n3k4a-Edu",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "6763": {
+      "number": 6763,
+      "updatedAt": "2027-01-01T07:44:01Z",
+      "merged": false,
+      "author": {
+        "login": "baimocn",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
       },
       "reactions": {
         "totalCount": 0
