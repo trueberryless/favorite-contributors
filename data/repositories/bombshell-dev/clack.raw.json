@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T22:48:19.379Z",
+    "lastRunAt": "2027-01-02T08:20:57.687Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMy0wMi0wOFQyMzo0NDo0M1rOSZHnmg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -5359,6 +5359,41 @@
       "number": 691,
       "user": {
         "login": "MumuTW",
+        "type": "User"
+      }
+    },
+    "692": {
+      "number": 692,
+      "user": {
+        "login": "bishoe01",
+        "type": "User"
+      }
+    },
+    "693": {
+      "number": 693,
+      "user": {
+        "login": "bishoe01",
+        "type": "User"
+      }
+    },
+    "694": {
+      "number": 694,
+      "user": {
+        "login": "AdamT77",
+        "type": "User"
+      }
+    },
+    "695": {
+      "number": 695,
+      "user": {
+        "login": "43081j",
+        "type": "User"
+      }
+    },
+    "696": {
+      "number": 696,
+      "user": {
+        "login": "ksuvar",
         "type": "User"
       }
     }
@@ -18639,7 +18674,7 @@
     },
     "679": {
       "number": 679,
-      "updatedAt": "2026-12-27T19:11:21Z",
+      "updatedAt": "2027-01-01T19:34:56Z",
       "merged": false,
       "author": {
         "login": "bombshell-bot",
@@ -18744,8 +18779,8 @@
     },
     "684": {
       "number": 684,
-      "updatedAt": "2026-12-31T18:49:02Z",
-      "merged": false,
+      "updatedAt": "2027-01-01T11:30:27Z",
+      "merged": true,
       "author": {
         "login": "uriva",
         "__typename": "User"
@@ -18760,6 +18795,20 @@
         "nodes": [
           {
             "state": "COMMENTED",
+            "author": {
+              "login": "gameroman",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "uriva",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
             "author": {
               "login": "gameroman",
               "__typename": "User"
@@ -18832,8 +18881,8 @@
     },
     "688": {
       "number": 688,
-      "updatedAt": "2026-12-31T18:58:33Z",
-      "merged": false,
+      "updatedAt": "2027-01-01T19:34:57Z",
+      "merged": true,
       "author": {
         "login": "conorbronsdon",
         "__typename": "User"
@@ -18858,7 +18907,7 @@
     },
     "689": {
       "number": 689,
-      "updatedAt": "2026-12-31T19:20:42Z",
+      "updatedAt": "2027-01-01T19:10:32Z",
       "merged": false,
       "author": {
         "login": "ksuvar",
@@ -18876,8 +18925,8 @@
     },
     "690": {
       "number": 690,
-      "updatedAt": "2026-12-31T19:20:40Z",
-      "merged": false,
+      "updatedAt": "2027-01-01T12:28:34Z",
+      "merged": true,
       "author": {
         "login": "ksuvar",
         "__typename": "User"
@@ -18909,8 +18958,8 @@
     },
     "691": {
       "number": 691,
-      "updatedAt": "2026-12-31T20:05:06Z",
-      "merged": false,
+      "updatedAt": "2027-01-01T12:17:47Z",
+      "merged": true,
       "author": {
         "login": "MumuTW",
         "__typename": "User"
@@ -18938,6 +18987,96 @@
             }
           }
         ]
+      }
+    },
+    "692": {
+      "number": 692,
+      "updatedAt": "2027-01-01T12:06:52Z",
+      "merged": true,
+      "author": {
+        "login": "bishoe01",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "693": {
+      "number": 693,
+      "updatedAt": "2027-01-01T13:26:45Z",
+      "merged": false,
+      "author": {
+        "login": "bishoe01",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "694": {
+      "number": 694,
+      "updatedAt": "2027-01-01T15:41:41Z",
+      "merged": false,
+      "author": {
+        "login": "AdamT77",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "695": {
+      "number": 695,
+      "updatedAt": "2027-01-01T19:03:14Z",
+      "merged": true,
+      "author": {
+        "login": "43081j",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "696": {
+      "number": 696,
+      "updatedAt": "2027-01-01T21:38:04Z",
+      "merged": false,
+      "author": {
+        "login": "ksuvar",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
       }
     }
   }

@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T17:10:20.788Z",
+    "lastRunAt": "2027-01-02T08:19:11.010Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNy0xN1QwOTo1OToyNVrOEckWMQ==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -19608,6 +19608,34 @@
       "number": 3095,
       "user": {
         "login": "orxanmammadov",
+        "type": "User"
+      }
+    },
+    "3096": {
+      "number": 3096,
+      "user": {
+        "login": "leninworld",
+        "type": "User"
+      }
+    },
+    "3097": {
+      "number": 3097,
+      "user": {
+        "login": "baimocn",
+        "type": "User"
+      }
+    },
+    "3098": {
+      "number": 3098,
+      "user": {
+        "login": "dependabot[bot]",
+        "type": "Bot"
+      }
+    },
+    "3099": {
+      "number": 3099,
+      "user": {
+        "login": "TejasSinha12",
         "type": "User"
       }
     }
@@ -58511,6 +58539,102 @@
             "state": "COMMENTED",
             "author": {
               "login": "orxanmammadov",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3096": {
+      "number": 3096,
+      "updatedAt": "2027-01-01T20:30:14Z",
+      "merged": true,
+      "author": {
+        "login": "leninworld",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "posva",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "3097": {
+      "number": 3097,
+      "updatedAt": "2027-01-01T20:25:13Z",
+      "merged": false,
+      "author": {
+        "login": "baimocn",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "3098": {
+      "number": 3098,
+      "updatedAt": "2027-01-01T17:46:10Z",
+      "merged": false,
+      "author": {
+        "login": "dependabot",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "3099": {
+      "number": 3099,
+      "updatedAt": "2027-01-01T20:29:11Z",
+      "merged": true,
+      "author": {
+        "login": "TejasSinha12",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "posva",
               "__typename": "User"
             }
           }

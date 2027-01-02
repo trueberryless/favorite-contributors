@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T17:09:21.685Z",
+    "lastRunAt": "2027-01-02T08:18:17.133Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wMy0yNFQwMjowMjoyNVrONOuB9w==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -7494,6 +7494,20 @@
       "number": 1051,
       "user": {
         "login": "NoiseFan",
+        "type": "User"
+      }
+    },
+    "1052": {
+      "number": 1052,
+      "user": {
+        "login": "docschina-bot",
+        "type": "User"
+      }
+    },
+    "1053": {
+      "number": 1053,
+      "user": {
+        "login": "docschina-bot",
         "type": "User"
       }
     }
@@ -29925,6 +29939,58 @@
       "merged": false,
       "author": {
         "login": "NoiseFan",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1052": {
+      "number": 1052,
+      "updatedAt": "2027-01-01T03:28:58Z",
+      "merged": false,
+      "author": {
+        "login": "docschina-bot",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "chatgpt-codex-connector",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "1053": {
+      "number": 1053,
+      "updatedAt": "2027-01-02T03:03:30Z",
+      "merged": false,
+      "author": {
+        "login": "docschina-bot",
         "__typename": "User"
       },
       "closingIssuesReferences": {
