@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T17:07:52.698Z",
+    "lastRunAt": "2027-01-02T01:31:35.717Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyNC0wNi0xMFQxODowNzozNlrOcf8RgA==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -17885,6 +17885,20 @@
     },
     "2505": {
       "number": 2505,
+      "user": {
+        "login": "github-actions[bot]",
+        "type": "Bot"
+      }
+    },
+    "2506": {
+      "number": 2506,
+      "user": {
+        "login": "Rich-Harris",
+        "type": "User"
+      }
+    },
+    "2507": {
+      "number": 2507,
       "user": {
         "login": "github-actions[bot]",
         "type": "Bot"
@@ -65475,8 +65489,8 @@
     },
     "2490": {
       "number": 2490,
-      "updatedAt": "2026-12-31T11:01:51Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T22:12:01Z",
+      "merged": true,
       "author": {
         "login": "github-actions",
         "__typename": "Bot"
@@ -65488,7 +65502,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2491": {
@@ -65758,8 +65780,8 @@
     },
     "2500": {
       "number": 2500,
-      "updatedAt": "2026-12-31T09:41:43Z",
-      "merged": false,
+      "updatedAt": "2027-01-01T05:48:34Z",
+      "merged": true,
       "author": {
         "login": "DreaminDani",
         "__typename": "User"
@@ -65904,6 +65926,83 @@
               "login": "teemingc",
               "__typename": "User"
             }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "DreaminDani",
+              "__typename": "User"
+            }
           }
         ]
       }
@@ -65988,7 +66087,66 @@
     },
     "2505": {
       "number": 2505,
-      "updatedAt": "2026-12-31T09:51:12Z",
+      "updatedAt": "2026-12-31T20:06:57Z",
+      "merged": true,
+      "author": {
+        "login": "github-actions",
+        "__typename": "Bot"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "Rich-Harris",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2506": {
+      "number": 2506,
+      "updatedAt": "2026-12-31T22:06:41Z",
+      "merged": true,
+      "author": {
+        "login": "Rich-Harris",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "sveltebot-app",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2507": {
+      "number": 2507,
+      "updatedAt": "2027-01-01T21:01:36Z",
       "merged": false,
       "author": {
         "login": "github-actions",

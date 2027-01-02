@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T09:03:05.177Z",
+    "lastRunAt": "2027-01-02T01:28:58.889Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAyMi0wMi0wMlQxMzo0OToyNlrOMfVTEg==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -20315,6 +20315,65 @@
       "number": 2824,
       "user": {
         "login": "HugoRCD",
+        "type": "User"
+      }
+    },
+    "2825": {
+      "number": 2825,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      },
+      "reactions": {
+        "total_count": 1
+      }
+    },
+    "2826": {
+      "number": 2826,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      }
+    },
+    "2827": {
+      "number": 2827,
+      "user": {
+        "login": "shifat160",
+        "type": "User"
+      }
+    },
+    "2828": {
+      "number": 2828,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      }
+    },
+    "2829": {
+      "number": 2829,
+      "user": {
+        "login": "HugoRCD",
+        "type": "User"
+      }
+    },
+    "2830": {
+      "number": 2830,
+      "user": {
+        "login": "danielroe",
+        "type": "User"
+      }
+    },
+    "2831": {
+      "number": 2831,
+      "user": {
+        "login": "mankins",
+        "type": "User"
+      }
+    },
+    "2832": {
+      "number": 2832,
+      "user": {
+        "login": "mankins",
         "type": "User"
       }
     }
@@ -64241,7 +64300,7 @@
     },
     "2626": {
       "number": 2626,
-      "updatedAt": "2026-12-22T15:07:12Z",
+      "updatedAt": "2027-01-01T17:03:02Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -70378,7 +70437,7 @@
     },
     "2818": {
       "number": 2818,
-      "updatedAt": "2026-12-25T05:03:18Z",
+      "updatedAt": "2027-01-01T17:02:04Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -70414,7 +70473,7 @@
     },
     "2820": {
       "number": 2820,
-      "updatedAt": "2026-12-31T05:08:01Z",
+      "updatedAt": "2027-01-01T23:56:16Z",
       "merged": false,
       "author": {
         "login": "renovate",
@@ -70440,8 +70499,8 @@
     },
     "2821": {
       "number": 2821,
-      "updatedAt": "2026-12-28T10:03:59Z",
-      "merged": false,
+      "updatedAt": "2026-12-31T11:32:29Z",
+      "merged": true,
       "author": {
         "login": "scottyzen",
         "__typename": "User"
@@ -70453,7 +70512,15 @@
         "totalCount": 0
       },
       "reviews": {
-        "nodes": []
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
       }
     },
     "2823": {
@@ -70533,6 +70600,279 @@
               "__typename": "Bot"
             }
           },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2825": {
+      "number": 2825,
+      "updatedAt": "2026-12-31T13:06:27Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 1
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2826": {
+      "number": 2826,
+      "updatedAt": "2027-01-01T18:00:00Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "HugoRCD",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2827": {
+      "number": 2827,
+      "updatedAt": "2027-01-01T10:29:42Z",
+      "merged": false,
+      "author": {
+        "login": "shifat160",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2828": {
+      "number": 2828,
+      "updatedAt": "2027-01-01T16:51:57Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2829": {
+      "number": 2829,
+      "updatedAt": "2027-01-01T19:01:37Z",
+      "merged": true,
+      "author": {
+        "login": "HugoRCD",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "DISMISSED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "coderabbitai",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "danielroe",
+              "__typename": "User"
+            }
+          }
+        ]
+      }
+    },
+    "2830": {
+      "number": 2830,
+      "updatedAt": "2027-01-01T19:03:46Z",
+      "merged": true,
+      "author": {
+        "login": "danielroe",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 0
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
+          {
+            "state": "COMMENTED",
+            "author": {
+              "login": "github-advanced-security",
+              "__typename": "Bot"
+            }
+          },
+          {
+            "state": "APPROVED",
+            "author": {
+              "login": "vercel",
+              "__typename": "Bot"
+            }
+          }
+        ]
+      }
+    },
+    "2832": {
+      "number": 2832,
+      "updatedAt": "2027-01-01T19:17:54Z",
+      "merged": false,
+      "author": {
+        "login": "mankins",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": [
           {
             "state": "COMMENTED",
             "author": {

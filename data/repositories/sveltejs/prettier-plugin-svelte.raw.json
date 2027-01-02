@@ -1,6 +1,6 @@
 {
   "syncState": {
-    "lastRunAt": "2026-12-31T17:07:45.039Z",
+    "lastRunAt": "2027-01-02T01:31:28.890Z",
     "prBackfillCursor": "Y3Vyc29yOnYyOpK0MjAxOS0wNS0wNVQxMTowNjo1MFrOEFZa7A==",
     "prBackfillComplete": true,
     "issuesBackfillComplete": true
@@ -4433,6 +4433,13 @@
       "number": 580,
       "user": {
         "login": "Ing-China",
+        "type": "User"
+      }
+    },
+    "581": {
+      "number": 581,
+      "user": {
+        "login": "kami-io",
         "type": "User"
       }
     }
@@ -10283,6 +10290,24 @@
       "merged": false,
       "author": {
         "login": "Ing-China",
+        "__typename": "User"
+      },
+      "closingIssuesReferences": {
+        "totalCount": 1
+      },
+      "reactions": {
+        "totalCount": 0
+      },
+      "reviews": {
+        "nodes": []
+      }
+    },
+    "581": {
+      "number": 581,
+      "updatedAt": "2027-01-01T22:53:16Z",
+      "merged": false,
+      "author": {
+        "login": "kami-io",
         "__typename": "User"
       },
       "closingIssuesReferences": {
